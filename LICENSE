@@ -1,0 +1,36 @@
+CC0 1.0 Universal (CC0 1.0)
+Public Domain Dedication
+
+本仓库中的清单数据与站点代码（data/、docs/、scripts/、README*.md）
+由维护者放弃全部著作权，在世界范围内 dedication 到公有领域。
+
+完整法律文本见：
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+---
+
+重要例外：本仓库收录的作品（游戏、场景、美术与代码）版权归各作者所有，
+不属于上述放弃范围。本仓库仅提供标题、作者、简介与指向原作者页面的链接。
+如需使用、改编或商用任何一款作品，请先取得该作者授权。
+
+作品作者名单与原始出处见 README.md 与 data/works.json 的 author / authorUrl /
+playUrl 字段。
+
+---
+
+CC0 1.0 Universal (CC0 1.0)
+Public Domain Dedication
+
+The list data and site code in this repository (data/, docs/, scripts/,
+README*.md) are dedicated to the public domain by the maintainer.
+
+Full legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Exception: copyright in each listed work (games, scenes, art and code)
+remains with its author and is not covered by this dedication. This
+repository only provides titles, credits, short descriptions and links to
+the original creators. To reuse, remix or commercialise any work, get
+permission from its author.
+
+Author credits and original sources are in README.md and in the author /
+authorUrl / playUrl fields of data/works.json.

@@ -1,0 +1,1028 @@
+[
+ {
+  "section": "⭐ 最受欢迎",
+  "title": "Starry Nightrider 星夜骑行",
+  "url": "https://starrynightrider.com",
+  "author": "@ebbyamir",
+  "author_url": "https://x.com/ebbyamir",
+  "likes": "17.9k",
+  "desc": "梵高骑车穿过他的《星夜》"
+ },
+ {
+  "section": "⭐ 最受欢迎",
+  "title": "Saltline 第一人称射击",
+  "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+  "author": "@felixrieseberg",
+  "author_url": "https://x.com/felixrieseberg",
+  "likes": "15.1k",
+  "desc": "Anthropic 工程师；一次性提示、无人工反馈跑 8 小时，约 $550；模型、音效、贴图全部代码生成"
+ },
+ {
+  "section": "⭐ 最受欢迎",
+  "title": "Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道",
+  "url": "https://viktorkav.com.br/apoio/uno-com-escada/fable/",
+  "author": "@ViktorKav",
+  "author_url": "https://x.com/ViktorKav",
+  "likes": "9.2k",
+  "desc": "开着车顶绑梯子的 96 款 Uno Mille 跑赛道；一个 603 KB 的 HTML，没用引擎、3D 库和贴图，车、树林、天空和 1.0 发动机的声音全由代码生成"
+ },
+ {
+  "section": "⭐ 最受欢迎",
+  "title": "Oil Paint 手绘油画风游戏",
+  "url": "https://patch.gg/blendi/oil-paint",
+  "author": "@BlendiByl",
+  "author_url": "https://x.com/BlendiByl",
+  "likes": "8.0k",
+  "desc": "不到一小时做成；每帧约 150 万笔笔触，浏览器里跑 200 帧；开源"
+ },
+ {
+  "section": "⭐ 最受欢迎",
+  "title": "CROSSTOWN 纽约开放世界（早期试玩）",
+  "url": "https://nyc.somethingbig.ai/",
+  "author": "@mattshumer_",
+  "author_url": "https://x.com/mattshumer_",
+  "likes": "7.5k",
+  "desc": "「Rockstar 花了 8 年，Fable 5.2 要 7 天做完」；目前只开放一部分城市，按 B 可以提反馈"
+ },
+ {
+  "section": "⭐ 最受欢迎",
+  "title": "Orrow 1600 个 Agent 一周建成的浏览器开放世界",
+  "url": "https://www.spawn.co/@j/orrow",
+  "author": "@jsnnsa",
+  "author_url": "https://x.com/jsnnsa",
+  "likes": "7.1k",
+  "desc": "一周里 1600 多个 Fable 5.2 Agent 一起建的超大开放世界：所有素材都用代码生成，几百个各有故事的地点，全看完要几十个小时，浏览器里几秒就加载好；作者规划每个地点、亲自逛完再口述修改意见"
+ },
+ {
+  "section": "🆕 最新",
+  "title": "HOLLOWCORE 程序化关卡的动漫弹幕射击",
+  "url": "https://kevintngo.github.io/hollowcore/",
+  "author": "@kevin_t_ngo",
+  "author_url": "https://x.com/kevin_t_ngo",
+  "likes": "1.0k",
+  "desc": "用 fal 和 Fable 5.2 做的动漫风弹幕射击，关卡程序化生成，每局都不一样，浏览器直接玩"
+ },
+ {
+  "section": "🆕 最新",
+  "title": "歸藏 Guizang 个人网站",
+  "url": "https://guizang.ai",
+  "author": "@op7418",
+  "author_url": "https://x.com/op7418",
+  "likes": "399",
+  "desc": "歸藏重做的个人网站，主要用 Fable 5.2、Google Neon 和 Opus 5.5 做，素材用即梦 CLI 和 Tripo CLI 生成，信息和数据来自他的个人 Agent 记忆项目"
+ },
+ {
+  "section": "🆕 最新",
+  "title": "SmartCore 照着自拍天空长出来的草地和体积云",
+  "url": "https://github.com/SamG-Coder/SmartCore",
+  "author": "@SamGCoder",
+  "author_url": "https://x.com/SamGCoder",
+  "likes": "169",
+  "desc": "作者拍了几张天空和草地的照片，让 Fable 5.2 用 C# / Vulkan 程序化渲染出来：一根根长出来的草地，上面是体积云，附完整源码"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Emberwick 像素银河恶魔城",
+  "url": "https://xikhar.github.io/emberwick-demo/",
+  "author": "@xikhar",
+  "author_url": "https://x.com/xikhar",
+  "likes": "6.3k",
+  "desc": "一天做出的像素风银河恶魔城试玩版：浏览器里跑，没有游戏引擎、没有库、没有精灵图，全部程序化生成，用 WebGL2 实时逐像素渲染；Fable 5.2 + fal MCP"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Small Magic 巫师沙盒",
+  "url": "https://patch.gg/play/blendi/small-magic",
+  "author": "@BlendiByl",
+  "author_url": "https://x.com/BlendiByl",
+  "likes": "4.8k",
+  "desc": "一天做出的巫师沙盒：7 种法术、约 1800 块可破坏的物理碎片，零模型零贴图，开源"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "omw 油画笔触的城堡山谷",
+  "url": "https://omw-game.kimaki.dev",
+  "author": "@__morse",
+  "author_url": "https://x.com/__morse",
+  "likes": "4.5k",
+  "desc": "源码"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Serpent's Sun 青铜时代大型网游世界",
+  "url": "https://www.spawn.co/@izkimar/serpent-s-sun",
+  "author": "@Izkimar",
+  "author_url": "https://x.com/Izkimar",
+  "likes": "3.3k",
+  "desc": "大到作者自己逛了 10 多个小时还没走完的 MMORPG：像晨风遇上野蛮人柯南，建在坠落星际文明废墟上的青铜时代世界，没有主线、没有引导，组队挑个方向就出发；Fable 5.2 + Spawn 做的，浏览器里能玩"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Tennis：让它放开做，结果是个 Pong",
+  "url": "https://tennis.sixfingerpunch.com/",
+  "author": "@photonstorm",
+  "author_url": "https://x.com/photonstorm",
+  "likes": "3.1k",
+  "desc": "让它「放开做一个游戏」，看着只是个 Pong，玩起来才知道不止于此"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Brushwild 程序化开放世界 RPG",
+  "url": "https://kevintngo.github.io/procedural-rpg/",
+  "author": "@kevin_t_ngo",
+  "author_url": "https://x.com/kevin_t_ngo",
+  "likes": "2.7k",
+  "desc": "程序化生成的开放世界动作 RPG，整个游戏是一个约 300kB 的 HTML 文件，每个像素都由着色器画成钢笔加彩铅的手绘风；三种职业、技能树、装备、城镇和地牢，电脑和手机浏览器都能玩"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Cinderwatch 单文件塔防",
+  "url": "https://kevintngo.github.io/cinderwatch/",
+  "author": "@kevin_t_ngo",
+  "author_url": "https://x.com/kevin_t_ngo",
+  "likes": "2.5k",
+  "desc": "整个游戏只有一个 HTML 文件的 3D 等距视角塔防，内置 AI 指挥官可以自动布防，浏览器打开就能玩，已开源"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Mirror Earth 镜像地球",
+  "url": "https://www.spawn.co/@mattshumer/earth?room=local",
+  "author": "@mattshumer_",
+  "author_url": "https://x.com/mattshumer_",
+  "likes": "2.4k",
+  "desc": "整个地球可去可破坏，天气等与真实地球实时同步"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "8848 珠峰生存游戏",
+  "url": "https://everest.pplx.app",
+  "author": "@AravSrinivas",
+  "author_url": "https://x.com/AravSrinivas",
+  "likes": "2.1k",
+  "desc": "在珠穆朗玛峰上求生的浏览器游戏；Perplexity 多 Agent 模式做的，Fable 5.2 当总指挥、Gemini Neon 当子 Agent，总花费约 1,160 美元"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Portals 无尽传送门世界",
+  "url": "https://portals-endless-worlds.netlify.app/",
+  "author": "@emollick",
+  "author_url": "https://x.com/emollick",
+  "likes": "2.0k",
+  "desc": "2.5 万个 Agent 做出 450 多个代码 3D 世界，传送门相连自动漫游"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "LANTERNFALL",
+  "url": "https://loktar00.github.io/lanternfall/",
+  "author": "@loktar00",
+  "author_url": "https://x.com/loktar00",
+  "likes": "1.4k",
+  "desc": "整个游戏连动画、模型都由它生成，敌人死亡的特效很细"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Goku: Four-Star Road 悟空：四星之路",
+  "url": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
+  "author": "@aniketjart",
+  "author_url": "https://x.com/aniketjart",
+  "likes": "1.4k",
+  "desc": "照着龙珠红缎带军篇做的同人动作游戏，three.js 写的，目前能玩前两张地图"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "VICE '86 霓虹 1986 迈阿密开放世界驾驶",
+  "url": "https://heat.pplx.app",
+  "author": "@AravSrinivas",
+  "author_url": "https://x.com/AravSrinivas",
+  "likes": "1.3k",
+  "desc": "浏览器里跑的开放世界驾驶游戏，没用游戏引擎和 three.js，自己写的 WebGL2 渲染器，城市、车、雨和引擎声全是代码生成，约 6.3 万行 JavaScript"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "雾锁山门 3D 动作游戏",
+  "url": "https://op7418.github.io/guizang-game-skill/",
+  "author": "@op7418",
+  "author_url": "https://x.com/op7418",
+  "likes": "1.2k",
+  "desc": "一个下午、45 亿 token；模型、场景、动作都是它做的，全部装在一个 30MB 的 HTML 里"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Voidlight Depths 太空地牢探险",
+  "url": "https://kevintngo.github.io/voidlight/",
+  "author": "@kevin_t_ngo",
+  "author_url": "https://x.com/kevin_t_ngo",
+  "likes": "1.2k",
+  "desc": "太空题材的地牢探险游戏，整个游戏是一个 164kB 的 HTML 文件，没有任何素材，贴图、模型和音效全由代码生成"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Rooftop Rally 天台匹克球（Unreal 5.9）",
+  "url": "https://wavedash.com/games/rooftop-rally",
+  "author": "@chongdashu",
+  "author_url": "https://x.com/chongdashu",
+  "likes": "1.1k",
+  "desc": "Fable 5.2 + Unreal Engine 5.9 预览版；角色用 Tripo，其余资产和关卡都是它做的"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "Little City 手绘小城建造",
+  "url": "https://littlecity.io",
+  "author": "@sprezzyyy",
+  "author_url": "https://x.com/sprezzyyy",
+  "likes": "1.0k",
+  "desc": "受 Townscaper 启发的沙盒造城游戏：放下几个方块，它们自己变成手绘风的小镇并活起来，浏览器打开就能玩"
+ },
+ {
+  "section": "🎮 游戏",
+  "title": "GTA Shenzhen GTA 版深圳全城",
+  "url": "https://gtashenzhen.com",
+  "author": "@KinGao476942",
+  "author_url": "https://x.com/KinGao476942",
+  "likes": "1.0k",
+  "desc": "按 OSM 实景数据建出的深圳全城：8.3 万栋楼、6.2 万条路，能在天上飞、落地开车、搜地点导航，晚上还能开全城灯光秀；Fable 5.2 加 Tripo 做了三天"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Blender 房间里的「Claude App」网页",
+  "url": "https://claude.ai/artifact/QGWUAjRrzRzZWGcQzSMLfa",
+  "author": "@rileybrown",
+  "author_url": "https://x.com/rileybrown",
+  "likes": "7.1k",
+  "desc": "一条提示词建整个房间并渲 4K；链接是笔记本屏幕上那个仿 Claude App 的网页"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Papertrails 走到哪立到哪的立体书世界",
+  "url": "https://xikhar.github.io/papertrails/",
+  "author": "@xikhar",
+  "author_url": "https://x.com/xikhar",
+  "likes": "2.4k",
+  "desc": "小纸人往前走，树、房子、山丘像翻立体书一样从地面立起来，沙漠、雪地、森林和昼夜无限延伸；Fable 5.2 和 Opus 5.5 配 three.js 做的"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Painted Valley 吉卜力风山谷",
+  "url": "https://patch.gg/blendi/painted-valley",
+  "author": "@BlendiByl",
+  "author_url": "https://x.com/BlendiByl",
+  "likes": "1.8k",
+  "desc": "可以走进去的手绘风场景；开源"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Pocket City 能转着看的手绘街角小城",
+  "url": "https://april-zhu.com/pocketcity",
+  "author": "@Aprilzz423",
+  "author_url": "https://x.com/Aprilzz423",
+  "likes": "1.3k",
+  "desc": "把任意一个街角变成能转着看的手绘小城：按 OpenStreetMap 实测，带当地的天气和四季，有阿姆斯特丹、上海、京都、新加坡等；Fable 5.2 和 GPT-6.2 Astra 一起做"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Ancient Babylon 古巴比伦城",
+  "url": "https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28",
+  "author": "@literallydenis",
+  "author_url": "https://x.com/literallydenis",
+  "likes": "1.2k",
+  "desc": "公元前 600 年的巴比伦，它自己查史料和建筑图纸，跑了 8 小时，能自由逛"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "印度班加罗尔 Indiranagar 1 平方公里",
+  "url": "https://indiranagar-live.vercel.app",
+  "author": "@anshu4321",
+  "author_url": "https://x.com/anshu4321",
+  "likes": "1.2k",
+  "desc": "用他们的地图数据 + 一条提示词"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Rome, AD 320 古罗马",
+  "url": "https://fable-rome.surge.sh/",
+  "author": "@petergostev",
+  "author_url": "https://x.com/petergostev",
+  "likes": "974",
+  "desc": "一条提示词，Fable 5.2 Max 跑了一夜，花费 $2,618"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Room at Dawn 黎明的卧室",
+  "url": "https://github.com/Leonxlnx/room-at-dawn",
+  "author": "@LexnLin",
+  "author_url": "https://x.com/LexnLin",
+  "likes": "856",
+  "desc": "three.js 写的写实卧室，没用任何现成模型和贴图，全是代码生成"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "ER-6 火星车地形探索",
+  "url": "https://fable-rover.vercel.app",
+  "author": "@DilumSanjaya",
+  "author_url": "https://x.com/DilumSanjaya",
+  "likes": "844",
+  "desc": "让它设计 NASA 火星车那种摇臂-转向架悬挂，再模拟它在外星地形上自动行驶"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Exponential 第一人称飞船",
+  "url": "http://exponential.scottsun.io",
+  "author": "@scottstts",
+  "author_url": "https://x.com/scottstts",
+  "likes": "809",
+  "desc": "Fable 5.2 打底、再用 neon 持续打磨的第一人称 3D 飞船体验，基于 WebGPU、物理光照和空间音效；在浏览器里从内到外探索一艘完整的飞船"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Ship 42 Catch 星舰筷子夹回收",
+  "url": "https://ship-42-catch.netlify.app/",
+  "author": "@emollick",
+  "author_url": "https://x.com/emollick",
+  "likes": "737",
+  "desc": "让 Fable 和 Opus 找来星舰被发射塔「筷子」夹住的视频，把最后 40 秒用 three.js 高细节重现，能切换视角"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "The Blue Hour 装饰艺术风的夜色城市",
+  "url": "https://patch.gg/play/blendi/the-blue-hour",
+  "author": "@BlendiByl",
+  "author_url": "https://x.com/BlendiByl",
+  "likes": "664",
+  "desc": "照着《蝙蝠侠》动画版的装饰艺术风格做的 3D 场景，全部由代码画出；开源"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Cloud Surfing 在云海上冲浪",
+  "url": "https://aureliengmz.github.io/cloud-surfing/",
+  "author": "@Aurelien_Gz",
+  "author_url": "https://x.com/Aurelien_Gz",
+  "likes": "556",
+  "desc": "用 Fable 5.2 做的云上冲浪实验，浏览器里能玩，已开源"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Fire in Ice 冰中之火",
+  "url": "https://supernatural-ft.vercel.app/fire-in-ice",
+  "author": "@tkm_hmng8",
+  "author_url": "https://x.com/tkm_hmng8",
+  "likes": "550",
+  "desc": "冰块里燃烧的火焰，不用 three.js，纯 WebGPU 写的写实效果"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Walking Block 会走路的苏联公寓楼",
+  "url": "https://github.com/Leonxlnx/walking-block",
+  "author": "@LexnLin",
+  "author_url": "https://x.com/LexnLin",
+  "likes": "420",
+  "desc": "长着八条机械腿的苏联板楼在暮色雾气里穿过湿地，几何、贴图、着色器全是 three.js 代码，还渲染了一段 45 秒短片"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "湾区 250 年",
+  "url": "https://bay.theojaffee.net",
+  "author": "@theojaffee",
+  "author_url": "https://x.com/theojaffee",
+  "likes": "388",
+  "desc": "缩放到任意城市或街区，选 1769 年以来的任一年看当时的样子"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "程序化手臂绑定",
+  "url": "http://procedural-arm-rig.vercel.app",
+  "author": "@apekshik",
+  "author_url": "https://x.com/apekshik",
+  "likes": "326",
+  "desc": "不做 3A 大作，只把一条手臂做到极致：骨架、权重、IK，握拳时肌肉会鼓起"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "The Garden 夏至花园",
+  "url": "https://samg-coder.github.io/solstice-garden/",
+  "author": "@SamGCoder",
+  "author_url": "https://x.com/SamGCoder",
+  "likes": "297",
+  "desc": "Rust 编译成 WASM、用 WebGPU 渲染的花园"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "紫曜宫 Chill Taoist Vibe 道教小山",
+  "url": "http://taoistvibe.com",
+  "author": "@qiqileyuan",
+  "author_url": "https://x.com/qiqileyuan",
+  "likes": "252",
+  "desc": "吉卜力画风的道观小山：跟着老道人上山，烧香、求签、打坐、站桩，或者坐在摇椅上看四季变化；神像和主角模型用 Tripo3D，其余全是代码生成"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "A Journey 奥尼尔圆筒里的冲浪世界",
+  "url": "https://opengame.io/@ball-zee/a-journey",
+  "author": "@KaladinOG",
+  "author_url": "https://x.com/KaladinOG",
+  "likes": "244",
+  "desc": "在奥尼尔圆筒太空殖民地内壁上滑行探索：沙漠、雪地和草甸，可以踩滑板也可以背喷气背包；three.js + WebGPU，几天里用 Fable 5.2 做的"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Light & Debris 光与碎片",
+  "url": "https://nkondo-ft.github.io/light-and-debris/",
+  "author": "@Nkondo_funtech",
+  "author_url": "https://x.com/Nkondo_funtech",
+  "likes": "237",
+  "desc": "用光标的光推开十几万块碎片；每块碎片的位置、速度和旋转都交给 WebGPU 计算着色器在显卡上算，不占 CPU，网页里也跑得动"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "Hidden Layers 玻璃温室里的透翅蝶",
+  "url": "https://butterfly.kyzo.io",
+  "author": "@ky__zo",
+  "author_url": "https://x.com/ky__zo",
+  "likes": "230",
+  "desc": "滚动页面跟着一只飞不出玻璃温室的透翅蝶穿过六个世界，纯 three.js，没有模型文件和贴图；花了 13.2 亿 token、905 美元 API 费用"
+ },
+ {
+  "section": "🌍 3D 世界与场景",
+  "title": "能走进去的 Claude 演示间",
+  "url": "https://claude.ai/artifact/R6YBDkAm2GjAC5A65D9djx",
+  "author": "@dfeinition",
+  "author_url": "https://x.com/dfeinition",
+  "likes": "215",
+  "desc": "✨ 获取提示词"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Claudia Gallery",
+  "url": "https://claudia.gallery",
+  "author": "@anabology",
+  "author_url": "https://x.com/anabology",
+  "likes": "5.6k",
+  "desc": "让它做「梦想中的视频」，9 小时两轮"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Robotics Lab 机器人开发板实验室",
+  "url": "http://robotics-lab-app.vercel.app",
+  "author": "@0xMovez",
+  "author_url": "https://x.com/0xMovez",
+  "likes": "4.7k",
+  "desc": "8 块真实开发板的 3D 模型，逐件装芯片、焊接、接电路"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "House Bangers 浩室舞曲生成器",
+  "url": "https://claude.ai/artifact/N6bSgS4ZH5ifFQfg8sm4dv",
+  "author": "@deedydas",
+  "author_url": "https://x.com/deedydas",
+  "likes": "4.0k",
+  "desc": "学完乐理后每种乐器试上千种节奏挑最好的，编成 72 小节的浩室舞曲，要开声音"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "76 个单文件 HTML 视觉作品集",
+  "url": "https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/",
+  "author": "@MiaAI_lab",
+  "author_url": "https://x.com/MiaAI_lab",
+  "likes": "2.6k",
+  "desc": "每个都附原始提示词"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Keep 像素世界密码强度条",
+  "url": "https://pixel-worlds.vercel.app/keep/",
+  "author": "@crtvTeknologist",
+  "author_url": "https://x.com/crtvTeknologist",
+  "likes": "1.6k",
+  "desc": "把密码强度条做成一个活的像素世界"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Sakuga Set 动画感 UI 控件",
+  "url": "https://sakuga-vfx.vercel.app",
+  "author": "@crtvTeknologist",
+  "author_url": "https://x.com/crtvTeknologist",
+  "likes": "1.5k",
+  "desc": "12 个像日本动画一样有反应的 UI 控件：按钮压扁落地带「ドン!」，开关拖影溅开，滑块后面卷起云团；特效全是代码画的，单文件无依赖"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "X-Ray Mirror X 光镜子",
+  "url": "https://hashem-al-ghaili.github.io/xray-mirror/",
+  "author": "@HashemGhaili",
+  "author_url": "https://x.com/HashemGhaili",
+  "likes": "1.4k",
+  "desc": "摄像头对着脸，实时看到头骨、大脑和肌肉；张嘴下巴跟着动，举起手能看到手骨，画面不出本机"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "动物也上班 3D 电子手帐",
+  "url": "https://xianxie6.github.io/animals-planner-2027/",
+  "author": "@Xian0063",
+  "author_url": "https://x.com/Xian0063",
+  "likes": "1.2k",
+  "desc": "把实体手帐做成 3D：拖动翻页、点日期直接写、90 枚贴纸能撕能贴；Opus 5.5 搭骨架，Fable 5.2 对照实拍精修材质"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "RoverKit 机器人小车教学",
+  "url": "https://roverkit.vercel.app",
+  "author": "@DilumSanjaya",
+  "author_url": "https://x.com/DilumSanjaya",
+  "likes": "1.2k",
+  "desc": "一步步教你造机器人小车：带模拟器、可自定义场地和图解代码，支持 Arduino 和 ESP32"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Spine Menu 菜单动效",
+  "url": "https://uberdesigner.ai/t/spine-menu",
+  "author": "@seanaiux",
+  "author_url": "https://x.com/seanaiux",
+  "likes": "1.2k",
+  "desc": "页面附提示词"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "PULP AI 原生音频工作站",
+  "url": "https://github.com/AlexAtFF/pulp-daw-public",
+  "author": "@The_Alex",
+  "author_url": "https://x.com/The_Alex",
+  "likes": "948",
+  "desc": "Windows 原生 DAW；让 Claude 做音乐时它会自己打开这个工作站编曲"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Chatarunga 零依赖 Rust 象棋引擎",
+  "url": "https://github.com/deedy/chess-chatarunga",
+  "author": "@deedydas",
+  "author_url": "https://x.com/deedydas",
+  "likes": "907",
+  "desc": "从零用 Rust 写的国际象棋引擎，零依赖，ELO 3533，能排进全球前 50–100；对阵头号引擎 Stockfish 胜率 37%、7% 的对局能将死它；全部开源，约 50 美元算力由 Fable 搭配其他工具写成"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Ambient Town 氛围音乐工作站",
+  "url": "https://frontier.every.to/experiments/ambient-town",
+  "author": "@kieranklaassen",
+  "author_url": "https://x.com/kieranklaassen",
+  "likes": "896",
+  "desc": "前电影配乐师花一周晚上做的 DAW：支持 Ableton Push、多路麦克风、效果器，还有一起作曲的 Agent；页面里点 Try it"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Hexagonal Earth 六边形拼成的地球沙盘",
+  "url": "https://hexagonal.earth",
+  "author": "@avsa",
+  "author_url": "https://x.com/avsa",
+  "likes": "757",
+  "desc": "用海拔、洋深、湿度、风、河流等真实数据搭出的六边形世界地图；上面几百种小物件是 Fable 5.2 一个个生成的 3D 像素点云，再由它自己摆进场景"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "印度维生素该买哪些",
+  "url": "https://itspsneha.com/supplements",
+  "author": "@itspsneha",
+  "author_url": "https://x.com/itspsneha",
+  "likes": "738",
+  "desc": "读了 109 批检测报告做成的指南页"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "写作史（交互片）",
+  "url": "https://v2.video/riley/the-history-of-writing/v1",
+  "author": "@rileybrown",
+  "author_url": "https://x.com/rileybrown",
+  "likes": "665",
+  "desc": "一条提示词"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Pachinko Noise Synth 柏青哥风噪音模块合成器",
+  "url": "https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp",
+  "author": "@parhelion318",
+  "author_url": "https://x.com/parhelion318",
+  "likes": "630",
+  "desc": "受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Auden 1941 年失传诗歌课复原",
+  "url": "https://auden-english-135.netlify.app/",
+  "author": "@emollick",
+  "author_url": "https://x.com/emollick",
+  "likes": "592",
+  "desc": "让它复原诗人奥登 1941 年那门「人文学科最难」的课：从互联网档案馆的旧书和零散笔记里拼出可读的课程"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "omage-1 浏览器里的 OP-1 Field 合成器",
+  "url": "https://omage1.xyz",
+  "author": "@jamesmbickerton",
+  "author_url": "https://x.com/jamesmbickerton",
+  "likes": "571",
+  "desc": "把 Teenage Engineering 的 OP-1 Field 做成浏览器应用的非官方致敬版，打开就能弹"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Breakcore 视频采样器",
+  "url": "https://claude.ai/artifact/4P1urBdptp6gWiJo3R6Vpv",
+  "author": "@parhelion318",
+  "author_url": "https://x.com/parhelion318",
+  "likes": "547",
+  "desc": "在浏览器里把视频片段切碎、重排成 breakcore 节奏的采样器"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Christmas Cards 互动圣诞贺卡",
+  "url": "https://www.bubbbly.com/christmas-cards",
+  "author": "@ann_nnng",
+  "author_url": "https://x.com/ann_nnng",
+  "likes": "488",
+  "desc": "一组可以互动的圣诞贺卡，比如围红围巾的猫在窗台上看雪"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Kastle Sim 口袋模块合成器模拟",
+  "url": "https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq",
+  "author": "@parhelion318",
+  "author_url": "https://x.com/parhelion318",
+  "likes": "468",
+  "desc": "在浏览器里模拟 Bastl Kastle 迷你模块合成器，能接线、拧旋钮出声"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "Where is everybody? 费米悖论调查",
+  "url": "https://where-is-everybody-fermi.netlify.app/",
+  "author": "@emollick",
+  "author_url": "https://x.com/emollick",
+  "likes": "458",
+  "desc": "让它「解决费米悖论」：整理数据、检验假说、接受批评后给出最可能的答案"
+ },
+ {
+  "section": "🧰 网页与工具",
+  "title": "加拉塔萨雷球场座位视角",
+  "url": "https://gsplan.org",
+  "author": "@molenbeek84",
+  "author_url": "https://x.com/molenbeek84",
+  "likes": "428",
+  "desc": "买票前看 RAMS Park 每个看台位置看到的球场"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "Crimson Loong 赤龙：90 秒巨龙短片",
+  "url": "https://github.com/ChetasLua/crimson-loong",
+  "author": "@chetaslua",
+  "author_url": "https://x.com/chetaslua",
+  "likes": "3.7k",
+  "desc": "three.js 纯代码的 90 秒巨龙短片，没有任何外部素材"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "Cat Garden 猫眼里的植物园",
+  "url": "https://github.com/BubbleBrainBB/awesome-fable-5.2/tree/main/cat-garden",
+  "author": "@BubbleBrain",
+  "author_url": "https://x.com/BubbleBrain",
+  "likes": "1.4k",
+  "desc": "110 秒一镜到底短片：猫钻进植物园一路看、闻、扑；画面由自己写的路径追踪器渲染，声音用 numpy 合成，没用任何素材"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "Robovac POV 扫地机器人视角短片",
+  "url": "https://github.com/moritzkremb/robovac-pov",
+  "author": "@moritzkremb",
+  "author_url": "https://x.com/moritzkremb",
+  "likes": "465",
+  "desc": "53 秒扫地机器人第一视角的写实短片，全用代码生成：C++ 写的场景和 GPU 路径追踪器，模拟镜头、对焦、运动模糊和颗粒，地毯约 90 万根纤维，声音用 Python 合成"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "Shred Kit 碎纸动画模板",
+  "url": "https://github.com/amirmushichge/shred-kit",
+  "author": "@AmirMushich",
+  "author_url": "https://x.com/AmirMushich",
+  "likes": "445",
+  "desc": "Fable 5.2 + Blender 做的 8 秒碎纸短片，做成了免费模板"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "骑车的鹈鹕：60 秒手绘风短片",
+  "url": "https://github.com/ChetasLua/pelican-riding-a-bicycle",
+  "author": "@chetaslua",
+  "author_url": "https://x.com/chetaslua",
+  "likes": "361",
+  "desc": "一个 HTML 文件，画面和声音全是代码，没有图片、音频和库"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "Mechanical Moon 机械月亮",
+  "url": "https://github.com/Leonxlnx/mechanical-moon",
+  "author": "@LexnLin",
+  "author_url": "https://x.com/LexnLin",
+  "likes": "361",
+  "desc": "45 秒 Blender 程序化短片：裂开的月亮里藏着一座金色发条巨构，全用 Python 脚本搭建，EEVEE 渲染"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "Castle Cinematic 悬崖古堡",
+  "url": "https://github.com/Leonxlnx/castle-cinematic",
+  "author": "@LexnLin",
+  "author_url": "https://x.com/LexnLin",
+  "likes": "328",
+  "desc": "45 秒 4K 短片：夕阳下悬崖上的哥特古堡，每一帧都是 Blender 里约 9000 行 Python 生成，没用现成模型和贴图"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "桃太郎：不用视频生成 AI 的动画短片",
+  "url": "https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44",
+  "author": "@nakazakifam",
+  "author_url": "https://x.com/nakazakifam",
+  "likes": "327",
+  "desc": "不用视频生成 AI 做的动画风短片，多个场景连成桃太郎的故事：背景用 3D 搭，赛璐璐图层叠在空间里做出立体感，火焰、蒸汽、光也用代码画；Claude Code（Opus 5.5 / Fable 5.2）+ three.js"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "One Sweep 78 秒动漫打斗",
+  "url": "https://github.com/anstapnever/one-sweep",
+  "author": "@anstapnever",
+  "author_url": "https://x.com/anstapnever",
+  "likes": "251",
+  "desc": "纯 Three.js 代码，6 组 Agent 并行；作者写的是「Fable 5.5」"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "圆珠笔微距 ASMR",
+  "url": "https://github.com/crossps/ballpoint",
+  "author": "@camperaigg",
+  "author_url": "https://x.com/camperaigg",
+  "likes": "244",
+  "desc": "开源证明不是视频模型生成"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "哥斯拉之夜",
+  "url": "https://github.com/ChetasLua/godzilla-nights",
+  "author": "@chetaslua",
+  "author_url": "https://x.com/chetaslua",
+  "likes": "230",
+  "desc": "纯代码画图加动画"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "Ink Dragon 一滴墨化成龙",
+  "url": "https://github.com/Leonxlnx/ink-dragon",
+  "author": "@LexnLin",
+  "author_url": "https://x.com/LexnLin",
+  "likes": "214",
+  "desc": "45 秒 Blender 短片：一滴墨落进水里化成一条龙；墨水模拟、体积和渲染全由 Python 脚本生成"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "The Last Good Pelican 最后一只画对的鹈鹕",
+  "url": "https://github.com/ChetasLua/the-last-good-pelican-fable-5.2",
+  "author": "@chetaslua",
+  "author_url": "https://x.com/chetaslua",
+  "likes": "144",
+  "desc": "60 秒手绘风短片，一个离线 HTML 文件：每出一个新模型就有一只骑车的鹈鹕被画出来当测试题，这是唯一画对的那只疲惫的一天；画面全用 Canvas 2D，声音全用 Web Audio 合成"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "Dragon of a Thousand Peaks 千峰之龙",
+  "url": "https://github.com/0xCodez/thousand-peaks",
+  "author": "@0xMovez",
+  "author_url": "https://x.com/0xMovez",
+  "likes": "139",
+  "desc": "90 秒纯 three.js 打斗短片，无素材无视频模型；Fable 当导演带 8 个并行 Agent，音乐音效也是代码合成"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "Koi Pond Keycap 键帽里的锦鲤池",
+  "url": "https://github.com/Leonxlnx/koi-pond-keycap",
+  "author": "@LexnLin",
+  "author_url": "https://x.com/LexnLin",
+  "likes": "134",
+  "desc": "45 秒 Blender 短片：透明树脂键帽里装着一方锦鲤池，手指按下去水面起涟漪、锦鲤四散；全程 Python 程序化生成，没用外部模型和贴图"
+ },
+ {
+  "section": "🎬 动画与短片（附源码）",
+  "title": "Blackout 79 秒动漫",
+  "url": "https://github.com/anstapnever/blackout",
+  "author": "@anstapnever",
+  "author_url": "https://x.com/anstapnever",
+  "likes": "116",
+  "desc": "📝 作者公开的提示词（免费）"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "官方：预发布测试期间的各领域项目合集",
+  "url": "https://x.com/claudeai/status/2119899459761131615",
+  "author": "@claudeai",
+  "author_url": "https://x.com/claudeai",
+  "likes": "43.0k",
+  "desc": "✨ 获取提示词"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "用 3D 短片讲芝诺悖论：手指为什么永远碰不到",
+  "url": "https://x.com/anxuanng/status/2120088745139638375",
+  "author": "@anxuanng",
+  "author_url": "https://x.com/anxuanng",
+  "likes": "9.9k",
+  "desc": "✨ 获取提示词"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "发明新曲式：一首形状像训练过程的交响曲",
+  "url": "https://x.com/imjustnewatai/status/2120383964686729410",
+  "author": "@imjustnewatai",
+  "author_url": "https://x.com/imjustnewatai",
+  "likes": "9.6k",
+  "desc": "✨ 获取提示词"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "把 2D 平面图变成能逛的 3D 漫游",
+  "url": "https://x.com/everestchris6/status/2120175941616128277",
+  "author": "@everestchris6",
+  "author_url": "https://x.com/everestchris6",
+  "likes": "7.3k",
+  "desc": "📝 作者公开的提示词（免费）"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "它真的会做设计：一整套记账分账 App 的界面组件",
+  "url": "https://x.com/dominikmartn/status/2120154832694858224",
+  "author": "@dominikmartn",
+  "author_url": "https://x.com/dominikmartn",
+  "likes": "7.2k",
+  "desc": "✨ 获取提示词"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "「拿出你现在最强的视频」",
+  "url": "https://x.com/suna_gaku/status/2119952985933697063",
+  "author": "@suna_gaku",
+  "author_url": "https://x.com/suna_gaku",
+  "likes": "6.8k",
+  "desc": "📝 作者公开的提示词（免费）"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "用代码临摹一幅画，问它是不是透了原图，它说原图这里有斑、它的没有",
+  "url": "https://x.com/yohakutoink/status/2120824797215310208",
+  "author": "@yohakutoink",
+  "author_url": "https://x.com/yohakutoink",
+  "likes": "6.5k",
+  "desc": "✨ 获取提示词"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "用 Tripo 做 3D 模型，再让它做出手游风格的大厅界面，反馈两三次，背景和运镜都在对话里交代",
+  "url": "https://x.com/Dstudio_ai/status/2122569461547098595",
+  "author": "@Dstudio_ai",
+  "author_url": "https://x.com/Dstudio_ai",
+  "likes": "5.4k",
+  "desc": ""
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "录下自己唱和吹口哨的每一个音，64 段单音拼起来就能用人声演奏几乎任何歌曲，视频里没有放任何原曲",
+  "url": "https://x.com/aj_dev_smith/status/2122538394710687871",
+  "author": "@aj_dev_smith",
+  "author_url": "https://x.com/aj_dev_smith",
+  "likes": "5.3k",
+  "desc": ""
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "让 Fable 5.2 不用文字来讲代数量子引力",
+  "url": "https://x.com/cammakingminds/status/2126813929586471129",
+  "author": "@cammakingminds",
+  "author_url": "https://x.com/cammakingminds",
+  "likes": "5.1k",
+  "desc": ""
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "一句话让它「用尽全力做一段让人不舒服的视频」",
+  "url": "https://x.com/matabee_GTO/status/2120995946372985144",
+  "author": "@matabee_GTO",
+  "author_url": "https://x.com/matabee_GTO",
+  "likes": "5.0k",
+  "desc": "📝 作者公开的提示词（免费）"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "像素风的高斯泼溅场景，用 Fable 5.2 做的",
+  "url": "https://x.com/JungleSilicon/status/2121782359901212987",
+  "author": "@JungleSilicon",
+  "author_url": "https://x.com/JungleSilicon",
+  "likes": "5.0k",
+  "desc": ""
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "三个 Fable 5.2 Agent 花 7 小时 41 分钟造一台电脑",
+  "url": "https://x.com/MrTacticalX/status/2121082861902070130",
+  "author": "@MrTacticalX",
+  "author_url": "https://x.com/MrTacticalX",
+  "likes": "4.6k",
+  "desc": "✨ 获取提示词"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "让 Fable 5.2 用 Python 给自己做一副嗓音",
+  "url": "https://x.com/kevin_t_ngo/status/2123980980994318416",
+  "author": "@kevin_t_ngo",
+  "author_url": "https://x.com/kevin_t_ngo",
+  "likes": "4.4k",
+  "desc": ""
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "Atlas + Fable 5.2 + three.js",
+  "url": "https://x.com/XRarchitect/status/2120947265007440052",
+  "author": "@XRarchitect",
+  "author_url": "https://x.com/XRarchitect",
+  "likes": "4.4k",
+  "desc": "✨ 获取提示词"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "问 Fable 5.2「如果 P=NP 会意味着什么」，它直接做成了一支讲解视频",
+  "url": "https://x.com/imjustnewatai/status/2126818230882763124",
+  "author": "@imjustnewatai",
+  "author_url": "https://x.com/imjustnewatai",
+  "likes": "4.3k",
+  "desc": ""
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "一周、6,528 美元的 Fable 5.2 token，在 Unreal Engine 5.9 里从零做出的游戏：五个种族、16 个带战斗的任务、AI 玩家、6 种能滑翔的坐骑",
+  "url": "https://x.com/Stefan_3D_AI/status/2125143321098264592",
+  "author": "@Stefan_3D_AI",
+  "author_url": "https://x.com/Stefan_3D_AI",
+  "likes": "3.9k",
+  "desc": ""
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "只说一句「用上你现在全部的本事，做一段让人笑出来的视频」，它做出一段 64 秒的彩色小团子动画",
+  "url": "https://x.com/shiromamono/status/2122473903100731694",
+  "author": "@shiromamono",
+  "author_url": "https://x.com/shiromamono",
+  "likes": "3.8k",
+  "desc": ""
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "OpenCode 设计师做的角色引擎：每场戏是脚本不是画，角色、画风、姿势、神态和设计细节一键切换（同事 @thdxr 说是用原版 opencode 加 Fable 5.2 做的）",
+  "url": "https://x.com/iamdavidhill/status/2124986830236106897",
+  "author": "@iamdavidhill",
+  "author_url": "https://x.com/iamdavidhill",
+  "likes": "3.7k",
+  "desc": ""
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "花了一周和大量额度，Claude 训出一个能塞进 3.2 MB Game Boy 卡带的 600 万参数小模型：卡带里能和一只懂美国独立战争的雀鸟对话",
+  "url": "https://x.com/timhwang/status/2122011842549600506",
+  "author": "@timhwang",
+  "author_url": "https://x.com/timhwang",
+  "likes": "3.4k",
+  "desc": ""
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "让 Fable 5.2 在 Blender 里搭一场《环太平洋》式的 3D 打斗，再用 Higgsfield HappyWan 做成 45 秒动画，花了 2.25 美元",
+  "url": "https://x.com/mattshumer_/status/2129971500069376493",
+  "author": "@mattshumer_",
+  "author_url": "https://x.com/mattshumer_",
+  "likes": "3.3k",
+  "desc": ""
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "计算机图形学发展史动画",
+  "url": "https://x.com/aollivier82/status/2120260208245043663",
+  "author": "@aollivier82",
+  "author_url": "https://x.com/aollivier82",
+  "likes": "3.2k",
+  "desc": "✨ 获取提示词"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "不会写代码的人做的开放世界《Age of Dragon》",
+  "url": "https://x.com/M__Houser/status/2120253236309569696",
+  "author": "@M__Houser",
+  "author_url": "https://x.com/M__Houser",
+  "likes": "2.8k",
+  "desc": "✨ 获取提示词"
+ },
+ {
+  "section": "📺 只有视频",
+  "title": "Blender MCP + Fable 5.2 做的 15 秒短片：走过一座老旧车站的月台，建模到渲染全由 AI 写的程序驱动，不是视频生成",
+  "url": "https://x.com/hayashimon1/status/2121943011525624151",
+  "author": "@hayashimon1",
+  "author_url": "https://x.com/hayashimon1",
+  "likes": "2.7k",
+  "desc": ""
+ }
+]
