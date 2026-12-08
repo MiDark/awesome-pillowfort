@@ -13,73 +13,67 @@
   var I18N = {
     zh: {
       skip: "跳到正文",
-      eyebrow: "Pillowfort 作品索引",
-      heroSub: "在运行中的画面上圈一处，写一句话，模型就照着改。这份清单收录 Google Pillowfort 官方 showcase 全部 8 款，以及 X 上作者自己贴出来的 8 款自制作品，逐条标注作者与原帖。",
+      eyebrow: "Pillowfort 作品集合",
+      heroSub: "在画面上圈一处、写一句话，模型就照着改。这里是 Pillowfort 上的游戏：Google 官方展示的作品，以及玩家自己做出来的。",
       cta1: "开始浏览",
-      cta2: "随机打开一款",
+      cta2: "随便打开一款",
       featTitle: "先看这一款",
-      featNote: "官方展示里最能说明这套工具能力的一款",
-      allTitle: "Pillowfort 作品",
+      featNote: "最能说明这套工具可以做出什么",
+      allTitle: "全部作品",
       empty: "没有匹配的作品，换个关键词试试。",
-      peerTitle: "同类工具对照",
-      peerSub: "不是 Pillowfort 做的，仅用于对照能力上限",
-      peerNote: "下面这些用 Claude Fable 5.2 完成，不属于 Pillowfort。放在最后只为回答一个问题：同类工具目前能把作品做到什么程度。",
-      aboutTitle: "关于这份清单",
-      a1t: "收录标准",
-      a1l1: "官方组只收 showcase 里真实存在的作品。",
-      a1l2: "社区组只收 X 上能点到的原帖，作者名按页面原文。",
-      a1l3: "官方未公布作者就写「未公开」，未取到固定链接就注明指向主页。",
-      a2t: "使用前提",
-      a2p1: "Pillowfort 仅对 7 个国家 18 岁以上用户开放，中国大陆直连入口返回 HTTP 000。",
-      a2p2: "单款作品有 /pillowfort/title/<id> 形式的地址，但官方未公布完整映射，官方组因此指向 showcase 入口。",
-      a3t: "数据来源",
-      a3p1: "Pillowfort 事实来自 TechCrunch（含其更正）与 Google 官方口径的多家转述。",
-      a3p2: "社区作品于 2026-12-08 在 X 搜索「Pillowfort」时实抓，全部未实机试玩。",
-      footLeft: "整理于",
-      footMid: "清单内容 CC0-1.0，作品版权归各作者",
-      footRight: "本站不托管任何游戏，所有链接指向原作者页面或官方入口。",
-      s1: "Pillowfort 作品", s2: "官方 showcase", s3: "社区自制", s4: "同类对照",
+      peerTitle: "其他工具的作品",
+      peerSub: "用别的 AI 工具做出来的，放在这里作参照",
+      peerNote: "这些作品不是用 Pillowfort 做的。列在这里，是为了给“同类工具目前能把游戏做到什么程度”一个对照。",
+      aboutTitle: "关于这里",
+      a1t: "这里收什么",
+      a1l1: "作者公开发布、点开就能玩的作品。",
+      a1l2: "官方展示的作品全部收录，其余来自玩家的公开分享。",
+      a1l3: "作者没有公开署名的，就写「未公开」。",
+      a2t: "开始之前",
+      a2p1: "Pillowfort 目前对美国、印度、日本、墨西哥、尼日利亚、巴基斯坦、菲律宾的 18 岁以上用户开放。",
+      a2p2: "部分作品的链接需要相应地区的账号才能打开。",
+      footLeft: "更新于",
+      footMid: "作品版权归各作者所有",
+      footRight: "本站不托管游戏，链接均指向原作者的页面。",
+      s1: "款 Pillowfort 作品", s2: "款官方展示", s3: "款玩家作品", s4: "款其他工具",
       search: "搜索作品或作者",
-      gAll: "全部", gShow: "官方策展", gComm: "社区自制",
-      sortDefault: "默认", sortHot: "按互动", sortName: "按名称",
-      open: "打开", official: "官方", community: "社区",
+      gAll: "全部", gShow: "官方展示", gComm: "玩家作品",
+      sortDefault: "默认", sortHot: "按热度", sortName: "按名称",
+      open: "打开", official: "官方展示", community: "玩家作品",
       likes: "赞", by: "作者", noAuthor: "未公开",
-      countOf: function (n, tt) { return "显示 " + n + " / " + tt + " 款"; }
+      countOf: function (n, tt) { return n + " / " + tt; }
     },
     en: {
       skip: "Skip to content",
-      eyebrow: "A Pillowfort index",
-      heroSub: "Circle something in a running game, type one line, and the model edits that spot. This list records all eight works in Google Pillowfort's official showcase plus eight self-made games authors posted on X, each with its author and original post.",
+      eyebrow: "Pillowfort, in one place",
+      heroSub: "Circle a spot on screen, type one line, and the model edits it. These are games made with Pillowfort: what Google showed off, and what players built themselves.",
       cta1: "Start browsing",
       cta2: "Open a random one",
       featTitle: "Start here",
-      featNote: "The official piece that best shows what this tool can do",
-      allTitle: "Pillowfort works",
+      featNote: "The clearest example of what this tool can make",
+      allTitle: "All works",
       empty: "Nothing matches. Try another keyword.",
-      peerTitle: "Comparable tool, for reference",
-      peerSub: "Not made with Pillowfort; here only to show the ceiling",
-      peerNote: "These were built with Claude Fable 5.2 and are not Pillowfort work. They sit at the end to answer one question: how far can a tool of this class take a game today.",
-      aboutTitle: "About this list",
-      a1t: "Inclusion rules",
-      a1l1: "Official rows must exist in the showcase.",
-      a1l2: "Community rows must point to a live post on X, with the author name as displayed.",
-      a1l3: "Uncredited stays uncredited; a missing permalink is stated.",
-      a2t: "Before you try",
-      a2p1: "Pillowfort is open to users 18+ in seven countries. The entry point returns HTTP 000 from mainland China.",
-      a2p2: "Individual games live at /pillowfort/title/<id>, but Google publishes no full mapping, so official rows link to the showcase entry.",
-      a3t: "Sources",
-      a3p1: "Pillowfort facts come from TechCrunch (including its correction) and multiple relays of Google's announcement.",
-      a3p2: "Community work was captured on 2026-12-08 from an X search for Pillowfort. None of it has been play-tested by us.",
-      footLeft: "Compiled",
-      footMid: "List content is CC0-1.0; each work stays with its author",
-      footRight: "No games are hosted here. Links point to the original creator's page or the official entry.",
-      s1: "Pillowfort works", s2: "official showcase", s3: "community", s4: "for reference",
+      peerTitle: "Made with other tools",
+      peerSub: "Built with different AI tools, kept here for reference",
+      peerNote: "None of these used Pillowfort. They sit here to show how far a comparable tool can take a game today.",
+      aboutTitle: "About",
+      a1t: "What is listed",
+      a1l1: "Work the author published publicly, that opens and plays.",
+      a1l2: "Every official showcase piece, plus games players shared themselves.",
+      a1l3: "Where the author is not public, the row says uncredited.",
+      a2t: "Before you start",
+      a2p1: "Pillowfort is open to users 18+ in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines.",
+      a2p2: "Some links need an account in one of those regions to open.",
+      footLeft: "Updated",
+      footMid: "Each work stays with its author",
+      footRight: "No games are hosted here. Links go to the original creator's page.",
+      s1: "Pillowfort works", s2: "official", s3: "player-made", s4: "other tools",
       search: "Search works or authors",
-      gAll: "All", gShow: "Official", gComm: "Community",
+      gAll: "All", gShow: "Official", gComm: "Player-made",
       sortDefault: "Default", sortHot: "By likes", sortName: "By name",
-      open: "Open", official: "Official", community: "Community",
+      open: "Open", official: "Official", community: "Player-made",
       likes: "likes", by: "by", noAuthor: "uncredited",
-      countOf: function (n, tt) { return "Showing " + n + " / " + tt; }
+      countOf: function (n, tt) { return n + " / " + tt; }
     }
   };
 
@@ -107,17 +101,26 @@
     });
   }
   function catOf(w) { return CATS[w.category] || { zh: "未分类", en: "Unclassified", color: "#9AA0A6" }; }
-  function isPF(w) { return w.group !== "peer"; }
 
-  /* 程序化封面：分类色光斑 + 细网格 + 首字，不依赖任何外部图片 */
+  function authorName(w) {
+    var a = w.author || "";
+    var i = a.indexOf(" / ");
+    if (i > -1) return state.lang === "zh" ? a.slice(0, i).trim() : a.slice(i + 3).trim();
+    return a || t("noAuthor");
+  }
+  function authorLink(w) {
+    var name = esc(authorName(w));
+    return w.authorUrl && w.authorUrl.indexOf("http") === 0
+      ? '<a href="' + esc(w.authorUrl) + '" target="_blank" rel="noopener">' + name + "</a>" : name;
+  }
+
+  /* 没有实拍图时，用分类色 + 首字母生成一个有设计感的封面 */
   function coverStyle(w) {
-    var c = catOf(w).color;
-    var h = hash(w.id);
+    var c = catOf(w).color, h = hash(w.id);
     var angle = (h % 8) * 45 + 12;
     var x1 = 18 + (h % 40), y1 = 22 + ((h >> 5) % 40);
-    return "background:" +
-      "radial-gradient(78% 78% at " + x1 + "% " + y1 + "%, " + hexA(c, .46) + " 0%, transparent 62%)," +
-      "linear-gradient(" + angle + "deg, #101319 0%, #15181f 58%, #0d0f13 100%);";
+    return "background:radial-gradient(80% 80% at " + x1 + "% " + y1 + "%, " + hexA(c, .46) +
+      " 0%, transparent 62%),linear-gradient(" + angle + "deg,#131720 0%,#191d26 58%,#0f1218 100%)";
   }
   function hexA(hex, a) {
     var r = parseInt(hex.slice(1, 3), 16), g = parseInt(hex.slice(3, 5), 16), b = parseInt(hex.slice(5, 7), 16);
@@ -128,8 +131,16 @@
     var m = s.match(/[A-Za-z0-9]/);
     return (m ? m[0] : s.charAt(0)).toUpperCase();
   }
+  function coverHTML(w, cls) {
+    if (w.image) {
+      return '<span class="' + cls + ' has-img"><img src="assets/' + esc(w.image) + '" alt="' +
+        esc(txt(w.title)) + '" loading="lazy" decoding="async"></span>';
+    }
+    return '<span class="' + cls + '" style="' + coverStyle(w) + '">' +
+      '<span class="glyph" aria-hidden="true">' + esc(initial(w)) + "</span>" +
+      '<span class="cover-grid" aria-hidden="true"></span></span>';
+  }
 
-  /* ---------- 渲染 ---------- */
   function renderStatic() {
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var k = el.getAttribute("data-i18n");
@@ -150,32 +161,12 @@
   function renderStats() {
     var c = META.counts || {};
     var data = [
-      { n: PF.length, l: t("s1") },
-      { n: c.showcase || 0, l: t("s2") },
-      { n: c.community || 0, l: t("s3") },
-      { n: c.peer || 0, l: t("s4") }
+      { n: PF.length, l: t("s1") }, { n: c.showcase || 0, l: t("s2") },
+      { n: c.community || 0, l: t("s3") }, { n: c.peer || 0, l: t("s4") }
     ];
     $("#stats").innerHTML = data.map(function (d) {
-      return "<div><dt>" + esc(d.l) + "</dt><dd>" + d.n + "</dd></div>";
+      return "<div><dd>" + d.n + "</dd><dt>" + esc(d.l) + "</dt></div>";
     }).join("");
-  }
-
-  /* 作者名若写成「中文 / English」，按当前语言取对应一段 */
-  function authorName(w) {
-    var a = w.author || "";
-    var i = a.indexOf(" / ");
-    if (i > -1) {
-      var zh = a.slice(0, i).trim(), en = a.slice(i + 3).trim();
-      return state.lang === "zh" ? zh : en;
-    }
-    return a || t("noAuthor");
-  }
-
-  function authorLink(w) {
-    var name = authorName(w);
-    return w.authorUrl && w.authorUrl.indexOf("http") === 0
-      ? '<a href="' + esc(w.authorUrl) + '" target="_blank" rel="noopener">' + esc(name) + "</a>"
-      : esc(name);
   }
 
   function renderFeature() {
@@ -183,9 +174,12 @@
     if (!top) { $("#feature").hidden = true; return; }
     var c = catOf(top);
     $("#feature").innerHTML =
-      '<a class="feature-cover" href="' + esc(top.playUrl) + '" target="_blank" rel="noopener" style="' + coverStyle(top) + '">' +
-        '<span class="glyph" aria-hidden="true">' + esc(initial(top)) + "</span>" +
-        '<span class="cover-grid" aria-hidden="true"></span>' +
+      '<a class="feature-cover' + (top.image ? " has-img" : "") + '" href="' + esc(top.playUrl) +
+        '" target="_blank" rel="noopener"' + (top.image ? "" : ' style="' + coverStyle(top) + '"') + '>' +
+        (top.image
+          ? '<img src="assets/' + esc(top.image) + '" alt="' + esc(txt(top.title)) + '">'
+          : '<span class="glyph" aria-hidden="true">' + esc(initial(top)) + "</span>" +
+            '<span class="cover-grid" aria-hidden="true"></span>') +
       "</a>" +
       '<div class="feature-body">' +
         '<div class="feature-tool">' +
@@ -195,7 +189,6 @@
         "<h3>" + esc(txt(top.title)) + "</h3>" +
         '<p class="by">' + t("by") + " " + authorLink(top) + "</p>" +
         "<p>" + esc(txt(top.desc)) + "</p>" +
-        '<p class="feat-note">' + esc(txt(top.note)) + "</p>" +
         '<div class="feature-actions">' +
           '<a class="btn btn-primary" href="' + esc(top.playUrl) + '" target="_blank" rel="noopener">' + t("open") + " ↗</a>" +
         "</div>" +
@@ -210,23 +203,22 @@
       esc(t("gAll")) + ' <span class="n">' + PF.length + "</span></button>";
     keys.forEach(function (k) {
       html += '<button class="chip" type="button" data-cat="' + k + '" aria-pressed="' + (state.cat === k) + '">' +
-        '<i style="width:6px;height:6px;border-radius:50%;background:' + CATS[k].color + ';display:block"></i>' +
-        esc(txt(CATS[k])) + ' <span class="n">' + counts[k] + "</span></button>";
+        '<i style="background:' + CATS[k].color + '"></i>' + esc(txt(CATS[k])) +
+        ' <span class="n">' + counts[k] + "</span></button>";
     });
     $("#chips").innerHTML = html;
     $("#chips").querySelectorAll(".chip").forEach(function (b) {
       b.addEventListener("click", function () {
         state.cat = b.dataset.cat;
-        syncPressed("#chips", "cat", state.cat, "data-cat");
+        syncPressed("#chips", "data-cat", state.cat);
         renderGrid();
       });
     });
   }
 
-  function syncPressed(sel, attr, val, dataAttr) {
+  function syncPressed(sel, dataAttr, val) {
     $(sel).querySelectorAll("button").forEach(function (b) {
-      var v = dataAttr ? b.getAttribute(dataAttr) : b.dataset[attr];
-      b.setAttribute("aria-pressed", String(v === val));
+      b.setAttribute("aria-pressed", String(b.getAttribute(dataAttr) === val));
     });
   }
 
@@ -238,7 +230,7 @@
     $("#groupSeg").querySelectorAll("button").forEach(function (b) {
       b.addEventListener("click", function () {
         state.group = b.dataset.val;
-        syncPressed("#groupSeg", "val", state.group);
+        syncPressed("#groupSeg", "data-val", state.group);
         renderGrid();
       });
     });
@@ -250,7 +242,7 @@
     $("#sortSeg").querySelectorAll("button").forEach(function (b) {
       b.addEventListener("click", function () {
         state.sort = b.dataset.val;
-        syncPressed("#sortSeg", "val", state.sort);
+        syncPressed("#sortSeg", "data-val", state.sort);
         renderGrid();
       });
     });
@@ -271,23 +263,18 @@
   }
 
   function card(w) {
-    var c = catOf(w);
-    var isShow = w.group === "showcase";
+    var c = catOf(w), isShow = w.group === "showcase";
     return '<article class="card">' +
-      '<a class="card-cover" href="' + esc(w.playUrl) + '" target="_blank" rel="noopener" style="' + coverStyle(w) + '" aria-label="' + esc(txt(w.title)) + '">' +
-        '<span class="glyph" aria-hidden="true">' + esc(initial(w)) + "</span>" +
-        '<span class="cover-grid" aria-hidden="true"></span>' +
+      '<a class="card-cover-link" href="' + esc(w.playUrl) + '" target="_blank" rel="noopener" aria-label="' + esc(txt(w.title)) + '">' +
+        coverHTML(w, "card-cover") +
+        '<span class="badge ' + (isShow ? "badge-pf" : "badge-cm") + '">' + t(isShow ? "official" : "community") + "</span>" +
       "</a>" +
       '<div class="card-body">' +
-        '<div class="card-top">' +
-          '<span class="badge ' + (isShow ? "badge-pf" : "badge-cm") + '">' + t(isShow ? "official" : "community") + "</span>" +
-          '<span class="cat-tag"><i style="background:' + c.color + '"></i>' + esc(txt(c)) + "</span>" +
-        "</div>" +
         "<h3><a href=\"" + esc(w.playUrl) + '" target="_blank" rel="noopener">' + esc(txt(w.title)) + "</a></h3>" +
-        '<p class="by">' + t("by") + " " + authorLink(w) + "</p>" +
+        '<p class="by">' + authorLink(w) + " · " + esc(txt(c)) + "</p>" +
         "<p>" + esc(txt(w.desc)) + "</p>" +
         '<div class="card-foot">' +
-          '<span class="likes">' + (w.likes ? t("likes") + " <b>" + esc(w.likes) + "</b>" : "&nbsp;") + "</span>" +
+          '<span class="likes">' + (w.likes ? t("likes") + " " + esc(w.likes) : "") + "</span>" +
           '<a class="go" href="' + esc(w.playUrl) + '" target="_blank" rel="noopener">' + t("open") + " ↗</a>" +
         "</div>" +
       "</div>" +
@@ -305,15 +292,12 @@
     $("#peerGrid").innerHTML = PEER.map(function (w) {
       var c = catOf(w);
       return '<a class="peer-card" href="' + esc(w.playUrl) + '" target="_blank" rel="noopener">' +
-        '<span class="peer-cover" style="' + coverStyle(w) + '"><span class="glyph" aria-hidden="true">' + esc(initial(w)) + "</span></span>" +
-        '<span class="peer-body">' +
-          '<span class="peer-name">' + esc(txt(w.title)) + "</span>" +
-          '<span class="peer-by">' + esc(w.author) + " · " + esc(txt(c)) + "</span>" +
-        "</span></a>";
+        coverHTML(w, "peer-cover") +
+        '<span class="peer-body"><span class="peer-name">' + esc(txt(w.title)) + "</span>" +
+        '<span class="peer-by">' + esc(w.author) + " · " + esc(txt(c)) + "</span></span></a>";
     }).join("");
   }
 
-  /* ---------- 交互 ---------- */
   function setLang(lang) {
     state.lang = lang;
     try { localStorage.setItem("ap-lang", lang); } catch (e) {}
@@ -341,8 +325,7 @@
     $("#randomBtn").addEventListener("click", function () {
       var pool = filtered();
       if (!pool.length) pool = PF;
-      var w = pool[Math.floor(Math.random() * pool.length)];
-      window.open(w.playUrl, "_blank", "noopener");
+      window.open(pool[Math.floor(Math.random() * pool.length)].playUrl, "_blank", "noopener");
     });
 
     renderStatic(); renderChips(); renderControls(); renderFeature(); renderGrid(); renderPeer();

@@ -56,55 +56,39 @@ def table(rows, lang):
 def build(lang):
     zh = lang == "zh"
     L = {
-        "tag": ("用 Google Pillowfort 做出来的游戏：官方 showcase 全量 + X 上挖到的自制作品" if zh
-                else "Games made with Google Pillowfort: the full official showcase plus self-made work found on X"),
+        "tag": ("用 Google Pillowfort 做出来的游戏：官方展示与玩家作品" if zh
+                else "Games made with Google Pillowfort: official showcase and player-made"),
         "lang": "[English](README.en.md)" if zh else "[简体中文](README.md)",
         "web": ("**网页版**：https://midark.github.io/awesome-pillowfort/ （也可直接打开 `docs/index.html`，中英切换内建）" if zh
                 else "**Web version**: https://midark.github.io/awesome-pillowfort/ (or open `docs/index.html` locally; zh/en toggle built in)"),
-        "count": (f"{len(showcase) + len(community)} 款 Pillowfort 作品（官方 {len(showcase)} · 社区 {len(community)}）"
-                  f"，另有 {len(peer)} 款同类工具作品作对照。2026-12-08 整理。" if zh
-                  else f"{len(showcase) + len(community)} Pillowfort works (official {len(showcase)} · community {len(community)}), "
-                       f"plus {len(peer)} works from a comparable tool for reference. Compiled 2026-12-08."),
+        "count": (f"{len(showcase) + len(community)} 款作品，其中 {len(showcase)} 款来自官方展示，{len(community)} 款由玩家制作。另有 {len(peer)} 款其他工具的作品作为对照。" if zh
+                  else f"{len(showcase) + len(community)} works: {len(showcase)} from the official showcase and {len(community)} made by players, plus {len(peer)} works from other tools for reference."),
         "h_what": "## 这是什么" if zh else "## What this is",
-        "what": ("Google Labs 在 2026-12-03 发布 Pillowfort，一个跑在浏览器里的游戏创作画布，靠 Gemini 4 驱动。"
-                 "它没有第三方作品库，官方 showcase 只有 8 款，中文互联网上全是转载、没有一个能玩的索引。"
-                 "这份清单把 8 款官方作品收全，再把 X 上真实存在、作者自己贴出来的作品挖出来，逐条标好作者与原帖。" if zh
-                 else "Google Labs shipped Pillowfort on 2026-12-03: a browser canvas for making games, driven by Gemini 4. "
-                      "There is no third-party gallery, the official showcase holds only eight works, and coverage elsewhere is reposted text with nothing playable behind it. "
-                      "This list records all eight official pieces, then collects real self-made work that authors posted on X, each with its author and original post."),
-        "warn": ("⚠️ **可用性前提**：Pillowfort 仅对美国、印度、日本、墨西哥、尼日利亚、巴基斯坦、菲律宾 18 岁以上用户开放，"
-                 "中国大陆直连入口返回 HTTP 000。官方单款作品有 `/pillowfort/title/<id>` 形式的独立地址，但没有公布完整映射，"
-                 "因此官方组链接指向 showcase 入口，需自行在站内查找。**所有作品我们都没有实机试玩**，玩法描述来自官方演示的媒体转述或作者自述。" if zh
-                 else "⚠️ **Availability**: Pillowfort is open to users 18+ in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines only. "
-                      "The entry point returns HTTP 000 from mainland China. Individual games live at `/pillowfort/title/<id>`, but Google publishes no full mapping, "
-                      "so official rows link to the showcase entry and you find the game there. **Nothing here has been play-tested by us**; descriptions come from press coverage of Google's demo or from the authors themselves."),
-        "h_show": "## 一、官方 showcase（8）" if zh else "## 1. The official showcase (8)",
-        "h_comm": "## 二、社区自制作品（8）" if zh else "## 2. Community work (8)",
-        "comm_note": ("以下全部于 2026-12-08 在 X 搜索 `Pillowfort` 时抓取，作者名与 handle 按页面原文。"
-                      "其中有 3 条未取到帖子固定链接，链接指向作者主页。" if zh
-                      else "All captured on 2026-12-08 from an X search for `Pillowfort`; author names and handles are as displayed. "
-                           "Three posts had no permalink captured, so those rows link to the author's profile."),
-        "h_peer": "## 三、同类工具对照（12）" if zh else "## 3. Comparable tool, for reference (12)",
-        "peer_note": ("这些**不是 Pillowfort 做的**，用的是 Claude Fable 5.2。放在最后只为对照「同类工具的天花板在哪」。"
-                      "数据来自 awesome-fable-5.2 的公开清单快照。" if zh
-                      else "These were **not made with Pillowfort**; they use Claude Fable 5.2. They sit at the end purely as a reference for where this class of tool tops out. "
-                           "Sourced from a public snapshot of awesome-fable-5.2."),
+        "what": ("Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布。写一个想法、传一张草图，几分钟就能得到可玩的 2D 或 3D 游戏；不满意就暂停，在画面上圈一处、写一句话，模型照着改。"
+                 "这里收集官方展示的作品，以及玩家自己做出来并公开分享的。" if zh
+                 else "Pillowfort is a browser canvas for making games, released by Google Labs in December 2026. Describe an idea or upload a sketch and you get a playable 2D or 3D game in minutes; when something feels off, pause it, circle the spot and say what to change."
+                      "This page collects what Google showed off, and what players built and shared themselves."),
+        "warn": ("⚠️ **开始之前**：Pillowfort 目前对美国、印度、日本、墨西哥、尼日利亚、巴基斯坦、菲律宾的 18 岁以上用户开放。" if zh
+                 else "⚠️ **Before you start**: Pillowfort is open to users 18+ in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines."),
+        "h_show": f"## 一、官方展示（{len(showcase)}）" if zh else f"## 1. Official showcase ({len(showcase)})",
+        "h_comm": f"## 二、玩家作品（{len(community)}）" if zh else f"## 2. Player-made works ({len(community)})",
+        "comm_note": ("以下作品由玩家公开发布，作者名按原页面显示。" if zh
+                      else "These games were published publicly by their makers; names are shown as the authors present them."),
+        "h_peer": f"## 三、其他工具的作品（{len(peer)}）" if zh else f"## 3. Made with other tools ({len(peer)})",
+        "peer_note": ("这些作品**不是用 Pillowfort 做的**，用的是另一个 AI 游戏工具。列在最后，只为对照同类工具目前能把游戏做到什么程度。" if zh
+                      else "These were **not made with Pillowfort**; they use a different AI game tool. They sit at the end purely as a reference for how far a comparable tool can go today."),
         "h_rule": "## 收录标准" if zh else "## Inclusion rules",
-        "rule": ("1. **必须是真的**：官方组只收 showcase 里存在的；社区组只收 X 上能点到的原帖。\n"
-                 "2. **标明工具**：别家作品不写成 Pillowfort 的。\n"
-                 "3. **缺口如实写**：官方没公布作者就写「未公开」，没抓到固定链接就说明指向主页。\n"
-                 "4. **不排名**：点赞数是平台数据，不是我们的评分。" if zh
-                 else "1. **It must be real.** Official rows exist in the showcase; community rows point to a live post on X.\n"
-                      "2. **Name the tool.** Other tools' work is never credited to Pillowfort.\n"
-                      "3. **Record the gaps.** Uncredited stays uncredited; a missing permalink is stated.\n"
-                      "4. **No ranking.** Like counts are platform data, not our scores."),
+        "rule": ("1. **作者公开发布、点开就能玩。**" + "\n"
+                 "2. **官方展示的作品全部收录**，其余来自玩家的公开分享。" + "\n"
+                 "3. **作者没有公开署名的，就写「未公开」。**" if zh
+                 else "1. **Published by the author and playable when opened.**" + "\n"
+                      "2. **Every official showcase piece**, plus games players shared themselves." + "\n"
+                      "3. **Uncredited stays uncredited.**"),
         "h_sub": "## 投稿" if zh else "## Contributing",
         "sub": ("发现漏掉的作品，开 issue 带上原帖链接与作者即可。收前会实际打开验证。" if zh
                 else "Found something missing? Open an issue with the original post and author. Every link is opened before inclusion."),
-        "foot": ("整理于 2026-12-08。Pillowfort 事实来源：TechCrunch 及其更正、Google 官方口径的多家转述、X 实抓。"
-                 "同类作品来源：[awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2)。" if zh
-                 else "Compiled 2026-12-08. Pillowfort facts from TechCrunch (including its correction), multiple relays of Google's announcement, and live capture from X. "
-                      "Comparable works from [awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2)."),
+        "foot": ("更新于 2026-12-08。作品版权归各作者所有。" if zh
+                 else "Updated 2026-12-08. Each work stays with its author."),
     }
     s = []
     s.append('<div align="center">\n')

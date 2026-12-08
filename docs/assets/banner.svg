@@ -47,11 +47,11 @@
 
   <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif" font-size="17" font-weight="600">
     <circle cx="78" cy="246" r="5" fill="#4285F4"/>
-    <text x="94" y="252" fill="#E8EAED">16 款 Pillowfort 作品</text>
+    <text x="94" y="252" fill="#E8EAED">18 款 Pillowfort 作品</text>
     <circle cx="300" cy="246" r="5" fill="#EA4335"/>
-    <text x="316" y="252" fill="#E8EAED">8 款官方 showcase</text>
+    <text x="316" y="252" fill="#E8EAED">8 款官方展示</text>
     <circle cx="510" cy="246" r="5" fill="#FBBC05"/>
-    <text x="526" y="252" fill="#E8EAED">8 款社区自制</text>
+    <text x="526" y="252" fill="#E8EAED">10 款玩家作品</text>
     <circle cx="648" cy="246" r="5" fill="#34A853"/>
     <text x="664" y="252" fill="#E8EAED">中英双语</text>
   </g>

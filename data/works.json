@@ -1,10 +1,10 @@
 {
   "meta": {
     "updated": "2026-12-08",
-    "total": 28,
+    "total": 30,
     "counts": {
       "showcase": 8,
-      "community": 8,
+      "community": 10,
       "peer": 12
     }
   },
@@ -21,8 +21,8 @@
       "tool": "Google Pillowfort",
       "category": "world",
       "desc": {
-        "zh": "深色浮岛悬在半空，几束光线穿过岛上的装置。8 款里唯一纯靠光影与空间关系站住的作品。",
-        "en": "Dark floating islands with beams of light cutting through the installations. The one piece here that stands purely on light and space."
+        "zh": "深色浮岛悬在半空，几束光线穿过岛上的装置。八件官方作品里，唯一纯靠光影与空间关系站住的一件。",
+        "en": "Dark floating islands with beams of light cutting through the installations. Of the eight official pieces, the only one carried purely by light and space."
       },
       "likes": "",
       "playUrl": "https://labs.google.com/pillowfort/",
@@ -34,7 +34,8 @@
         "zh": "官方 showcase 收录。玩法描述据媒体对官方演示的转述，未实机验证。",
         "en": "In the official showcase. Description follows press coverage of Google's demo; not play-tested by us."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": "shots/prism-garden.jpg"
     },
     {
       "id": "hoard",
@@ -61,7 +62,8 @@
         "zh": "官方 showcase 收录。玩法描述据媒体对官方演示的转述，未实机验证。",
         "en": "In the official showcase. Description follows press coverage of Google's demo; not play-tested by us."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": "shots/hoard.jpg"
     },
     {
       "id": "bloom",
@@ -88,7 +90,8 @@
         "zh": "官方 showcase 收录。玩法描述据媒体对官方演示的转述，未实机验证。",
         "en": "In the official showcase. Description follows press coverage of Google's demo; not play-tested by us."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": "shots/bloom.jpg"
     },
     {
       "id": "bedtime-bounce",
@@ -102,8 +105,8 @@
       "tool": "Google Pillowfort",
       "category": "action",
       "desc": {
-        "zh": "Google Labs 自制的轻量跳跃原型，用来验证基础手感与镜头。",
-        "en": "A lightweight jump prototype from Google Labs, used to tune basic feel and camera."
+        "zh": "Google Labs 做的轻量跳跃小游戏，卧室里漂浮着星星，靠连续起跳去够。",
+        "en": "A light jumping game from Google Labs: stars float over a bedroom, and you hop from one to the next."
       },
       "likes": "",
       "playUrl": "https://labs.google.com/pillowfort/",
@@ -114,7 +117,8 @@
         "zh": "官方 showcase 收录。玩法描述据媒体对官方演示的转述，未实机验证。",
         "en": "In the official showcase. Description follows press coverage of Google's demo; not play-tested by us."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": "shots/bedtime-bounce.jpg"
     },
     {
       "id": "great-mochi-escape",
@@ -128,8 +132,8 @@
       "tool": "Google Pillowfort",
       "category": "explore",
       "desc": {
-        "zh": "Google Labs 自制的轻量逃脱原型，验证连续关卡与目标推进。",
-        "en": "A lightweight escape prototype from Google Labs, testing chained levels and goal progression."
+        "zh": "俯视角逃脱。在迷宫里收集绿色馅料和粉色外皮，把小麻糬救出来。",
+        "en": "A top-down escape: gather green filling and pink wrappers through a maze to free the mochi."
       },
       "likes": "",
       "playUrl": "https://labs.google.com/pillowfort/",
@@ -140,7 +144,8 @@
         "zh": "官方 showcase 收录。玩法描述据媒体对官方演示的转述，未实机验证。",
         "en": "In the official showcase. Description follows press coverage of Google's demo; not play-tested by us."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "last-light",
@@ -154,8 +159,8 @@
       "tool": "Google Pillowfort",
       "category": "other",
       "desc": {
-        "zh": "发布后补进策展。官方 About 页只列名称，无作者署名与玩法说明。",
-        "en": "Added to the curated showcase after launch. Only the title appears on the official About page; no author credit or description published."
+        "zh": "官方页面只列出名称，作者与玩法没有公开。",
+        "en": "Only the title appears on the official page; the author and gameplay are not published."
       },
       "likes": "",
       "playUrl": "https://labs.google.com/pillowfort/",
@@ -166,7 +171,8 @@
         "zh": "官方未公布作者与玩法，信息缺口如实标注。",
         "en": "No author or description published; the gap is recorded as-is."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "knight-of-bounce",
@@ -180,8 +186,8 @@
       "tool": "Google Pillowfort",
       "category": "other",
       "desc": {
-        "zh": "发布后补进策展。官方 About 页只列名称，无作者署名与玩法说明。",
-        "en": "Added to the curated showcase after launch. Title only on the official About page; no author credit or description."
+        "zh": "官方页面只列出名称，作者与玩法没有公开。",
+        "en": "Only the title appears on the official page; the author and gameplay are not published."
       },
       "likes": "",
       "playUrl": "https://labs.google.com/pillowfort/",
@@ -192,7 +198,8 @@
         "zh": "官方未公布作者与玩法，信息缺口如实标注。",
         "en": "No author or description published; the gap is recorded as-is."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "dimension-drift",
@@ -206,8 +213,8 @@
       "tool": "Google Pillowfort",
       "category": "other",
       "desc": {
-        "zh": "发布后补进策展。注意拼写是 Dimension Drift，与 Devpost 上 Meta 挑战赛的 Dimensional Drift 无关。",
-        "en": "Added to the curated showcase after launch. Note the spelling: Dimension Drift, unrelated to Dimensional Drift on Devpost."
+        "zh": "官方页面只列出名称，作者与玩法没有公开。注意拼写是 Dimension Drift，与另一个同名相近的作品 Dimensional Drift 无关。",
+        "en": "Only the title appears on the official page. Note the spelling: Dimension Drift, unrelated to the similarly named Dimensional Drift."
       },
       "likes": "",
       "playUrl": "https://labs.google.com/pillowfort/",
@@ -218,7 +225,8 @@
         "zh": "官方未公布作者与玩法；勿与 Dimensional Drift 混淆。",
         "en": "No author published; not to be confused with Dimensional Drift."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "gravity-lift",
@@ -245,7 +253,8 @@
         "zh": "X 上公开的自制作品，2026-12-08 抓取；未实机试玩，玩法以作者自述为准。",
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": "shots/gravity-lift.jpg"
     },
     {
       "id": "brave-solar",
@@ -272,7 +281,8 @@
         "zh": "X 上公开的自制作品，2026-12-08 抓取；未实机试玩，玩法以作者自述为准。",
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": "shots/brave-solar.jpg"
     },
     {
       "id": "escalator-sim",
@@ -299,7 +309,8 @@
         "zh": "X 上公开的自制作品，2026-12-08 抓取；未实机试玩，玩法以作者自述为准。 未捕获该帖固定链接，链接指向作者主页。",
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author. No permalink captured for this post; link goes to the author's profile."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "shuten-meikyu",
@@ -313,8 +324,8 @@
       "tool": "Google Pillowfort",
       "category": "other",
       "desc": {
-        "zh": "作者用纯对话做出来的作品，感叹「光靠对话能做到这个程度挺好玩」。具体玩法官方页未公开，未实机验证。",
-        "en": "Built entirely through conversation; the author's takeaway was that this much is achievable from dialogue alone. Gameplay not described publicly."
+        "zh": "作者用纯对话做出来的作品，感叹「光靠对话能做到这个程度挺好玩」。具体玩法官方页未公开。",
+        "en": "Built entirely through conversation; the author's takeaway was that this much is achievable from dialogue alone. Gameplay is not described publicly."
       },
       "likes": "",
       "playUrl": "https://x.com/G0ddamn/status/2130111205515968677",
@@ -325,7 +336,8 @@
         "zh": "X 上公开的自制作品，2026-12-08 抓取；未实机试玩，玩法以作者自述为准。",
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": "shots/shuten-meikyu.jpg"
     },
     {
       "id": "buggeddev-demo",
@@ -351,7 +363,8 @@
         "zh": "X 上公开的自制作品，2026-12-08 抓取；未实机试玩，玩法以作者自述为准。",
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": "shots/buggeddev-demo.jpg"
     },
     {
       "id": "siyue-one-prompt",
@@ -377,7 +390,8 @@
         "zh": "X 上公开的自制作品，2026-12-08 抓取；未实机试玩，玩法以作者自述为准。 未捕获该帖固定链接，链接指向作者主页。",
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author. No permalink captured; link goes to the author's profile."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "blitast-remix",
@@ -404,7 +418,8 @@
         "zh": "X 上公开的自制作品，2026-12-08 抓取；未实机试玩，玩法以作者自述为准。",
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": "shots/blitast-remix.jpg"
     },
     {
       "id": "tenchu-casual",
@@ -430,7 +445,8 @@
         "zh": "X 上公开的自制作品，2026-12-08 抓取；未实机试玩，玩法以作者自述为准。 未捕获该帖固定链接，链接指向作者主页。",
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author. No permalink captured; link goes to the author's profile."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "starry-nightrider",
@@ -457,7 +473,8 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "uno-com-escada",
@@ -483,7 +500,8 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "oil-paint",
@@ -510,7 +528,8 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "orrow",
@@ -537,7 +556,8 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "emberwick",
@@ -563,7 +583,8 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "portals-endless-worlds",
@@ -590,7 +611,8 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "mirror-earth",
@@ -616,7 +638,8 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "papertrails",
@@ -642,7 +665,8 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "wu-suo-shan-men",
@@ -669,7 +693,8 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "rome-ad320",
@@ -695,7 +720,8 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "walking-block",
@@ -721,7 +747,8 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "image": null
     },
     {
       "id": "taoist-vibe",
@@ -747,6 +774,57 @@
         "zh": "同类工具作品，来自公开清单快照，未实机验证。",
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
+      "verified": "2026-12-08",
+      "image": null
+    },
+    {
+      "id": "solis",
+      "title": {
+        "zh": "SOLIS",
+        "en": "SOLIS"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "机场候机厅里的动作场景：玻璃幕墙前一名角色起跳飞踢，登机口标着 Gate B4，背景是黄昏停机坪。",
+        "en": "An action scene inside an airport terminal: a character launches a flying kick in front of a glass wall, gate B4 behind them, dusk over the apron."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/ef1b163f-fdfb-420d-b24c-211afe28ca88",
+      "tags": [
+        "3D",
+        "动作"
+      ],
+      "image": null,
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "all-disassembled",
+      "title": {
+        "zh": "万物皆可拆",
+        "en": "Everything Disassemblable"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "sim",
+      "desc": {
+        "zh": "第一人称拆解游戏。系统随机给出桌面物件，用双手拆到最后一个零件，附带视角复位、透视线索与音效反馈。",
+        "en": "First-person teardown. The game hands you a desktop object and you strip it to the last part, with reset view, X-ray hints and audio feedback."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/57f81b53-a30c-4354-a7fc-22bc002272fe",
+      "tags": [
+        "第一人称",
+        "解压"
+      ],
+      "image": null,
+      "note": null,
       "verified": "2026-12-08"
     }
   ]
