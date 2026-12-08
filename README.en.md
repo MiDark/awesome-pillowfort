@@ -8,7 +8,7 @@
 
 [简体中文](README.md)
 
-**Web version**: https://midark.github.io/awesome-pillowfort/ (or open `docs/index.html` locally; zh/en toggle built in)
+**Web version**: [midark.github.io/awesome-pillowfort](https://midark.github.io/awesome-pillowfort/)
 
 </div>
 
