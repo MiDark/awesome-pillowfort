@@ -5,16 +5,18 @@
       "title": "Play on Pillowfort",
       "playUrl": "https://labs.google.com/pillowfort/title/266526bd-4eef-4f45-8fa6-4a21b6435a99",
       "image": null,
-      "note": "截图时停在 Building the world，游戏可能仍在构建或已失效，需稍后重试",
-      "merged": false
+      "note": "游戏停在 Waiting on the wind，iframe 内没有播放按钮，可能仍在构建",
+      "merged": false,
+      "author": "Swish"
     },
     {
       "uuid": "d8ffd7e9-d16b-494d-b4f9-bb32717ae0f1",
       "title": "Play on Pillowfort",
       "playUrl": "https://labs.google.com/pillowfort/title/d8ffd7e9-d16b-494d-b4f9-bb32717ae0f1",
       "image": null,
-      "note": "截图时停在 Building the world，游戏可能仍在构建或已失效，需稍后重试",
-      "merged": false
+      "note": "游戏停在 Waiting on the wind，iframe 内没有播放按钮，可能仍在构建",
+      "merged": false,
+      "author": "Santosh"
     }
   ]
 }

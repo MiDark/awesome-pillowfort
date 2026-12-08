@@ -1,10 +1,10 @@
 {
   "meta": {
     "updated": "2026-12-08",
-    "total": 45,
+    "total": 49,
     "counts": {
       "showcase": 5,
-      "community": 28,
+      "community": 32,
       "peer": 12
     }
   },
@@ -728,7 +728,7 @@
         "en": "Sleigh and Sneak"
       },
       "author": "Kunal Chaturvedi @chaturvedikun",
-      "authorUrl": "https://x.com/chaturvedikun",
+      "authorUrl": "https://x.com/chaturvedikun/status/2130236778645008639",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "action",
@@ -745,7 +745,8 @@
       "image": "shots/sleigh-sneak.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/chaturvedikun/status/2130236778645008639"
     },
     {
       "id": "theater-of-harusota",
@@ -753,8 +754,8 @@
         "zh": "ハルソウタ劇場",
         "en": "Harusota Theatre"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "すみたちいちろう @DoropFan",
+      "authorUrl": "https://x.com/DoropFan/status/2128874877478457453",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "sim",
@@ -771,7 +772,8 @@
       "image": "shots/theater.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/DoropFan/status/2128874877478457453"
     },
     {
       "id": "frostline-descent",
@@ -779,8 +781,8 @@
         "zh": "Frostline Descent",
         "en": "Frostline Descent"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "KEE @KEKEEEEE111",
+      "authorUrl": "https://x.com/KEKEEEEE111/status/2130214139931021572",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "action",
@@ -796,7 +798,8 @@
       "image": "shots/frostline.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/KEKEEEEE111/status/2130214139931021572"
     },
     {
       "id": "haniwa-nightmare",
@@ -804,8 +807,8 @@
         "zh": "動くな、埴輪。Nightmare Edition",
         "en": "Don't Move, Haniwa: Nightmare Edition"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "ついはじめ @hajimetwi3",
+      "authorUrl": "https://x.com/hajimetwi3/status/2129871666193035465",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "other",
@@ -822,7 +825,8 @@
       "image": "shots/haniwa.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/hajimetwi3/status/2129871666193035465"
     },
     {
       "id": "velvet-brew",
@@ -830,8 +834,8 @@
         "zh": "Velvet Brew Studio",
         "en": "Velvet Brew Studio"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "アパレルリリア @AINOE001",
+      "authorUrl": "https://x.com/AINOE001/status/2129837740846166178",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "sim",
@@ -847,7 +851,8 @@
       "image": "shots/velvet-brew.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/AINOE001/status/2129837740846166178"
     },
     {
       "id": "hungry-chameleon",
@@ -855,8 +860,8 @@
         "zh": "ハングリー・カメレオン スナップ",
         "en": "Hungry Chameleon Snap"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "カメレオンJP @Chameleonjp26",
+      "authorUrl": "https://x.com/Chameleonjp26/status/2128626923475816456",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "action",
@@ -873,7 +878,8 @@
       "image": "shots/hungry-chameleon.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/Chameleonjp26/status/2128626923475816456"
     },
     {
       "id": "neon-wasteland-central",
@@ -881,8 +887,8 @@
         "zh": "NEON WASTELAND CENTRAL",
         "en": "Neon Wasteland Central"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "PoTeto @PoTeto_UGCCC",
+      "authorUrl": "https://x.com/PoTeto_UGCCC/status/2129432556248654298",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "sim",
@@ -898,7 +904,8 @@
       "image": "shots/neon-wasteland-central.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/PoTeto_UGCCC/status/2129432556248654298"
     },
     {
       "id": "rustys-roundup",
@@ -906,8 +913,8 @@
         "zh": "RUSTY'S ROUNDUP",
         "en": "Rusty's Roundup"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "NovaGlyphs Studio @NovaGlyphs",
+      "authorUrl": "https://x.com/NovaGlyphs/status/2129428041633804441",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "puzzle",
@@ -924,7 +931,8 @@
       "image": "shots/rustys-roundup.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/NovaGlyphs/status/2129428041633804441"
     },
     {
       "id": "chic-catwalk",
@@ -932,8 +940,8 @@
         "zh": "Chic Catwalk Boutique",
         "en": "Chic Catwalk Boutique"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "Ebonymanley_25 @EBONYMANLEY_22",
+      "authorUrl": "https://x.com/EBONYMANLEY_22/status/2129388542132641996",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "sim",
@@ -949,7 +957,8 @@
       "image": "shots/chic-catwalk.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/EBONYMANLEY_22/status/2129388542132641996"
     },
     {
       "id": "neon-drift-tap",
@@ -983,8 +992,8 @@
         "zh": "SKYFALL FOUNDRY",
         "en": "Skyfall Foundry"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "Matt @mattwatkajtys",
+      "authorUrl": "https://x.com/mattwatkajtys/status/2128628549800042665",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "sim",
@@ -1000,7 +1009,8 @@
       "image": "shots/skyfall-foundry.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/mattwatkajtys/status/2128628549800042665"
     },
     {
       "id": "santa-run",
@@ -1034,8 +1044,8 @@
         "zh": "CHRISTMAS GOOSE WRONG",
         "en": "Christmas Goose Wrong"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "𝙺𝚒𝚗𝚐 @the_mhikuun",
+      "authorUrl": "https://x.com/the_mhikuun/status/2128980980778045723",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "puzzle",
@@ -1052,7 +1062,8 @@
       "image": "shots/christmas-goose.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/the_mhikuun/status/2128980980778045723"
     },
     {
       "id": "elf-overtime",
@@ -1060,8 +1071,8 @@
         "zh": "ELF OVERTIME RUSH",
         "en": "Elf Overtime Rush"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "Ebonymanley_25 @EBONYMANLEY_22",
+      "authorUrl": "https://x.com/EBONYMANLEY_22/status/2128964952010698937",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "action",
@@ -1078,7 +1089,8 @@
       "image": "shots/elf-overtime.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/EBONYMANLEY_22/status/2128964952010698937"
     },
     {
       "id": "astral-steel",
@@ -1086,8 +1098,8 @@
         "zh": "ASTRAL STEEL VANGUARD",
         "en": "Astral Steel Vanguard"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "boxheadroom @boxheadroom",
+      "authorUrl": "https://x.com/boxheadroom/status/2128963177304248373",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "shooter",
@@ -1104,7 +1116,8 @@
       "image": "shots/astral-steel.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/boxheadroom/status/2128963177304248373"
     },
     {
       "id": "starlight-courier",
@@ -1112,8 +1125,8 @@
         "zh": "STARLIGHT COURIER",
         "en": "Starlight Courier"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "Tays Díaz Ríos @Xiat",
+      "authorUrl": "https://x.com/Xiat/status/2128915054481539388",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "action",
@@ -1129,7 +1142,8 @@
       "image": "shots/starlight-courier.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/Xiat/status/2128915054481539388"
     },
     {
       "id": "midnight-frost",
@@ -1137,8 +1151,8 @@
         "zh": "Midnight Frost Rescue",
         "en": "Midnight Frost Rescue"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "Vika @VikaQueene",
+      "authorUrl": "https://x.com/VikaQueene/status/2128900501131362408",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "puzzle",
@@ -1154,7 +1168,8 @@
       "image": "shots/midnight-frost.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/VikaQueene/status/2128900501131362408"
     },
     {
       "id": "starlight-drifty",
@@ -1162,8 +1177,8 @@
         "zh": "STARLIGHT DRIFTY",
         "en": "Starlight Drifty"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "Nick @itsnicktwt",
+      "authorUrl": "https://x.com/itsnicktwt/status/2128864477391237544",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "explore",
@@ -1179,7 +1194,8 @@
       "image": "shots/starlight-drifty.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/itsnicktwt/status/2128864477391237544"
     },
     {
       "id": "holiday-rush-panic",
@@ -1187,8 +1203,8 @@
         "zh": "HOLIDAY RUSH PANIC",
         "en": "Holiday Rush Panic"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "Spencer Francisco @spencer_i_am",
+      "authorUrl": "https://x.com/spencer_i_am/status/2128623877748056307",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "action",
@@ -1205,7 +1221,8 @@
       "image": "shots/holiday-rush-panic.jpg",
       "kind": "play",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/spencer_i_am/status/2128623877748056307"
     },
     {
       "id": "sleigh-express",
@@ -1213,8 +1230,8 @@
         "zh": "SLEIGH EXPRESS",
         "en": "Sleigh Express"
       },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
+      "author": "Yashjit Pal @yashjitpal",
+      "authorUrl": "https://x.com/yashjitpal/status/2128620805328376035",
       "group": "community",
       "tool": "Google Pillowfort",
       "category": "sim",
@@ -1229,6 +1246,114 @@
         "夜景"
       ],
       "image": "shots/sleigh-express.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08",
+      "postUrl": "https://x.com/yashjitpal/status/2128620805328376035"
+    },
+    {
+      "id": "abyssal-horns",
+      "title": {
+        "zh": "Abyssal Horns",
+        "en": "Abyssal Horns"
+      },
+      "author": "Vivek Dubey @V_vekdubey",
+      "authorUrl": "https://x.com/V_vekdubey/status/2128775474545631621",
+      "postUrl": "https://x.com/V_vekdubey/status/2128775474545631621",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "explore",
+      "desc": {
+        "zh": "青灰色石砌地牢入口，副标题是 Lurking Hollow & the Stolen Wishlight，标注探索、潜行与解谜三种玩法。",
+        "en": "A pale stone dungeon mouth, subtitled Lurking Hollow & the Stolen Wishlight, flagging exploration, stealth and puzzle play."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/b0f9a772-5e6c-47ef-bdb5-1dd991f69fde",
+      "tags": [
+        "地牢",
+        "暗黑"
+      ],
+      "image": "shots/b0f9a772.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "sun-city-syndicate",
+      "title": {
+        "zh": "Sun City Syndicate",
+        "en": "Sun City Syndicate"
+      },
+      "author": "Khan @momokhanz",
+      "authorUrl": "https://x.com/momokhanz/status/2128720081144492210",
+      "postUrl": "https://x.com/momokhanz/status/2128720081144492210",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "棕榈、落日与一辆停在公路上的跑车，迈阿密风格的犯罪题材开场。",
+        "en": "Palms, a low sun and a sports car on the highway: a Miami-styled crime opener."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/c590c5af-d225-4fd3-a7c0-d7d3450135dd",
+      "tags": [
+        "犯罪",
+        "迈阿密"
+      ],
+      "image": "shots/c590c5af.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "concrete-crossroads",
+      "title": {
+        "zh": "Concrete Crossroads",
+        "en": "Concrete Crossroads"
+      },
+      "author": "nativetoughts @illanoizeairck",
+      "authorUrl": "https://x.com/illanoizeairck/status/2128687882386784587",
+      "postUrl": "https://x.com/illanoizeairck/status/2128687882386784587",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "sim",
+      "desc": {
+        "zh": "街边餐馆与公交站的夜景，霓虹招牌下有人物站在人行道上。",
+        "en": "A diner and a bus stop at night, figures on the pavement under neon signs."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/99f9d621-8c1c-494a-af68-61ca19b75847",
+      "tags": [
+        "城市"
+      ],
+      "image": "shots/99f9d621.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "hamster-havoc",
+      "title": {
+        "zh": "くるくる！ハムスター大乱舞！",
+        "en": "Kurukuru! Hamster Havoc"
+      },
+      "author": "ぽてさら @andwgEdEFCz1SzI",
+      "authorUrl": "https://x.com/andwgEdEFCz1SzI/status/2130208944341811304",
+      "postUrl": "https://x.com/andwgEdEFCz1SzI/status/2130208944341811304",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "puzzle",
+      "desc": {
+        "zh": "紫色格子盘上排着仓鼠方块，右侧是方向键，日文说明写的是转来转去的操作方式。",
+        "en": "Hamster tiles on a purple grid with a d-pad on the right, the Japanese copy describing a spin-and-match loop."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/d9fc51ce-5f5b-4026-9354-f009b5d81eeb",
+      "tags": [
+        "日文",
+        "方块"
+      ],
+      "image": "shots/d9fc51ce.jpg",
       "kind": "play",
       "note": null,
       "verified": "2026-12-08"
