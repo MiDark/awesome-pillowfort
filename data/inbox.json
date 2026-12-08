@@ -1,107 +1,11 @@
 {
   "candidates": [
     {
-      "uuid": "2a73fe19-0a47-489b-a93f-2ba762fe6b84",
-      "title": "Hungry Chameleon Snap",
-      "playUrl": "https://labs.google.com/pillowfort/title/2a73fe19-0a47-489b-a93f-2ba762fe6b84",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "1a725037-7375-4145-9854-bc93b7fb7d9a",
-      "title": "Neon Wasteland Tokyo",
-      "playUrl": "https://labs.google.com/pillowfort/title/1a725037-7375-4145-9854-bc93b7fb7d9a",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "3de90d69-c904-42a1-aff0-4ffaf1baa35b",
-      "title": "Reindeer Roundup Rush",
-      "playUrl": "https://labs.google.com/pillowfort/title/3de90d69-c904-42a1-aff0-4ffaf1baa35b",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "ad396dd6-e5ac-43d4-9d1a-b32d685b53ad",
-      "title": "Chic Catwalk Boutique",
-      "playUrl": "https://labs.google.com/pillowfort/title/ad396dd6-e5ac-43d4-9d1a-b32d685b53ad",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "089a10ae-1912-4607-8a7a-f728e01e5a2d",
-      "title": "Neon Drift Tap",
-      "playUrl": "https://labs.google.com/pillowfort/title/089a10ae-1912-4607-8a7a-f728e01e5a2d",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "77c36231-fca3-4018-bc29-97aa6938e0ba",
-      "title": "Skyfall Foundry",
-      "playUrl": "https://labs.google.com/pillowfort/title/77c36231-fca3-4018-bc29-97aa6938e0ba",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "7a2a01e7-9d55-4d19-a346-c32bbe79b203",
-      "title": "Snowy Sprint",
-      "playUrl": "https://labs.google.com/pillowfort/title/7a2a01e7-9d55-4d19-a346-c32bbe79b203",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "f0c2857d-3be9-4840-a312-8cbbb8c27cfa",
-      "title": "Holiday Serpent Chaos",
-      "playUrl": "https://labs.google.com/pillowfort/title/f0c2857d-3be9-4840-a312-8cbbb8c27cfa",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "a45d4ed7-620b-4d44-bd09-55a9fbb8fb2b",
-      "title": "Elf Overtime Rush",
-      "playUrl": "https://labs.google.com/pillowfort/title/a45d4ed7-620b-4d44-bd09-55a9fbb8fb2b",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "3d21a1f1-5c41-4842-ad44-5b605eb26701",
-      "title": "Astral Steel Vanguard",
-      "playUrl": "https://labs.google.com/pillowfort/title/3d21a1f1-5c41-4842-ad44-5b605eb26701",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
       "uuid": "266526bd-4eef-4f45-8fa6-4a21b6435a99",
       "title": "Play on Pillowfort",
       "playUrl": "https://labs.google.com/pillowfort/title/266526bd-4eef-4f45-8fa6-4a21b6435a99",
       "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "d9d6c71d-b198-4771-a562-e945bfc4eaa6",
-      "title": "Midnight Chimney Drop",
-      "playUrl": "https://labs.google.com/pillowfort/title/d9d6c71d-b198-4771-a562-e945bfc4eaa6",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "9fdf6b2f-cd91-452e-b54f-ac1bce6eba6e",
-      "title": "Midnight Frost Rescue",
-      "playUrl": "https://labs.google.com/pillowfort/title/9fdf6b2f-cd91-452e-b54f-ac1bce6eba6e",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
+      "note": "截图时停在 Building the world，游戏可能仍在构建或已失效，需稍后重试",
       "merged": false
     },
     {
@@ -109,31 +13,7 @@
       "title": "Play on Pillowfort",
       "playUrl": "https://labs.google.com/pillowfort/title/d8ffd7e9-d16b-494d-b4f9-bb32717ae0f1",
       "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "be7ce3b1-b9fe-4699-b8d7-9002a",
-      "title": "Play on Pillowfort",
-      "playUrl": "https://labs.google.com/pillowfort/title/be7ce3b1-b9fe-4699-b8d7-9002a",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "c3d833bd-0d96-4a97-8d06-1aa8e91c8949",
-      "title": "Holiday Rush Panic",
-      "playUrl": "https://labs.google.com/pillowfort/title/c3d833bd-0d96-4a97-8d06-1aa8e91c8949",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
-      "merged": false
-    },
-    {
-      "uuid": "ec1f232d-c1e6-4d83-b127-713ce2dd9578",
-      "title": "Santa Rush",
-      "playUrl": "https://labs.google.com/pillowfort/title/ec1f232d-c1e6-4d83-b127-713ce2dd9578",
-      "image": null,
-      "note": "游戏未设置封面，预览接口只返回 Pillowfort 统一占位图；补图需进游戏截图",
+      "note": "截图时停在 Building the world，游戏可能仍在构建或已失效，需稍后重试",
       "merged": false
     }
   ]

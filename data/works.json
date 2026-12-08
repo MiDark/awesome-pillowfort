@@ -1,10 +1,10 @@
 {
   "meta": {
     "updated": "2026-12-08",
-    "total": 30,
+    "total": 45,
     "counts": {
       "showcase": 5,
-      "community": 13,
+      "community": 28,
       "peer": 12
     }
   },
@@ -845,6 +845,390 @@
         "经营"
       ],
       "image": "shots/velvet-brew.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "hungry-chameleon",
+      "title": {
+        "zh": "ハングリー・カメレオン スナップ",
+        "en": "Hungry Chameleon Snap"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "雨林里的变色龙，舌尖弹出捕食飞虫，按颜色和连击计分。",
+        "en": "A chameleon in the rainforest snaps its tongue at insects, scoring on colour matches and combos."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/2a73fe19-0a47-489b-a93f-2ba762fe6b84",
+      "tags": [
+        "日文",
+        "街机"
+      ],
+      "image": "shots/hungry-chameleon.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "neon-wasteland-central",
+      "title": {
+        "zh": "NEON WASTELAND CENTRAL",
+        "en": "Neon Wasteland Central"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "sim",
+      "desc": {
+        "zh": "赛博朋克站台上的人物选择界面，下方一排卡片槽位，右侧是道具栏。",
+        "en": "A cyberpunk platform interchange: pick a character, load a row of card slots, keep the item bar at hand."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/1a725037-7375-4145-9854-bc93b7fb7d9a",
+      "tags": [
+        "赛博朋克"
+      ],
+      "image": "shots/neon-wasteland-central.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "rustys-roundup",
+      "title": {
+        "zh": "RUSTY'S ROUNDUP",
+        "en": "Rusty's Roundup"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "puzzle",
+      "desc": {
+        "zh": "圣诞老人坐着雪橇在传送带上分拣礼物，紫粉色的雪地与松林。",
+        "en": "Santa rides a conveyor sorting gifts, over a pastel snowfield and pines."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/3de90d69-c904-42a1-aff0-4ffaf1baa35b",
+      "tags": [
+        "节日",
+        "分拣"
+      ],
+      "image": "shots/rustys-roundup.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "chic-catwalk",
+      "title": {
+        "zh": "Chic Catwalk Boutique",
+        "en": "Chic Catwalk Boutique"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "sim",
+      "desc": {
+        "zh": "粉色调的时装精品店，模特在拱门下走台，界面像换装与陈列。",
+        "en": "A pastel fashion boutique: mannequins under arches, with a dress-up and display interface."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/ad396dd6-e5ac-43d4-9d1a-b32d685b53ad",
+      "tags": [
+        "换装"
+      ],
+      "image": "shots/chic-catwalk.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "neon-drift-tap",
+      "title": {
+        "zh": "ネオンドリフト タップ",
+        "en": "Neon Drift Tap"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "霓虹街道背景下的点击节奏玩法，玻璃质感的开始面板。",
+        "en": "A neon-street tap game with a glassy start panel."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/089a10ae-1912-4607-8a7a-f728e01e5a2d",
+      "tags": [
+        "日文",
+        "节奏"
+      ],
+      "image": "shots/neon-drift-tap.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "skyfall-foundry",
+      "title": {
+        "zh": "SKYFALL FOUNDRY",
+        "en": "Skyfall Foundry"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "sim",
+      "desc": {
+        "zh": "工厂建造界面：资源、产出与建造清单并列，深色工业风。",
+        "en": "A factory builder: resources, output and a build list side by side, in dark industrial styling."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/77c36231-fca3-4018-bc29-97aa6938e0ba",
+      "tags": [
+        "建造"
+      ],
+      "image": "shots/skyfall-foundry.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "santa-run",
+      "title": {
+        "zh": "SANTA RUN",
+        "en": "Santa Run"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "圣诞老人沿雪坡一路下行，躲避障碍。",
+        "en": "Santa runs down a snow slope, dodging obstacles."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/7a2a01e7-9d55-4d19-a346-c32bbe79b203",
+      "tags": [
+        "节日",
+        "跑酷"
+      ],
+      "image": "shots/santa-run.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "christmas-goose",
+      "title": {
+        "zh": "CHRISTMAS GOOSE WRONG",
+        "en": "Christmas Goose Wrong"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "puzzle",
+      "desc": {
+        "zh": "圣诞夜的小镇广场，找错类玩法，橙绿配色的节日界面。",
+        "en": "A Christmas town square with a spot-the-difference setup, orange and green throughout."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/f0c2857d-3be9-4840-a312-8cbbb8c27cfa",
+      "tags": [
+        "节日",
+        "找错"
+      ],
+      "image": "shots/christmas-goose.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "elf-overtime",
+      "title": {
+        "zh": "ELF OVERTIME RUSH",
+        "en": "Elf Overtime Rush"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "俯视的礼物工坊，精灵在传送带之间赶工。",
+        "en": "A top-down gift workshop where elves race between conveyor belts."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/a45d4ed7-620b-4d44-bd09-55a9fbb8fb2b",
+      "tags": [
+        "节日",
+        "赶工"
+      ],
+      "image": "shots/elf-overtime.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "astral-steel",
+      "title": {
+        "zh": "ASTRAL STEEL VANGUARD",
+        "en": "Astral Steel Vanguard"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "shooter",
+      "desc": {
+        "zh": "太空舰队在深空对射，日文任务界面，硬科幻风格。",
+        "en": "A fleet trading fire in deep space, with a Japanese mission panel and hard sci-fi styling."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/3d21a1f1-5c41-4842-ad44-5b605eb26701",
+      "tags": [
+        "太空",
+        "射击"
+      ],
+      "image": "shots/astral-steel.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "starlight-courier",
+      "title": {
+        "zh": "STARLIGHT COURIER",
+        "en": "Starlight Courier"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "雪夜里送信的快递员，蓝白雪景与暖色窗灯。",
+        "en": "A courier crossing a snowy night, blue-white landscape against warm windows."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/d9d6c71d-b198-4771-a562-e945bfc4eaa6",
+      "tags": [
+        "雪地"
+      ],
+      "image": "shots/starlight-courier.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "midnight-frost",
+      "title": {
+        "zh": "Midnight Frost Rescue",
+        "en": "Midnight Frost Rescue"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "puzzle",
+      "desc": {
+        "zh": "极地救援主题，任务清单式的开始界面。",
+        "en": "A polar rescue premise, opening on a task-list screen."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/9fdf6b2f-cd91-452e-b54f-ac1bce6eba6e",
+      "tags": [
+        "救援"
+      ],
+      "image": "shots/midnight-frost.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "starlight-drifty",
+      "title": {
+        "zh": "STARLIGHT DRIFTY",
+        "en": "Starlight Drifty"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "explore",
+      "desc": {
+        "zh": "蘑菇丛生的地下洞穴，角色在其中穿行。",
+        "en": "A mushroom-filled cavern the character moves through."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/be7ce3b1-b9fe-4699-b8d7-97af9159002a",
+      "tags": [
+        "洞穴"
+      ],
+      "image": "shots/starlight-drifty.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "holiday-rush-panic",
+      "title": {
+        "zh": "HOLIDAY RUSH PANIC",
+        "en": "Holiday Rush Panic"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "霓虹街机厅的招牌风格，节日主题的忙乱闯关。",
+        "en": "Neon arcade signage and a holiday-themed scramble."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/c3d833bd-0d96-4a97-8d06-1aa8e91c8949",
+      "tags": [
+        "节日",
+        "街机"
+      ],
+      "image": "shots/holiday-rush-panic.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "sleigh-express",
+      "title": {
+        "zh": "SLEIGH EXPRESS",
+        "en": "Sleigh Express"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "sim",
+      "desc": {
+        "zh": "俯视的雪国城市夜景，雪橇列车沿轨道穿行，像线路调度。",
+        "en": "A top-down snowy city at night, with a sleigh train running the rails like a route planner."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/ec1f232d-c1e6-4d83-b127-713ce2dd9578",
+      "tags": [
+        "调度",
+        "夜景"
+      ],
+      "image": "shots/sleigh-express.jpg",
       "kind": "play",
       "note": null,
       "verified": "2026-12-08"
