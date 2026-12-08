@@ -1,10 +1,10 @@
 {
   "meta": {
     "updated": "2026-12-08",
-    "total": 26,
+    "total": 30,
     "counts": {
       "showcase": 5,
-      "community": 9,
+      "community": 13,
       "peer": 12
     }
   },
@@ -724,8 +724,8 @@
     {
       "id": "santa-toby",
       "title": {
-        "zh": "圣诞夜，绕过 Toby 的陷阱",
-        "en": "Past Toby's Traps"
+        "zh": "Sleigh and Sneak",
+        "en": "Sleigh and Sneak"
       },
       "author": "Kunal Chaturvedi @chaturvedikun",
       "authorUrl": "https://x.com/chaturvedikun",
@@ -742,7 +742,109 @@
         "节日",
         "闯关"
       ],
-      "image": "shots/santa-toby.jpg",
+      "image": "shots/sleigh-sneak.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "theater-of-harusota",
+      "title": {
+        "zh": "ハルソウタ劇場",
+        "en": "Harusota Theatre"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "sim",
+      "desc": {
+        "zh": "木质舞台、红色幕布，两组人偶悬在上方，下方是一排观众席。像一场可以自己编排的剧场演出。",
+        "en": "A wooden stage behind red curtains, figures hanging above and a row of seats below: a theatre you arrange yourself."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/29bca5ff-6930-437f-a372-d4b401554f21",
+      "tags": [
+        "日文",
+        "剧场"
+      ],
+      "image": "shots/theater.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "frostline-descent",
+      "title": {
+        "zh": "Frostline Descent",
+        "en": "Frostline Descent"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "俯视的雪坡与松林，一条雪道从画面中央穿过，远处是落日。看得出是沿着雪道下行的玩法。",
+        "en": "A top-down snow slope through pines, a single run cutting down the middle toward a low sun."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/5fe811f9-a1ef-4c02-9f72-06dc5f92159d",
+      "tags": [
+        "雪地"
+      ],
+      "image": "shots/frostline.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "haniwa-nightmare",
+      "title": {
+        "zh": "動くな、埴輪。Nightmare Edition",
+        "en": "Don't Move, Haniwa: Nightmare Edition"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "other",
+      "desc": {
+        "zh": "夜色里一个陶俑立在门廊前，旁边站着一个角色，标题意为「别动，埴轮」。风格接近夜行恐怖。",
+        "en": "A clay figure stands in a dark doorway with a character beside it. Horror-adjacent, by the look of it."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/07ffea54-2d6a-45d7-9e0d-51359b5a9b3a",
+      "tags": [
+        "日文",
+        "恐怖"
+      ],
+      "image": "shots/haniwa.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
+    },
+    {
+      "id": "velvet-brew",
+      "title": {
+        "zh": "Velvet Brew Studio",
+        "en": "Velvet Brew Studio"
+      },
+      "author": "未公开 / Uncredited",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "sim",
+      "desc": {
+        "zh": "俯视的桌面：一杯拉花咖啡、摊开的账本、几个钱币。像一间小咖啡馆的经营界面。",
+        "en": "A top-down desk: latte art, an open ledger, a few coins. Reads as a small coffee-shop sim."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/27d93600-14f6-49ce-8b61-7a4583f0f200",
+      "tags": [
+        "经营"
+      ],
+      "image": "shots/velvet-brew.jpg",
       "kind": "play",
       "note": null,
       "verified": "2026-12-08"
