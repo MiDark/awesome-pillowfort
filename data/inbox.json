@@ -17,6 +17,15 @@
       "note": "游戏停在 Waiting on the wind，iframe 内没有播放按钮，可能仍在构建",
       "merged": false,
       "author": "Santosh"
+    },
+    {
+      "uuid": "de7703c9-72e0-427e-afbb-dbfcf8961144",
+      "title": null,
+      "playUrl": "https://labs.google.com/pillowfort/title/de7703c9-72e0-427e-afbb-dbfcf8961144",
+      "author": "Praveen Kumar",
+      "image": null,
+      "note": "游戏停在 Waiting on the wind，iframe 内没有播放按钮，可能仍在构建",
+      "merged": false
     }
   ]
 }
