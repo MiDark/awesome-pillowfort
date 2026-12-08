@@ -53,21 +53,17 @@ def table(rows, lang):
     return "\n".join(out)
 
 
-def build(lang):
+def part(lang):
+    """返回某一语言的主体（不含 banner 与语言跳转）。"""
     zh = lang == "zh"
     L = {
-        "tag": ("用 Google Pillowfort 做出来的游戏：官方展示与玩家作品" if zh
-                else "Games made with Google Pillowfort: official showcase and player-made"),
-        "lang": "[English](README.en.md)" if zh else "[简体中文](README.md)",
-        "web": ("**网页版**：[midark.github.io/awesome-pillowfort](https://midark.github.io/awesome-pillowfort/)" if zh
-                else "**Web version**: [midark.github.io/awesome-pillowfort](https://midark.github.io/awesome-pillowfort/)"),
         "count": (f"{len(showcase) + len(community)} 款作品，其中 {len(showcase)} 款来自官方展示，{len(community)} 款由玩家制作。另有 {len(peer)} 款其他工具的作品作为对照。" if zh
                   else f"{len(showcase) + len(community)} works: {len(showcase)} from the official showcase and {len(community)} made by players, plus {len(peer)} works from other tools for reference."),
         "h_what": "## 这是什么" if zh else "## What this is",
-        "what": ("Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布。写一个想法、传一张草图，几分钟就能得到可玩的 2D 或 3D 游戏；不满意就暂停，在画面上圈一处、写一句话，模型照着改。"
-                 "这里收集官方展示的作品，以及玩家自己做出来并公开分享的。" if zh
-                 else "Pillowfort is a browser canvas for making games, released by Google Labs in December 2026. Describe an idea or upload a sketch and you get a playable 2D or 3D game in minutes; when something feels off, pause it, circle the spot and say what to change."
-                      "This page collects what Google showed off, and what players built and shared themselves."),
+        "what": ("Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布。写一个想法、传一张草图，几分钟就能得到可玩的 2D 或 3D 游戏；"
+                 "不满意就暂停，在画面上圈一处、写一句话，模型照着改。这里收集官方展示的作品，以及玩家自己做出来并公开分享的。" if zh
+                 else "Pillowfort is a browser canvas for making games, released by Google Labs in December 2026. Describe an idea or upload a sketch and you get a playable 2D or 3D game in minutes; "
+                      "when something feels off, pause it, circle the spot and say what to change. This page collects what Google showed off, and what players built and shared themselves."),
         "warn": ("⚠️ **开始之前**：Pillowfort 目前对美国、印度、日本、墨西哥、尼日利亚、巴基斯坦、菲律宾的 18 岁以上用户开放。" if zh
                  else "⚠️ **Before you start**: Pillowfort is open to users 18+ in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines."),
         "h_show": f"## 一、官方展示（{len(showcase)}）" if zh else f"## 1. Official showcase ({len(showcase)})",
@@ -85,21 +81,12 @@ def build(lang):
                       "2. **Every official showcase piece**, plus games players shared themselves." + "\n"
                       "3. **Uncredited stays uncredited.**"),
         "h_sub": "## 投稿" if zh else "## Contributing",
-        "sub": ("发现漏掉的作品，开 issue 带上原帖链接与作者即可。收前会实际打开验证。" if zh
+        "sub": ("发现漏掉的作品，开 issue 带上原帖链接与作者即可。收录前会实际打开验证。" if zh
                 else "Found something missing? Open an issue with the original post and author. Every link is opened before inclusion."),
         "foot": ("更新于 2026-12-08。作品版权归各作者所有。" if zh
                  else "Updated 2026-12-08. Each work stays with its author."),
     }
     s = []
-    s.append('<div align="center">\n')
-    s.append('<img src="docs/assets/banner.svg" alt="Awesome Pillowfort" width="820">\n')
-    s.append(f"### {L['tag']}\n")
-    s.append(f"[![Pillowfort](https://img.shields.io/badge/Pillowfort-{len(showcase)+len(community)}-EA4335)](#) "
-             f"[![Official](https://img.shields.io/badge/official%20showcase-{len(showcase)}-4285F4)](#) "
-             f"[![Community](https://img.shields.io/badge/community-{len(community)}-34A853)](#) "
-             f"[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-FBBC05)](LICENSE)\n")
-    s.append(L["lang"] + "\n")
-    s.append(L["web"] + "\n\n</div>\n")
     s.append(L["count"] + "\n")
     s.append(L["h_what"] + "\n\n" + L["what"] + "\n")
     s.append(L["warn"] + "\n")
@@ -112,6 +99,38 @@ def build(lang):
     return "\n".join(s)
 
 
-ROOT.joinpath("README.md").write_text(build("zh"), encoding="utf-8")
-ROOT.joinpath("README.en.md").write_text(build("en"), encoding="utf-8")
-print(f"[build] data.js + 双语文档 -> {len(works)} 条（官方 {len(showcase)} / 社区 {len(community)} / 对照 {len(peer)}）")
+HEAD = f"""<div align="center">
+
+<img src="docs/assets/banner.svg" alt="Pillowfort Arcade" width="820">
+
+<h3>Games made with Google Pillowfort — official showcase and player-made<br>
+用 Google Pillowfort 做出来的游戏：官方展示与玩家作品</h3>
+
+[![Works](https://img.shields.io/badge/works-{len(showcase)+len(community)}-EA4335)](#) [![Official](https://img.shields.io/badge/official%20showcase-{len(showcase)}-4285F4)](#) [![Player-made](https://img.shields.io/badge/player--made-{len(community)}-34A853)](#) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-FBBC05)](LICENSE)
+
+**[English](#english)** · **[简体中文](#zh-cn)** · **[Web version](https://midark.github.io/awesome-pillowfort/)**
+
+</div>
+
+<a id="english"></a>
+
+# Pillowfort Arcade
+"""
+
+MID = """
+
+---
+
+<a id="zh-cn"></a>
+
+# Pillowfort Arcade · 中文
+"""
+
+readme = HEAD + "\n" + part("en") + MID + "\n" + part("zh")
+ROOT.joinpath("README.md").write_text(readme, encoding="utf-8")
+
+en_file = ROOT.joinpath("README.en.md")
+if en_file.exists():
+    en_file.unlink()
+
+print(f"[build] data.js + README（英上中下）-> {len(works)} 条（官方 {len(showcase)} / 社区 {len(community)} / 对照 {len(peer)}）")
