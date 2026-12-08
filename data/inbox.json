@@ -1,0 +1,60 @@
+{
+  "candidates": [
+    {
+      "uuid": "2b3e542c-473c-4068-9417-2c635c8a1cc2",
+      "playUrl": "https://labs.google.com/pillowfort/title/2b3e542c-473c-4068-9417-2c635c8a1cc2",
+      "foundIn": "cfjedimaster/raymondcamden2023:src/stuff.md",
+      "title": null,
+      "note": "待确认标题与作者后填写"
+    },
+    {
+      "uuid": "ed99d59e-7c73-41f4-bd2c-dfbdb23b4508",
+      "playUrl": "https://labs.google.com/pillowfort/title/ed99d59e-7c73-41f4-bd2c-dfbdb23b4508",
+      "foundIn": "vanta-jack/x-bookmarks:bookmarks/googlelabs-2128554301614420249.md",
+      "title": null,
+      "note": "待确认标题与作者后填写"
+    },
+    {
+      "uuid": "8ff8c1e1-4892-4048-aebb-1c15e37146b1",
+      "playUrl": "https://labs.google.com/pillowfort/title/8ff8c1e1-4892-4048-aebb-1c15e37146b1",
+      "foundIn": "PARTLYDECENT/ORDINARY-TECHNOLOGY:game.html",
+      "title": null,
+      "note": "待确认标题与作者后填写"
+    },
+    {
+      "uuid": "6248bd94-4b10-4f99-948c-fe7255fa4179",
+      "playUrl": "https://labs.google.com/pillowfort/title/6248bd94-4b10-4f99-948c-fe7255fa4179",
+      "foundIn": "ia3andy/devoured:templates/full-content/2026-12-04/create-2d-and-3d-games-with-google-labs-pillowfort-3-minute.html",
+      "title": null,
+      "note": "待确认标题与作者后填写"
+    },
+    {
+      "uuid": "a3b48f05-33bc-437d-8147-17d5191aa803",
+      "playUrl": "https://labs.google.com/pillowfort/title/a3b48f05-33bc-437d-8147-17d5191aa803",
+      "foundIn": "ia3andy/devoured:templates/full-content/2026-12-04/create-2d-and-3d-games-with-google-labs-pillowfort-3-minute.html",
+      "title": null,
+      "note": "待确认标题与作者后填写"
+    },
+    {
+      "uuid": "8b568b27-1f0e-499f-a17d-02389ec54906",
+      "playUrl": "https://labs.google.com/pillowfort/title/8b568b27-1f0e-499f-a17d-02389ec54906",
+      "foundIn": "ia3andy/devoured:templates/full-content/2026-12-04/create-2d-and-3d-games-with-google-labs-pillowfort-3-minute.html",
+      "title": null,
+      "note": "待确认标题与作者后填写"
+    },
+    {
+      "uuid": "5fec9bf8-cb0a-45a6-bc13-84477ccfb09b",
+      "playUrl": "https://labs.google.com/pillowfort/title/5fec9bf8-cb0a-45a6-bc13-84477ccfb09b",
+      "foundIn": "ia3andy/devoured:templates/full-content/2026-12-04/create-2d-and-3d-games-with-google-labs-pillowfort-3-minute.html",
+      "title": null,
+      "note": "待确认标题与作者后填写"
+    },
+    {
+      "uuid": "7ad37c0c-85cf-471f-b607-273d36c76dcb",
+      "playUrl": "https://labs.google.com/pillowfort/title/7ad37c0c-85cf-471f-b607-273d36c76dcb",
+      "foundIn": "ia3andy/devoured:templates/full-content/2026-12-04/create-2d-and-3d-games-with-google-labs-pillowfort-3-minute.html",
+      "title": null,
+      "note": "待确认标题与作者后填写"
+    }
+  ]
+}
