@@ -8,7 +8,7 @@
 
 [English](README.en.md)
 
-**网页版**：打开 `docs/index.html`，中英切换内建。
+**网页版**：https://midark.github.io/awesome-pillowfort/ （也可直接打开 `docs/index.html`，中英切换内建）
 
 </div>
 

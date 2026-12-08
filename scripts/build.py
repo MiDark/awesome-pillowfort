@@ -59,8 +59,8 @@ def build(lang):
         "tag": ("用 Google Pillowfort 做出来的游戏：官方 showcase 全量 + X 上挖到的自制作品" if zh
                 else "Games made with Google Pillowfort: the full official showcase plus self-made work found on X"),
         "lang": "[English](README.en.md)" if zh else "[简体中文](README.md)",
-        "web": ("**网页版**：打开 `docs/index.html`，中英切换内建。" if zh
-                else "**Web version**: open `docs/index.html`; zh/en toggle built in."),
+        "web": ("**网页版**：https://midark.github.io/awesome-pillowfort/ （也可直接打开 `docs/index.html`，中英切换内建）" if zh
+                else "**Web version**: https://midark.github.io/awesome-pillowfort/ (or open `docs/index.html` locally; zh/en toggle built in)"),
         "count": (f"{len(showcase) + len(community)} 款 Pillowfort 作品（官方 {len(showcase)} · 社区 {len(community)}）"
                   f"，另有 {len(peer)} 款同类工具作品作对照。2026-12-08 整理。" if zh
                   else f"{len(showcase) + len(community)} Pillowfort works (official {len(showcase)} · community {len(community)}), "
