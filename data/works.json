@@ -1,10 +1,10 @@
 {
   "meta": {
     "updated": "2026-12-08",
-    "total": 25,
+    "total": 26,
     "counts": {
       "showcase": 5,
-      "community": 8,
+      "community": 9,
       "peer": 12
     }
   },
@@ -708,15 +708,44 @@
         "en": "First-person teardown. The game hands you a desktop object and you strip it to the last part, with reset view, X-ray hints and audio feedback."
       },
       "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/title/57f81b53-a30c-4354-a7fc-22bc002272fe",
+      "playUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NTIxMzcyOQ==&mid=2247494376&idx=1&sn=808f716d8a7e7f63196ceff8e955a05d",
       "tags": [
         "第一人称",
         "解压"
       ],
       "image": "shots/all-disassembled.jpg",
-      "note": null,
+      "note": {
+        "zh": "游戏链接已失效，此处指向作者的原文。",
+        "en": "The game link is no longer live; this points to the author's write-up."
+      },
       "verified": "2026-12-08",
-      "kind": "play"
+      "kind": "post"
+    },
+    {
+      "id": "santa-toby",
+      "title": {
+        "zh": "圣诞夜，绕过 Toby 的陷阱",
+        "en": "Past Toby's Traps"
+      },
+      "author": "Kunal Chaturvedi @chaturvedikun",
+      "authorUrl": "https://x.com/chaturvedikun",
+      "group": "community",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "扮演圣诞老人，在摆满陷阱的房间里把礼物送到圣诞树下。Toby 一路设伏。",
+        "en": "Play Santa and carry gifts to the tree while Toby keeps setting traps along the way."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/453c1df3-0469-436c-9f10-024eeff35a0c",
+      "tags": [
+        "节日",
+        "闯关"
+      ],
+      "image": "shots/santa-toby.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-08"
     }
   ]
 }

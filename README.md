@@ -5,7 +5,7 @@
 <h3>Games made with Google Pillowfort — official showcase and player-made<br>
 用 Google Pillowfort 做出来的游戏：官方展示与玩家作品</h3>
 
-[![Works](https://img.shields.io/badge/works-13-EA4335)](#) [![Official](https://img.shields.io/badge/official%20showcase-5-4285F4)](#) [![Player-made](https://img.shields.io/badge/player--made-8-34A853)](#) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-FBBC05)](LICENSE)
+[![Works](https://img.shields.io/badge/works-14-EA4335)](#) [![Official](https://img.shields.io/badge/official%20showcase-5-4285F4)](#) [![Player-made](https://img.shields.io/badge/player--made-9-34A853)](#) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-FBBC05)](LICENSE)
 
 **[English](#english)** · **[简体中文](#zh-cn)** · **[Web version](https://midark.github.io/awesome-pillowfort/)**
 
@@ -15,7 +15,7 @@
 
 # Pillowfort Arcade
 
-13 works: 5 from the official showcase and 8 made by players, plus 12 works from other tools for reference.
+14 works: 5 from the official showcase and 9 made by players, plus 12 works from other tools for reference.
 
 Titles link to the game itself; where the author only shared it in a post, the link goes to that post. Official showcase works are played inside Pillowfort.
 
@@ -35,7 +35,7 @@ Pillowfort is a browser canvas for making games, released by Google Labs in Dece
 | [Bedtime Bounce](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | Action | A light jumping game from Google Labs: stars float over a bedroom, and you hop from one to the next. |
 | [The Great Mochi Escape](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | Explore | A top-down escape: gather green filling and pink wrappers through a maze to free the mochi. |
 
-## 2. Player-made works (8)
+## 2. Player-made works (9)
 
 These games were published publicly by their makers; names are shown as the authors present them.
 
@@ -48,7 +48,8 @@ These games were published publicly by their makers; names are shown as the auth
 | [Siyue's one-prompt build](https://labs.google.com/pillowfort/title/5b2eb878-0d8b-4616-b591-c078dfb22f81) | [四月 siyue @GuangzhouY81070](https://x.com/GuangzhouY81070) | Unclassified | A Chinese creator's verdict: one prompt straight out, and the art and animation already hold up, with fitting background music. The post links the build. |
 | [Remix of a Kemonocept game](https://x.com/blitast_studio/status/2129522032757047450) | [BLITAST STUDIO @blitast_studio](https://x.com/blitast_studio) | Unclassified | First try at Remix: adapted @Kemonocept's original into their own version, and noted they asked the original author first out of respect. |
 | [A casually made game](https://x.com/tenchu0314/status/2130206122938368411) | [ふぐ @tenchu0314](https://x.com/tenchu0314) | Unclassified | The author made a game casually, then singled out what Pillowfort has that other AI agents do not: version control, publishing controls and a place to publish. |
-| [Everything Disassemblable](https://labs.google.com/pillowfort/title/57f81b53-a30c-4354-a7fc-22bc002272fe) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | Sim | First-person teardown. The game hands you a desktop object and you strip it to the last part, with reset view, X-ray hints and audio feedback. |
+| [Everything Disassemblable](https://mp.weixin.qq.com/s?__biz=Mzg2NTIxMzcyOQ==&mid=2247494376&idx=1&sn=808f716d8a7e7f63196ceff8e955a05d) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | Sim | First-person teardown. The game hands you a desktop object and you strip it to the last part, with reset view, X-ray hints and audio feedback. |
+| [Past Toby's Traps](https://labs.google.com/pillowfort/title/453c1df3-0469-436c-9f10-024eeff35a0c) | [Kunal Chaturvedi @chaturvedikun](https://x.com/chaturvedikun) | Action | Play Santa and carry gifts to the tree while Toby keeps setting traps along the way. |
 
 ## 3. Made with other tools (12)
 
@@ -90,7 +91,7 @@ Updated 2026-12-08. Each work stays with its author.
 
 # Pillowfort Arcade · 中文
 
-13 款作品，其中 5 款来自官方展示，8 款由玩家制作。另有 12 款其他工具的作品作为对照。
+14 款作品，其中 5 款来自官方展示，9 款由玩家制作。另有 12 款其他工具的作品作为对照。
 
 作品名链接指向游戏本身；作者只发在原帖的，链接指向原帖。官方展示的作品在 Pillowfort 站内游玩。
 
@@ -110,7 +111,7 @@ Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布�
 | [Bedtime Bounce](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | 动作 | Google Labs 做的轻量跳跃小游戏，卧室里漂浮着星星，靠连续起跳去够。 |
 | [The Great Mochi Escape](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | 探索 | 俯视角逃脱。在迷宫里收集绿色馅料和粉色外皮，把小麻糬救出来。 |
 
-## 二、玩家作品（8）
+## 二、玩家作品（9）
 
 以下作品由玩家公开发布，作者名按原页面显示。
 
@@ -123,7 +124,8 @@ Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布�
 | [四月的一句话直出作品](https://labs.google.com/pillowfort/title/5b2eb878-0d8b-4616-b591-c078dfb22f81) | [四月 siyue @GuangzhouY81070](https://x.com/GuangzhouY81070) | 未分类 | 中文创作者。「一句话直出，单论美术和动画效果已经很顶了，背景音乐也很搭」，帖子附作品地址。 |
 | [Remix 二创：Kemonocept 原作的改编版](https://x.com/blitast_studio/status/2129522032757047450) | [BLITAST STUDIO @blitast_studio](https://x.com/blitast_studio) | 未分类 | 第一次试 Remix 功能，基于 @Kemonocept 的原作改出自己版本，并说明出于对原作者的尊重先取得同意。 |
 | [適当に作ったゲーム](https://x.com/tenchu0314/status/2130206122938368411) | [ふぐ @tenchu0314](https://x.com/tenchu0314) | 未分类 | 「在 Pillowfort 里随便做了个游戏」。作者点出它相比其他 AI agent 的优势：版本管理、发布管理、发布场所都齐了。 |
-| [万物皆可拆](https://labs.google.com/pillowfort/title/57f81b53-a30c-4354-a7fc-22bc002272fe) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | 模拟 | 第一人称拆解游戏。系统随机给出桌面物件，用双手拆到最后一个零件，附带视角复位、透视线索与音效反馈。 |
+| [万物皆可拆](https://mp.weixin.qq.com/s?__biz=Mzg2NTIxMzcyOQ==&mid=2247494376&idx=1&sn=808f716d8a7e7f63196ceff8e955a05d) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | 模拟 | 第一人称拆解游戏。系统随机给出桌面物件，用双手拆到最后一个零件，附带视角复位、透视线索与音效反馈。 |
+| [圣诞夜，绕过 Toby 的陷阱](https://labs.google.com/pillowfort/title/453c1df3-0469-436c-9f10-024eeff35a0c) | [Kunal Chaturvedi @chaturvedikun](https://x.com/chaturvedikun) | 动作 | 扮演圣诞老人，在摆满陷阱的房间里把礼物送到圣诞树下。Toby 一路设伏。 |
 
 ## 三、其他工具的作品（12）
 
