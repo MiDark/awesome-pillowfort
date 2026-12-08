@@ -34,7 +34,7 @@
       search: "标题或作者", all: "全部", official: "官方展示", player: "玩家作品",
       gAll: "全部", gShow: "只看官方", gComm: "只看玩家",
       sortHot: "最多点赞", sortNew: "最新", sortName: "按名称",
-      live: "正在播放", open: "立即游玩", detail: "详情",
+      live: "正在播放", openPlay: "立即游玩", openPost: "查看原帖", openOfficial: "在官方展示中查看",
       likes: "赞", by: "作者", noAuthor: "未公开",
       weekKick: "精选 · ", countOf: function (n, t) { return "显示 " + n + " / " + t; }
     },
@@ -60,7 +60,7 @@
       search: "Title or author", all: "All", official: "Official", player: "Player-made",
       gAll: "All", gShow: "Official only", gComm: "Player-made",
       sortHot: "Most liked", sortNew: "Newest", sortName: "By name",
-      live: "Now playing", open: "Play now", detail: "Details",
+      live: "Now playing", openPlay: "Play now", openPost: "View post", openOfficial: "Open showcase",
       likes: "likes", by: "by", noAuthor: "uncredited",
       weekKick: "Pick · ", countOf: function (n, t) { return "Showing " + n + " / " + t; }
     }
@@ -113,6 +113,12 @@
     return M[+m[2] - 1] + " " + (+m[3]) + ", " + m[1];
   }
 
+  function actionLabel(w) {
+    if (w.kind === "play") return t("openPlay");
+    if (w.kind === "official") return t("openOfficial");
+    return t("openPost");
+  }
+
   function mediaHTML(w, cls) {
     if (w.image) return '<img src="assets/' + esc(w.image) + '" alt="' + esc(txt(w.title)) + '" loading="lazy">';
     return '<span class="ph">' + esc(initial(w)) + "</span>";
@@ -161,7 +167,7 @@
             '<p class="car-meta">' + esc(authorName(w)) + " · " + esc(catName(w)) + "</p>" +
           "</div>" +
           '<div class="car-actions">' +
-            '<a class="btn btn-solid" href="' + esc(w.playUrl) + '" target="_blank" rel="noopener">' + t("open") + " ↗</a>" +
+            '<a class="btn btn-solid" href="' + esc(w.playUrl) + '" target="_blank" rel="noopener">' + actionLabel(w) + " ↗</a>" +
           "</div>" +
         "</div>" +
       "</div>";
@@ -227,7 +233,7 @@
           "<div><b>" + fmtDate(META.updated) + "</b><span>" + (state.lang === "zh" ? "收录" : "Listed") + "</span></div>" +
         "</div>" +
         '<div class="week-actions">' +
-          '<a class="btn btn-solid" href="' + esc(w.playUrl) + '" target="_blank" rel="noopener">' + t("open") + " ↗</a>" +
+          '<a class="btn btn-solid" href="' + esc(w.playUrl) + '" target="_blank" rel="noopener">' + actionLabel(w) + " ↗</a>" +
           '<a class="btn btn-line" href="' + esc(w.playUrl) + '" target="_blank" rel="noopener">' + t("detail") + "</a>" +
         "</div>" +
       "</div>";
@@ -309,7 +315,7 @@
           '<p class="card-desc">' + esc(txt(w.desc)) + "</p>" +
           '<div class="card-foot">' +
             '<span class="card-likes">' + (w.likes ? "♥ <b>" + esc(w.likes) + "</b>" : "") + "</span>" +
-            '<a class="play-btn" href="' + esc(w.playUrl) + '" target="_blank" rel="noopener">' + t("open") +
+            '<a class="play-btn" href="' + esc(w.playUrl) + '" target="_blank" rel="noopener">' + actionLabel(w) +
               ' <svg viewBox="0 0 10 10" width="9" height="9"><path d="M2 8L8 2M8 2H3.4M8 2v4.6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>' +
           "</div>" +
         "</div>" +

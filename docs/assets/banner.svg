@@ -41,17 +41,17 @@
         font-size="52" font-weight="700" fill="#FFFFFF" letter-spacing="-1.2">Awesome <tspan fill="#4285F4">Pillow</tspan><tspan fill="#EA4335">fort</tspan></text>
 
   <text x="152" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif"
-        font-size="21" fill="#9AA0A6" letter-spacing="0.2">官方 showcase 全量收录，加上 X 上作者自己贴出来的自制作品</text>
+        font-size="21" fill="#9AA0A6" letter-spacing="0.2">官方展示与玩家作品，附作者与真实画面</text>
 
   <line x1="72" y1="204" x2="1128" y2="204" stroke="#FFFFFF" stroke-opacity="0.10"/>
 
   <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif" font-size="17" font-weight="600">
     <circle cx="78" cy="246" r="5" fill="#4285F4"/>
-    <text x="94" y="252" fill="#E8EAED">18 款 Pillowfort 作品</text>
+    <text x="94" y="252" fill="#E8EAED">13 款作品</text>
     <circle cx="300" cy="246" r="5" fill="#EA4335"/>
-    <text x="316" y="252" fill="#E8EAED">8 款官方展示</text>
+    <text x="316" y="252" fill="#E8EAED">5 款官方展示</text>
     <circle cx="510" cy="246" r="5" fill="#FBBC05"/>
-    <text x="526" y="252" fill="#E8EAED">10 款玩家作品</text>
+    <text x="526" y="252" fill="#E8EAED">8 款玩家作品</text>
     <circle cx="648" cy="246" r="5" fill="#34A853"/>
     <text x="664" y="252" fill="#E8EAED">中英双语</text>
   </g>

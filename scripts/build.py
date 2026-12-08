@@ -59,6 +59,8 @@ def part(lang):
     L = {
         "count": (f"{len(showcase) + len(community)} 款作品，其中 {len(showcase)} 款来自官方展示，{len(community)} 款由玩家制作。另有 {len(peer)} 款其他工具的作品作为对照。" if zh
                   else f"{len(showcase) + len(community)} works: {len(showcase)} from the official showcase and {len(community)} made by players, plus {len(peer)} works from other tools for reference."),
+        "link_note": ("作品名链接指向游戏本身；作者只发在原帖的，链接指向原帖。官方展示的作品在 Pillowfort 站内游玩。" if zh
+                      else "Titles link to the game itself; where the author only shared it in a post, the link goes to that post. Official showcase works are played inside Pillowfort."),
         "h_what": "## 这是什么" if zh else "## What this is",
         "what": ("Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布。写一个想法、传一张草图，几分钟就能得到可玩的 2D 或 3D 游戏；"
                  "不满意就暂停，在画面上圈一处、写一句话，模型照着改。这里收集官方展示的作品，以及玩家自己做出来并公开分享的。" if zh
@@ -88,6 +90,7 @@ def part(lang):
     }
     s = []
     s.append(L["count"] + "\n")
+    s.append(L["link_note"] + "\n")
     s.append(L["h_what"] + "\n\n" + L["what"] + "\n")
     s.append(L["warn"] + "\n")
     s.append(L["h_show"] + "\n\n" + table(showcase, lang) + "\n")

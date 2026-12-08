@@ -5,7 +5,7 @@
 <h3>Games made with Google Pillowfort — official showcase and player-made<br>
 用 Google Pillowfort 做出来的游戏：官方展示与玩家作品</h3>
 
-[![Works](https://img.shields.io/badge/works-18-EA4335)](#) [![Official](https://img.shields.io/badge/official%20showcase-8-4285F4)](#) [![Player-made](https://img.shields.io/badge/player--made-10-34A853)](#) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-FBBC05)](LICENSE)
+[![Works](https://img.shields.io/badge/works-13-EA4335)](#) [![Official](https://img.shields.io/badge/official%20showcase-5-4285F4)](#) [![Player-made](https://img.shields.io/badge/player--made-8-34A853)](#) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-FBBC05)](LICENSE)
 
 **[English](#english)** · **[简体中文](#zh-cn)** · **[Web version](https://midark.github.io/awesome-pillowfort/)**
 
@@ -15,7 +15,9 @@
 
 # Pillowfort Arcade
 
-18 works: 8 from the official showcase and 10 made by players, plus 12 works from other tools for reference.
+13 works: 5 from the official showcase and 8 made by players, plus 12 works from other tools for reference.
+
+Titles link to the game itself; where the author only shared it in a post, the link goes to that post. Official showcase works are played inside Pillowfort.
 
 ## What this is
 
@@ -23,7 +25,7 @@ Pillowfort is a browser canvas for making games, released by Google Labs in Dece
 
 ⚠️ **Before you start**: Pillowfort is open to users 18+ in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines.
 
-## 1. Official showcase (8)
+## 1. Official showcase (5)
 
 | Work | Author | Type | What it is |
 |---|---|---|---|
@@ -32,11 +34,8 @@ Pillowfort is a browser canvas for making games, released by Google Labs in Dece
 | [Bloom](https://labs.google.com/pillowfort/) | [plai](https://pl.ai) | Puzzle | Pixel puzzle across floating islands. The rule is stated outright: sprouts grow in the direction the character faces, so watering and facing become the puzzle. |
 | [Bedtime Bounce](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | Action | A light jumping game from Google Labs: stars float over a bedroom, and you hop from one to the next. |
 | [The Great Mochi Escape](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | Explore | A top-down escape: gather green filling and pink wrappers through a maze to free the mochi. |
-| [Last Light](https://labs.google.com/pillowfort/) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | Unclassified | Only the title appears on the official page; the author and gameplay are not published. |
-| [Knight of Bounce](https://labs.google.com/pillowfort/) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | Unclassified | Only the title appears on the official page; the author and gameplay are not published. |
-| [Dimension Drift](https://labs.google.com/pillowfort/) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | Unclassified | Only the title appears on the official page. Note the spelling: Dimension Drift, unrelated to the similarly named Dimensional Drift. |
 
-## 2. Player-made works (10)
+## 2. Player-made works (8)
 
 These games were published publicly by their makers; names are shown as the authors present them.
 
@@ -44,13 +43,11 @@ These games were published publicly by their makers; names are shown as the auth
 |---|---|---|---|
 | [Gravity Lift](https://x.com/liver_bruce/status/2130204366321996021) | [ぶるうす @liver_bruce](https://x.com/liver_bruce) | Puzzle | A gravity-controlled falling-block puzzle, the author's second AI-made game, with a YouTube demo and a note that it is still in development. |
 | [Brave Solar](https://x.com/sigukoHobbyCh/status/2130177653441544483) | [シグ子 @sigukoHobbyCh](https://x.com/sigukoHobbyCh) | Action | The author's second AI-made game, free to play. A Mega Man-style side-scroller: twelve brainwashed zodiac warriors, each dropping a weapon when beaten. |
-| [Station Escalator Simulator 3D](https://x.com/hajimetwi3) | [ついはじめ @hajimetwi3](https://x.com/hajimetwi3) | Sim | A 3D station escalator sim that lets you compare walking on one side against standing on both. The author notes some assets came from ChatGPT. |
 | [Night of the Terminal Labyrinth](https://x.com/G0ddamn/status/2130111205515968677) | [チバトロナス・プライム @G0ddamn](https://x.com/G0ddamn) | Unclassified | Built entirely through conversation; the author's takeaway was that this much is achievable from dialogue alone. Gameplay is not described publicly. |
 | [The Bugged Dev one-prompt demo](https://x.com/thebuggeddev/status/2128851523438567574) | [The Bugged Dev @thebuggeddev](https://x.com/thebuggeddev) | Unclassified | Made, in the author's words, with a couple of simple prompts; posted with a 28-second screen recording. The most-engaged self-made post in the trending results (41 likes). |
-| [Siyue's one-prompt build](https://x.com/GuangzhouY81070) | [四月 siyue @GuangzhouY81070](https://x.com/GuangzhouY81070) | Unclassified | A Chinese creator's verdict: one prompt straight out, and the art and animation already hold up, with fitting background music. The post links the build. |
+| [Siyue's one-prompt build](https://labs.google.com/pillowfort/title/5b2eb878-0d8b-4616-b591-c078dfb22f81) | [四月 siyue @GuangzhouY81070](https://x.com/GuangzhouY81070) | Unclassified | A Chinese creator's verdict: one prompt straight out, and the art and animation already hold up, with fitting background music. The post links the build. |
 | [Remix of a Kemonocept game](https://x.com/blitast_studio/status/2129522032757047450) | [BLITAST STUDIO @blitast_studio](https://x.com/blitast_studio) | Unclassified | First try at Remix: adapted @Kemonocept's original into their own version, and noted they asked the original author first out of respect. |
-| [A casually made game](https://x.com/tenchu0314) | [ふぐ @tenchu0314](https://x.com/tenchu0314) | Unclassified | The author made a game casually, then singled out what Pillowfort has that other AI agents do not: version control, publishing controls and a place to publish. |
-| [SOLIS](https://labs.google.com/pillowfort/title/ef1b163f-fdfb-420d-b24c-211afe28ca88) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | Action | An action scene inside an airport terminal: a character launches a flying kick in front of a glass wall, gate B4 behind them, dusk over the apron. |
+| [A casually made game](https://x.com/tenchu0314/status/2130206122938368411) | [ふぐ @tenchu0314](https://x.com/tenchu0314) | Unclassified | The author made a game casually, then singled out what Pillowfort has that other AI agents do not: version control, publishing controls and a place to publish. |
 | [Everything Disassemblable](https://labs.google.com/pillowfort/title/57f81b53-a30c-4354-a7fc-22bc002272fe) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | Sim | First-person teardown. The game hands you a desktop object and you strip it to the last part, with reset view, X-ray hints and audio feedback. |
 
 ## 3. Made with other tools (12)
@@ -93,7 +90,9 @@ Updated 2026-12-08. Each work stays with its author.
 
 # Pillowfort Arcade · 中文
 
-18 款作品，其中 8 款来自官方展示，10 款由玩家制作。另有 12 款其他工具的作品作为对照。
+13 款作品，其中 5 款来自官方展示，8 款由玩家制作。另有 12 款其他工具的作品作为对照。
+
+作品名链接指向游戏本身；作者只发在原帖的，链接指向原帖。官方展示的作品在 Pillowfort 站内游玩。
 
 ## 这是什么
 
@@ -101,7 +100,7 @@ Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布�
 
 ⚠️ **开始之前**：Pillowfort 目前对美国、印度、日本、墨西哥、尼日利亚、巴基斯坦、菲律宾的 18 岁以上用户开放。
 
-## 一、官方展示（8）
+## 一、官方展示（5）
 
 | 作品 | 作者 | 类型 | 一句话 |
 |---|---|---|---|
@@ -110,11 +109,8 @@ Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布�
 | [Bloom](https://labs.google.com/pillowfort/) | [plai](https://pl.ai) | 解谜 | 像素解谜。角色在浮岛格子间移动、浇水，关卡直接写明规则：嫩芽朝角色面朝方向生长。 |
 | [Bedtime Bounce](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | 动作 | Google Labs 做的轻量跳跃小游戏，卧室里漂浮着星星，靠连续起跳去够。 |
 | [The Great Mochi Escape](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | 探索 | 俯视角逃脱。在迷宫里收集绿色馅料和粉色外皮，把小麻糬救出来。 |
-| [Last Light](https://labs.google.com/pillowfort/) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | 未分类 | 官方页面只列出名称，作者与玩法没有公开。 |
-| [Knight of Bounce](https://labs.google.com/pillowfort/) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | 未分类 | 官方页面只列出名称，作者与玩法没有公开。 |
-| [Dimension Drift](https://labs.google.com/pillowfort/) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | 未分类 | 官方页面只列出名称，作者与玩法没有公开。注意拼写是 Dimension Drift，与另一个同名相近的作品 Dimensional Drift 无关。 |
 
-## 二、玩家作品（10）
+## 二、玩家作品（8）
 
 以下作品由玩家公开发布，作者名按原页面显示。
 
@@ -122,13 +118,11 @@ Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布�
 |---|---|---|---|
 | [Gravity Lift 重力制御落ちものパズル](https://x.com/liver_bruce/status/2130204366321996021) | [ぶるうす @liver_bruce](https://x.com/liver_bruce) | 解谜 | 个人开发的「重力控制落物」解谜，第 2 个 AI 生成作品，附 YouTube 演示，作者自述仍在开发中。 |
 | [ブレイブソーラ～反逆のエトロイド達](https://x.com/sigukoHobbyCh/status/2130177653441544483) | [シグ子 @sigukoHobbyCh](https://x.com/sigukoHobbyCh) | 动作 | AI 生成游戏第 2 作，免费可玩。洛克人式横版动作：被洗脑的十二支战士「エトロイド」与主角对抗，击败后获取武器。 |
-| [駅エスカレーターシミュレーター 3D](https://x.com/hajimetwi3) | [ついはじめ @hajimetwi3](https://x.com/hajimetwi3) | 模拟 | 车站扶梯 3D 模拟，可对比「单侧行走」与「两侧站立」两种通行规则。作者说明素材部分由 ChatGPT 生成。 |
 | [終点迷宮ノ夜](https://x.com/G0ddamn/status/2130111205515968677) | [チバトロナス・プライム @G0ddamn](https://x.com/G0ddamn) | 未分类 | 作者用纯对话做出来的作品，感叹「光靠对话能做到这个程度挺好玩」。具体玩法官方页未公开。 |
 | [The Bugged Dev 的一句话 Demo](https://x.com/thebuggeddev/status/2128851523438567574) | [The Bugged Dev @thebuggeddev](https://x.com/thebuggeddev) | 未分类 | 「用几个简单提示词做出来的」，附 28 秒录屏。热门搜索结果里互动最高的一条自制内容（41 赞）。 |
-| [四月的一句话直出作品](https://x.com/GuangzhouY81070) | [四月 siyue @GuangzhouY81070](https://x.com/GuangzhouY81070) | 未分类 | 中文创作者。「一句话直出，单论美术和动画效果已经很顶了，背景音乐也很搭」，帖子附作品地址。 |
+| [四月的一句话直出作品](https://labs.google.com/pillowfort/title/5b2eb878-0d8b-4616-b591-c078dfb22f81) | [四月 siyue @GuangzhouY81070](https://x.com/GuangzhouY81070) | 未分类 | 中文创作者。「一句话直出，单论美术和动画效果已经很顶了，背景音乐也很搭」，帖子附作品地址。 |
 | [Remix 二创：Kemonocept 原作的改编版](https://x.com/blitast_studio/status/2129522032757047450) | [BLITAST STUDIO @blitast_studio](https://x.com/blitast_studio) | 未分类 | 第一次试 Remix 功能，基于 @Kemonocept 的原作改出自己版本，并说明出于对原作者的尊重先取得同意。 |
-| [適当に作ったゲーム](https://x.com/tenchu0314) | [ふぐ @tenchu0314](https://x.com/tenchu0314) | 未分类 | 「在 Pillowfort 里随便做了个游戏」。作者点出它相比其他 AI agent 的优势：版本管理、发布管理、发布场所都齐了。 |
-| [SOLIS](https://labs.google.com/pillowfort/title/ef1b163f-fdfb-420d-b24c-211afe28ca88) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | 动作 | 机场候机厅里的动作场景：玻璃幕墙前一名角色起跳飞踢，登机口标着 Gate B4，背景是黄昏停机坪。 |
+| [適当に作ったゲーム](https://x.com/tenchu0314/status/2130206122938368411) | [ふぐ @tenchu0314](https://x.com/tenchu0314) | 未分类 | 「在 Pillowfort 里随便做了个游戏」。作者点出它相比其他 AI agent 的优势：版本管理、发布管理、发布场所都齐了。 |
 | [万物皆可拆](https://labs.google.com/pillowfort/title/57f81b53-a30c-4354-a7fc-22bc002272fe) | [未公开 / Uncredited](https://labs.google.com/pillowfort/) | 模拟 | 第一人称拆解游戏。系统随机给出桌面物件，用双手拆到最后一个零件，附带视角复位、透视线索与音效反馈。 |
 
 ## 三、其他工具的作品（12）

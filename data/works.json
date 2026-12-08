@@ -1,10 +1,10 @@
 {
   "meta": {
     "updated": "2026-12-08",
-    "total": 30,
+    "total": 25,
     "counts": {
-      "showcase": 8,
-      "community": 10,
+      "showcase": 5,
+      "community": 8,
       "peer": 12
     }
   },
@@ -35,7 +35,8 @@
         "en": "In the official showcase. Description follows press coverage of Google's demo; not play-tested by us."
       },
       "verified": "2026-12-08",
-      "image": "shots/prism-garden.jpg"
+      "image": "shots/prism-garden.jpg",
+      "kind": "official"
     },
     {
       "id": "hoard",
@@ -63,7 +64,8 @@
         "en": "In the official showcase. Description follows press coverage of Google's demo; not play-tested by us."
       },
       "verified": "2026-12-08",
-      "image": "shots/hoard.jpg"
+      "image": "shots/hoard.jpg",
+      "kind": "official"
     },
     {
       "id": "bloom",
@@ -91,7 +93,8 @@
         "en": "In the official showcase. Description follows press coverage of Google's demo; not play-tested by us."
       },
       "verified": "2026-12-08",
-      "image": "shots/bloom.jpg"
+      "image": "shots/bloom.jpg",
+      "kind": "official"
     },
     {
       "id": "bedtime-bounce",
@@ -118,7 +121,8 @@
         "en": "In the official showcase. Description follows press coverage of Google's demo; not play-tested by us."
       },
       "verified": "2026-12-08",
-      "image": "shots/bedtime-bounce.jpg"
+      "image": "shots/bedtime-bounce.jpg",
+      "kind": "official"
     },
     {
       "id": "great-mochi-escape",
@@ -145,88 +149,8 @@
         "en": "In the official showcase. Description follows press coverage of Google's demo; not play-tested by us."
       },
       "verified": "2026-12-08",
-      "image": null
-    },
-    {
-      "id": "last-light",
-      "title": {
-        "zh": "Last Light",
-        "en": "Last Light"
-      },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
-      "group": "showcase",
-      "tool": "Google Pillowfort",
-      "category": "other",
-      "desc": {
-        "zh": "官方页面只列出名称，作者与玩法没有公开。",
-        "en": "Only the title appears on the official page; the author and gameplay are not published."
-      },
-      "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/",
-      "tags": [
-        "策展"
-      ],
-      "note": {
-        "zh": "官方未公布作者与玩法，信息缺口如实标注。",
-        "en": "No author or description published; the gap is recorded as-is."
-      },
-      "verified": "2026-12-08",
-      "image": null
-    },
-    {
-      "id": "knight-of-bounce",
-      "title": {
-        "zh": "Knight of Bounce",
-        "en": "Knight of Bounce"
-      },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
-      "group": "showcase",
-      "tool": "Google Pillowfort",
-      "category": "other",
-      "desc": {
-        "zh": "官方页面只列出名称，作者与玩法没有公开。",
-        "en": "Only the title appears on the official page; the author and gameplay are not published."
-      },
-      "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/",
-      "tags": [
-        "策展"
-      ],
-      "note": {
-        "zh": "官方未公布作者与玩法，信息缺口如实标注。",
-        "en": "No author or description published; the gap is recorded as-is."
-      },
-      "verified": "2026-12-08",
-      "image": null
-    },
-    {
-      "id": "dimension-drift",
-      "title": {
-        "zh": "Dimension Drift",
-        "en": "Dimension Drift"
-      },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
-      "group": "showcase",
-      "tool": "Google Pillowfort",
-      "category": "other",
-      "desc": {
-        "zh": "官方页面只列出名称，作者与玩法没有公开。注意拼写是 Dimension Drift，与另一个同名相近的作品 Dimensional Drift 无关。",
-        "en": "Only the title appears on the official page. Note the spelling: Dimension Drift, unrelated to the similarly named Dimensional Drift."
-      },
-      "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/",
-      "tags": [
-        "策展"
-      ],
-      "note": {
-        "zh": "官方未公布作者与玩法；勿与 Dimensional Drift 混淆。",
-        "en": "No author published; not to be confused with Dimensional Drift."
-      },
-      "verified": "2026-12-08",
-      "image": null
+      "image": "shots/great-mochi-escape.jpg",
+      "kind": "official"
     },
     {
       "id": "gravity-lift",
@@ -254,7 +178,8 @@
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author."
       },
       "verified": "2026-12-08",
-      "image": "shots/gravity-lift.jpg"
+      "image": "shots/gravity-lift.jpg",
+      "kind": "post"
     },
     {
       "id": "brave-solar",
@@ -282,35 +207,8 @@
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author."
       },
       "verified": "2026-12-08",
-      "image": "shots/brave-solar.jpg"
-    },
-    {
-      "id": "escalator-sim",
-      "title": {
-        "zh": "駅エスカレーターシミュレーター 3D",
-        "en": "Station Escalator Simulator 3D"
-      },
-      "author": "ついはじめ @hajimetwi3",
-      "authorUrl": "https://x.com/hajimetwi3",
-      "group": "community",
-      "tool": "Google Pillowfort",
-      "category": "sim",
-      "desc": {
-        "zh": "车站扶梯 3D 模拟，可对比「单侧行走」与「两侧站立」两种通行规则。作者说明素材部分由 ChatGPT 生成。",
-        "en": "A 3D station escalator sim that lets you compare walking on one side against standing on both. The author notes some assets came from ChatGPT."
-      },
-      "likes": "",
-      "playUrl": "https://x.com/hajimetwi3",
-      "tags": [
-        "模拟",
-        "日文"
-      ],
-      "note": {
-        "zh": "X 上公开的自制作品，2026-12-08 抓取；未实机试玩，玩法以作者自述为准。 未捕获该帖固定链接，链接指向作者主页。",
-        "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author. No permalink captured for this post; link goes to the author's profile."
-      },
-      "verified": "2026-12-08",
-      "image": null
+      "image": "shots/brave-solar.jpg",
+      "kind": "post"
     },
     {
       "id": "shuten-meikyu",
@@ -337,7 +235,8 @@
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author."
       },
       "verified": "2026-12-08",
-      "image": "shots/shuten-meikyu.jpg"
+      "image": "shots/shuten-meikyu.jpg",
+      "kind": "post"
     },
     {
       "id": "buggeddev-demo",
@@ -364,7 +263,8 @@
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author."
       },
       "verified": "2026-12-08",
-      "image": "shots/buggeddev-demo.jpg"
+      "image": "shots/buggeddev-demo.jpg",
+      "kind": "post"
     },
     {
       "id": "siyue-one-prompt",
@@ -382,7 +282,7 @@
         "en": "A Chinese creator's verdict: one prompt straight out, and the art and animation already hold up, with fitting background music. The post links the build."
       },
       "likes": "",
-      "playUrl": "https://x.com/GuangzhouY81070",
+      "playUrl": "https://labs.google.com/pillowfort/title/5b2eb878-0d8b-4616-b591-c078dfb22f81",
       "tags": [
         "中文"
       ],
@@ -391,7 +291,8 @@
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author. No permalink captured; link goes to the author's profile."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": "shots/siyue-one-prompt.jpg",
+      "kind": "play"
     },
     {
       "id": "blitast-remix",
@@ -419,7 +320,8 @@
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author."
       },
       "verified": "2026-12-08",
-      "image": "shots/blitast-remix.jpg"
+      "image": "shots/blitast-remix.jpg",
+      "kind": "post"
     },
     {
       "id": "tenchu-casual",
@@ -437,7 +339,7 @@
         "en": "The author made a game casually, then singled out what Pillowfort has that other AI agents do not: version control, publishing controls and a place to publish."
       },
       "likes": "",
-      "playUrl": "https://x.com/tenchu0314",
+      "playUrl": "https://x.com/tenchu0314/status/2130206122938368411",
       "tags": [
         "日文"
       ],
@@ -446,7 +348,8 @@
         "en": "Publicly posted on X, captured 2026-12-08. Not play-tested; gameplay as described by the author. No permalink captured; link goes to the author's profile."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": "shots/tenchu-casual.jpg",
+      "kind": "post"
     },
     {
       "id": "starry-nightrider",
@@ -474,7 +377,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": null,
+      "kind": "post"
     },
     {
       "id": "uno-com-escada",
@@ -501,7 +405,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": null,
+      "kind": "post"
     },
     {
       "id": "oil-paint",
@@ -529,7 +434,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": null,
+      "kind": "post"
     },
     {
       "id": "orrow",
@@ -557,7 +463,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": null,
+      "kind": "post"
     },
     {
       "id": "emberwick",
@@ -584,7 +491,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": null,
+      "kind": "post"
     },
     {
       "id": "portals-endless-worlds",
@@ -612,7 +520,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": null,
+      "kind": "post"
     },
     {
       "id": "mirror-earth",
@@ -639,7 +548,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": null,
+      "kind": "post"
     },
     {
       "id": "papertrails",
@@ -666,7 +576,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": null,
+      "kind": "post"
     },
     {
       "id": "wu-suo-shan-men",
@@ -694,7 +605,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": null,
+      "kind": "post"
     },
     {
       "id": "rome-ad320",
@@ -721,7 +633,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": null,
+      "kind": "post"
     },
     {
       "id": "walking-block",
@@ -748,7 +661,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
+      "image": null,
+      "kind": "post"
     },
     {
       "id": "taoist-vibe",
@@ -775,32 +689,8 @@
         "en": "From a comparable tool; sourced from a public list snapshot, not play-tested."
       },
       "verified": "2026-12-08",
-      "image": null
-    },
-    {
-      "id": "solis",
-      "title": {
-        "zh": "SOLIS",
-        "en": "SOLIS"
-      },
-      "author": "未公开 / Uncredited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
-      "group": "community",
-      "tool": "Google Pillowfort",
-      "category": "action",
-      "desc": {
-        "zh": "机场候机厅里的动作场景：玻璃幕墙前一名角色起跳飞踢，登机口标着 Gate B4，背景是黄昏停机坪。",
-        "en": "An action scene inside an airport terminal: a character launches a flying kick in front of a glass wall, gate B4 behind them, dusk over the apron."
-      },
-      "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/title/ef1b163f-fdfb-420d-b24c-211afe28ca88",
-      "tags": [
-        "3D",
-        "动作"
-      ],
       "image": null,
-      "note": null,
-      "verified": "2026-12-08"
+      "kind": "post"
     },
     {
       "id": "all-disassembled",
@@ -823,9 +713,10 @@
         "第一人称",
         "解压"
       ],
-      "image": null,
+      "image": "shots/all-disassembled.jpg",
       "note": null,
-      "verified": "2026-12-08"
+      "verified": "2026-12-08",
+      "kind": "play"
     }
   ]
 }
