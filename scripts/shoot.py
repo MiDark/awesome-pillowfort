@@ -172,6 +172,58 @@ def enter_game(page):
     return None
 
 
+def game_box(page):
+    """返回游戏 iframe 在视口里的位置，用来裁掉 Pillowfort 的外框。"""
+    best = None
+    for el in page.query_selector_all("iframe"):
+        try:
+            b = el.bounding_box()
+        except Exception:
+            continue
+        if not b or b["width"] < 320 or b["height"] < 200:
+            continue
+        area = b["width"] * b["height"]
+        if best is None or area > best[0]:
+            best = (area, b)
+    return best[1] if best else None
+
+
+def topbar_bottom(page):
+    """Pillowfort 外壳顶栏（返回键、改编、头像）的底部位置，用来一并裁掉。"""
+    try:
+        y = page.evaluate("""() => {
+          const btn = [...document.querySelectorAll('button')]
+            .find(b => /改编|Remix/i.test(b.textContent || ''));
+          if (!btn) return null;
+          let el = btn;
+          for (let i = 0; i < 8; i++) {
+            el = el.parentElement;
+            if (!el) break;
+            const r = el.getBoundingClientRect();
+            if (r.width > innerWidth * 0.85 && r.height < 160) return Math.round(r.bottom);
+          }
+          return null;
+        }""")
+        return y
+    except Exception:
+        return None
+
+
+def shoot(page):
+    """优先只截游戏画面；拿不到 iframe 就退回整页。"""
+    b = game_box(page)
+    if b:
+        y0 = max(0, b["y"])
+        h = b["height"]
+        # Pillowfort 的外框顶栏由 iframe 内部绘制，DOM 取不到，按比例裁掉
+        cut = int(h * 0.065)
+        y0 += cut
+        h -= cut
+        clip = {"x": max(0, b["x"]), "y": y0, "width": b["width"], "height": h}
+        return page.screenshot(clip=clip, type="jpeg", quality=90), True
+    return page.screenshot(type="jpeg", quality=90), False
+
+
 def luma_dark(page):
     """粗判画面是否几乎全黑。"""
     shot = page.screenshot(type="jpeg", quality=30)
@@ -213,8 +265,7 @@ def capture(page, uuid, slug=None, wait=3):
 
     # 第一张：启动页（标题 + Play 按钮），作为回退
     page.wait_for_timeout(1500)
-    cover = page.screenshot(type="jpeg", quality=90)
-    cover_dark = luma_dark(page)
+    cover, cover_clipped = shoot(page)
 
     # 点 Play 进游戏
     played = False
@@ -232,7 +283,7 @@ def capture(page, uuid, slug=None, wait=3):
         except Exception:
             pass
         wait_stable(page, timeout=18)
-        game = page.screenshot(type="jpeg", quality=90)
+        game, game_clipped = shoot(page)
         game_dark = luma_dark(page)
         # 游戏画面全黑或与启动页一致 → 回退到启动页
         if game_dark > 0.9:
@@ -246,6 +297,9 @@ def capture(page, uuid, slug=None, wait=3):
     kb = save_shot(use, out)
     rel = "shots/" + out.name
     tag = "游戏画面" if played and use is not cover else "启动页"
+    clipped = game_clipped if (played and use is not cover) else cover_clipped
+    if not clipped:
+        tag += "（整页，未找到游戏区域）"
     log(f"   {tag} · {kb}KB · {rel}")
     return rel
 
@@ -256,6 +310,7 @@ def main():
     ap.add_argument("--login", action="store_true", help="打开窗口手动登录")
     ap.add_argument("--status", action="store_true", help="检查登录态")
     ap.add_argument("--from-inbox", action="store_true", help="处理 inbox 缺图条目")
+    ap.add_argument("--refresh", action="store_true", help="重截 works.json 里所有游戏类作品（保留原文件名）")
     ap.add_argument("--slug", help="输出文件名（单条时用）")
     ap.add_argument("--wait", type=int, default=3, help="进入游戏后额外等待秒数")
     ap.add_argument("--headful", action="store_true")
@@ -264,6 +319,24 @@ def main():
     proxy = a.proxy
 
     targets = list(a.uuids)
+    slug_map = {}
+    if a.refresh:
+        import re as _re
+        d = json.loads((ROOT / "data" / "works.json").read_text(encoding="utf-8"))
+        MEDIA = {"prism-garden", "hoard", "bloom", "bedtime-bounce", "great-mochi-escape"}
+        for w in d["works"]:
+            if w.get("kind") != "play" or w["id"] in MEDIA:
+                continue
+            m = _re.search(r"/(?:title|game)/([0-9a-f-]{36})", w["playUrl"])
+            if not m:
+                continue
+            f = SHOTS / (w["id"] + ".jpg")
+            # 15 分钟内刚截过的跳过，便于分批续跑
+            if f.exists() and (time.time() - f.stat().st_mtime) < 900:
+                continue
+            targets.append(m.group(1))
+            slug_map[m.group(1)] = w["id"]
+        print(f"待重截 {len(targets)} 个")
     if a.from_inbox:
         inbox = json.loads((ROOT / "data" / "inbox.json").read_text(encoding="utf-8"))
         targets += [c["uuid"] for c in inbox["candidates"] if not c.get("image")]
@@ -327,7 +400,8 @@ def main():
         for i, u in enumerate(targets, 1):
             log(f"[{i}/{len(targets)}] {u}")
             try:
-                rel = capture(page, u, a.slug if len(targets) == 1 else None, a.wait)
+                slug = slug_map.get(u) or (a.slug if len(targets) == 1 else None)
+                rel = capture(page, u, slug, a.wait)
                 results.append({"uuid": u, "image": rel})
             except Exception as e:
                 log(f"   ✗ 失败 {e}")
