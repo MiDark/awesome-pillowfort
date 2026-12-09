@@ -1,9 +1,9 @@
 {
   "meta": {
     "updated": "2026-12-08",
-    "total": 51,
+    "total": 55,
     "counts": {
-      "showcase": 10,
+      "showcase": 14,
       "community": 29,
       "peer": 12
     }
@@ -25,7 +25,7 @@
         "en": "Dark floating islands with beams of light cutting through the installations. Of the eight official pieces, the only one carried purely by light and space."
       },
       "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/",
+      "playUrl": "https://labs.google.com/pillowfort/title/6248bd94-4b10-4f99-948c-fe7255fa4179",
       "tags": [
         "3D",
         "氛围"
@@ -36,7 +36,7 @@
       },
       "verified": "2026-12-08",
       "image": "shots/prism-garden.jpg",
-      "kind": "official"
+      "kind": "play"
     },
     {
       "id": "hoard",
@@ -83,7 +83,7 @@
         "en": "Pixel puzzle across floating islands. The rule is stated outright: sprouts grow in the direction the character faces, so watering and facing become the puzzle."
       },
       "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/",
+      "playUrl": "https://labs.google.com/pillowfort/title/e96826d5-bd7d-4d9e-aa1a-71be2c6a022b",
       "tags": [
         "像素",
         "规则可见"
@@ -94,7 +94,7 @@
       },
       "verified": "2026-12-08",
       "image": "shots/bloom.jpg",
-      "kind": "official"
+      "kind": "play"
     },
     {
       "id": "bedtime-bounce",
@@ -112,7 +112,7 @@
         "en": "A light jumping game from Google Labs: stars float over a bedroom, and you hop from one to the next."
       },
       "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/",
+      "playUrl": "https://labs.google.com/pillowfort/title/5fec9bf8-cb0a-45a6-bc13-84477ccfb09b",
       "tags": [
         "轻量"
       ],
@@ -122,7 +122,7 @@
       },
       "verified": "2026-12-08",
       "image": "shots/bedtime-bounce.jpg",
-      "kind": "official"
+      "kind": "play"
     },
     {
       "id": "great-mochi-escape",
@@ -140,7 +140,7 @@
         "en": "A top-down escape: gather green filling and pink wrappers through a maze to free the mochi."
       },
       "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/",
+      "playUrl": "https://labs.google.com/pillowfort/title/7ad37c0c-85cf-471f-b607-273d36c76dcb",
       "tags": [
         "轻量"
       ],
@@ -150,7 +150,7 @@
       },
       "verified": "2026-12-08",
       "image": "shots/great-mochi-escape.jpg",
-      "kind": "official"
+      "kind": "play"
     },
     {
       "id": "gravity-lift",
@@ -1398,6 +1398,108 @@
         "跳跃"
       ],
       "image": "shots/knight-bounce.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "pixel-rift",
+      "title": {
+        "zh": "像素裂隙",
+        "en": "Pixel Rift"
+      },
+      "author": "Google Labs",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "showcase",
+      "tool": "Google Pillowfort",
+      "category": "shooter",
+      "desc": {
+        "zh": "LED 点阵街机风，紫金配色。左侧是键位表，右侧提示在平面网格与单个维度之间切换。",
+        "en": "LED dot-matrix arcade styling in violet and gold: key map on one side, a note about sliding between the flat grid and a single dimension on the other."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/341faf01-be65-4e79-b9b7-4c7527732e07",
+      "tags": [
+        "街机",
+        "复古"
+      ],
+      "image": "shots/pixel-rift.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "stompy-scales",
+      "title": {
+        "zh": "跺脚小鳞",
+        "en": "Stompy Scales"
+      },
+      "author": "Google Labs",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "showcase",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "卡通恐龙站在城郊街道上，橙绿配色，标语写着一次踩平一个街区。",
+        "en": "A cartoon dinosaur on a suburban street in orange and green, promising to flatten the city one block at a time."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/28f25f74-9c96-4862-9cd1-d0ff30edb47e",
+      "tags": [
+        "卡通"
+      ],
+      "image": "shots/stompy-scales.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "last-light",
+      "title": {
+        "zh": "最后的光",
+        "en": "Last Light"
+      },
+      "author": "Google Labs",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "showcase",
+      "tool": "Google Pillowfort",
+      "category": "explore",
+      "desc": {
+        "zh": "暗色立体字标，副标题大意是「有东西冲着光来了，守到天亮」。提供鼠标与触控板两种操作。",
+        "en": "A dark dimensional wordmark, subtitled: something is coming for the light, keep it burning until dawn. Mouse and touchpad options."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/5c446df3-7fac-44a9-bf17-f45c4a6dbf45",
+      "tags": [
+        "叙事"
+      ],
+      "image": "shots/last-light.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "urmama-ring",
+      "title": {
+        "zh": "寻找 URAMA 之戒",
+        "en": "Finding Urama's Ring"
+      },
+      "author": "Google Labs",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "showcase",
+      "tool": "Google Pillowfort",
+      "category": "explore",
+      "desc": {
+        "zh": "像素风群像：紫色巫师、红衣同伴与一辆红色跑车，场景是黄昏的小巷。",
+        "en": "A pixel ensemble in a dusk alley: a violet wizard, a companion in red, and a red sports car."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/deeddad0-681f-4bd5-8543-1f92070db66b",
+      "tags": [
+        "像素",
+        "冒险"
+      ],
+      "image": "shots/urmama-ring.jpg",
       "kind": "play",
       "note": null,
       "verified": "2026-12-09"

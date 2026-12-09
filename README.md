@@ -5,7 +5,7 @@
 <h3>Games made with Google Pillowfort — official showcase and player-made<br>
 用 Google Pillowfort 做出来的游戏：官方展示与玩家作品</h3>
 
-[![Works](https://img.shields.io/badge/works-39-EA4335)](#) [![Official](https://img.shields.io/badge/official%20showcase-10-4285F4)](#) [![Player-made](https://img.shields.io/badge/player--made-29-34A853)](#) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-FBBC05)](LICENSE)
+[![Works](https://img.shields.io/badge/works-43-EA4335)](#) [![Official](https://img.shields.io/badge/official%20showcase-14-4285F4)](#) [![Player-made](https://img.shields.io/badge/player--made-29-34A853)](#) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-FBBC05)](LICENSE)
 
 **[English](#english)** · **[简体中文](#zh-cn)**
 
@@ -17,7 +17,7 @@
 
 # Pillowfort Arcade
 
-39 works: 10 from the official showcase and 29 made by players, plus 12 works from other tools for reference.
+43 works: 14 from the official showcase and 29 made by players, plus 12 works from other tools for reference.
 
 Titles link to the game itself; where the author only shared it in a post, the link goes to that post. Official showcase works are played inside Pillowfort.
 
@@ -27,20 +27,24 @@ Pillowfort is a browser canvas for making games, released by Google Labs in Dece
 
 ⚠️ **Before you start**: Pillowfort is open to users 18+ in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines.
 
-## 1. Official showcase (10)
+## 1. Official showcase (14)
 
 | Work | Author | Type | What it is |
 |---|---|---|---|
-| [Prism Garden](https://labs.google.com/pillowfort/) | [ustwo studios](https://ustwo.com) | 3D World | Dark floating islands with beams of light cutting through the installations. Of the eight official pieces, the only one carried purely by light and space. |
+| [Prism Garden](https://labs.google.com/pillowfort/title/6248bd94-4b10-4f99-948c-fe7255fa4179) | [ustwo studios](https://ustwo.com) | 3D World | Dark floating islands with beams of light cutting through the installations. Of the eight official pieces, the only one carried purely by light and space. |
 | [Hoard](https://labs.google.com/pillowfort/title/8b568b27-1f0e-499f-a17d-02389ec54906) | [ustwo studios](https://ustwo.com) | Sim | A red curtain pulls back on a tabletop with a dragon coiled beneath and knights scattered across the deck. Density as a design choice. |
-| [Bloom](https://labs.google.com/pillowfort/) | [plai](https://pl.ai) | Puzzle | Pixel puzzle across floating islands. The rule is stated outright: sprouts grow in the direction the character faces, so watering and facing become the puzzle. |
-| [Bedtime Bounce](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | Action | A light jumping game from Google Labs: stars float over a bedroom, and you hop from one to the next. |
-| [The Great Mochi Escape](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | Explore | A top-down escape: gather green filling and pink wrappers through a maze to free the mochi. |
+| [Bloom](https://labs.google.com/pillowfort/title/e96826d5-bd7d-4d9e-aa1a-71be2c6a022b) | [plai](https://pl.ai) | Puzzle | Pixel puzzle across floating islands. The rule is stated outright: sprouts grow in the direction the character faces, so watering and facing become the puzzle. |
+| [Bedtime Bounce](https://labs.google.com/pillowfort/title/5fec9bf8-cb0a-45a6-bc13-84477ccfb09b) | [Google Labs](https://labs.google) | Action | A light jumping game from Google Labs: stars float over a bedroom, and you hop from one to the next. |
+| [The Great Mochi Escape](https://labs.google.com/pillowfort/title/7ad37c0c-85cf-471f-b607-273d36c76dcb) | [Google Labs](https://labs.google) | Explore | A top-down escape: gather green filling and pink wrappers through a maze to free the mochi. |
 | [Afterall](https://labs.google.com/pillowfort/title/18b0db92-378e-4dc5-b71a-718cd70b890f) | [Google Labs](https://labs.google.com/pillowfort/) | Explore | A silhouetted traveller on a hillside, a city skyline fading into dusk. The menu offers just New Game and Settings. |
 | [The Clockmaker's Workshop](https://labs.google.com/pillowfort/title/b541c81e-fa1c-47c1-adbf-db2babd1c5b3) | [Google Labs](https://labs.google.com/pillowfort/) | Puzzle | A warm gold sign and turning gears, lamplight deep inside the shop. Click to step in. |
 | [Galaxy Squad](https://labs.google.com/pillowfort/title/f230139f-ad90-4a9d-b8f3-23624840f5f6) | [Google Labs](https://labs.google.com/pillowfort/) | Shooter | A fleet premise against deep space, built around starfields and light. |
 | [Dimension Drift](https://labs.google.com/pillowfort/title/527d634f-411a-4279-b63a-475bad7699ec) | [Google Labs](https://labs.google.com/pillowfort/) | Explore | A hand-drawn how-to: scroll with wheel, two fingers or swipe to drift through the scene, in pink and violet. |
 | [Knight of Bounce](https://labs.google.com/pillowfort/title/512295cb-0415-4a87-9c03-d15c1918db7b) | [Google Labs](https://labs.google.com/pillowfort/) | Action | White clouds and flourishes over violet: a level card with a start prompt beneath. |
+| [Pixel Rift](https://labs.google.com/pillowfort/title/341faf01-be65-4e79-b9b7-4c7527732e07) | [Google Labs](https://labs.google.com/pillowfort/) | Shooter | LED dot-matrix arcade styling in violet and gold: key map on one side, a note about sliding between the flat grid and a single dimension on the other. |
+| [Stompy Scales](https://labs.google.com/pillowfort/title/28f25f74-9c96-4862-9cd1-d0ff30edb47e) | [Google Labs](https://labs.google.com/pillowfort/) | Action | A cartoon dinosaur on a suburban street in orange and green, promising to flatten the city one block at a time. |
+| [Last Light](https://labs.google.com/pillowfort/title/5c446df3-7fac-44a9-bf17-f45c4a6dbf45) | [Google Labs](https://labs.google.com/pillowfort/) | Explore | A dark dimensional wordmark, subtitled: something is coming for the light, keep it burning until dawn. Mouse and touchpad options. |
+| [Finding Urama's Ring](https://labs.google.com/pillowfort/title/deeddad0-681f-4bd5-8543-1f92070db66b) | [Google Labs](https://labs.google.com/pillowfort/) | Explore | A pixel ensemble in a dusk alley: a violet wizard, a companion in red, and a red sports car. |
 
 ## 2. Player-made works (29)
 
@@ -118,7 +122,7 @@ Updated 2026-12-08. Each work stays with its author.
 
 # Pillowfort Arcade · 中文
 
-39 款作品，其中 10 款来自官方展示，29 款由玩家制作。另有 12 款其他工具的作品作为对照。
+43 款作品，其中 14 款来自官方展示，29 款由玩家制作。另有 12 款其他工具的作品作为对照。
 
 作品名链接指向游戏本身；作者只发在原帖的，链接指向原帖。官方展示的作品在 Pillowfort 站内游玩。
 
@@ -128,20 +132,24 @@ Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布�
 
 ⚠️ **开始之前**：Pillowfort 目前对美国、印度、日本、墨西哥、尼日利亚、巴基斯坦、菲律宾的 18 岁以上用户开放。
 
-## 一、官方展示（10）
+## 一、官方展示（14）
 
 | 作品 | 作者 | 类型 | 一句话 |
 |---|---|---|---|
-| [Prism Garden](https://labs.google.com/pillowfort/) | [ustwo studios](https://ustwo.com) | 3D 世界 | 深色浮岛悬在半空，几束光线穿过岛上的装置。八件官方作品里，唯一纯靠光影与空间关系站住的一件。 |
+| [Prism Garden](https://labs.google.com/pillowfort/title/6248bd94-4b10-4f99-948c-fe7255fa4179) | [ustwo studios](https://ustwo.com) | 3D 世界 | 深色浮岛悬在半空，几束光线穿过岛上的装置。八件官方作品里，唯一纯靠光影与空间关系站住的一件。 |
 | [Hoard](https://labs.google.com/pillowfort/title/8b568b27-1f0e-499f-a17d-02389ec54906) | [ustwo studios](https://ustwo.com) | 模拟 | 红色帷幕拉开，巨龙盘踞台面下方，骑士与障碍物散落同一张盘。把一群角色塞进一张桌子的密度型设计。 |
-| [Bloom](https://labs.google.com/pillowfort/) | [plai](https://pl.ai) | 解谜 | 像素解谜。角色在浮岛格子间移动、浇水，关卡直接写明规则：嫩芽朝角色面朝方向生长。 |
-| [Bedtime Bounce](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | 动作 | Google Labs 做的轻量跳跃小游戏，卧室里漂浮着星星，靠连续起跳去够。 |
-| [The Great Mochi Escape](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | 探索 | 俯视角逃脱。在迷宫里收集绿色馅料和粉色外皮，把小麻糬救出来。 |
+| [Bloom](https://labs.google.com/pillowfort/title/e96826d5-bd7d-4d9e-aa1a-71be2c6a022b) | [plai](https://pl.ai) | 解谜 | 像素解谜。角色在浮岛格子间移动、浇水，关卡直接写明规则：嫩芽朝角色面朝方向生长。 |
+| [Bedtime Bounce](https://labs.google.com/pillowfort/title/5fec9bf8-cb0a-45a6-bc13-84477ccfb09b) | [Google Labs](https://labs.google) | 动作 | Google Labs 做的轻量跳跃小游戏，卧室里漂浮着星星，靠连续起跳去够。 |
+| [The Great Mochi Escape](https://labs.google.com/pillowfort/title/7ad37c0c-85cf-471f-b607-273d36c76dcb) | [Google Labs](https://labs.google) | 探索 | 俯视角逃脱。在迷宫里收集绿色馅料和粉色外皮，把小麻糬救出来。 |
 | [Afterall](https://labs.google.com/pillowfort/title/18b0db92-378e-4dc5-b71a-718cd70b890f) | [Google Labs](https://labs.google.com/pillowfort/) | 探索 | 剪影里的旅人站在山丘上，远处是暮色中的城市天际线。菜单只有 New Game 与 Settings。 |
 | [钟表匠的工坊](https://labs.google.com/pillowfort/title/b541c81e-fa1c-47c1-adbf-db2babd1c5b3) | [Google Labs](https://labs.google.com/pillowfort/) | 解谜 | 暖金色调的招牌与齿轮，钟表店深处透出灯光，点击进入工坊。 |
 | [银河战队](https://labs.google.com/pillowfort/title/f230139f-ad90-4a9d-b8f3-23624840f5f6) | [Google Labs](https://labs.google.com/pillowfort/) | 射击 | 深空背景下的舰队题材，画面以星空与光效为主。 |
 | [次元漂流](https://labs.google.com/pillowfort/title/527d634f-411a-4279-b63a-475bad7699ec) | [Google Labs](https://labs.google.com/pillowfort/) | 探索 | 手绘风格的操作说明页，用滚轮、双指、滑动三种方式在画面里漂移，粉紫色调。 |
 | [弹跳骑士](https://labs.google.com/pillowfort/title/512295cb-0415-4a87-9c03-d15c1918db7b) | [Google Labs](https://labs.google.com/pillowfort/) | 动作 | 紫色底上铺满白色云朵与花纹的关卡封面，下方是开始与操作提示。 |
+| [像素裂隙](https://labs.google.com/pillowfort/title/341faf01-be65-4e79-b9b7-4c7527732e07) | [Google Labs](https://labs.google.com/pillowfort/) | 射击 | LED 点阵街机风，紫金配色。左侧是键位表，右侧提示在平面网格与单个维度之间切换。 |
+| [跺脚小鳞](https://labs.google.com/pillowfort/title/28f25f74-9c96-4862-9cd1-d0ff30edb47e) | [Google Labs](https://labs.google.com/pillowfort/) | 动作 | 卡通恐龙站在城郊街道上，橙绿配色，标语写着一次踩平一个街区。 |
+| [最后的光](https://labs.google.com/pillowfort/title/5c446df3-7fac-44a9-bf17-f45c4a6dbf45) | [Google Labs](https://labs.google.com/pillowfort/) | 探索 | 暗色立体字标，副标题大意是「有东西冲着光来了，守到天亮」。提供鼠标与触控板两种操作。 |
+| [寻找 URAMA 之戒](https://labs.google.com/pillowfort/title/deeddad0-681f-4bd5-8543-1f92070db66b) | [Google Labs](https://labs.google.com/pillowfort/) | 探索 | 像素风群像：紫色巫师、红衣同伴与一辆红色跑车，场景是黄昏的小巷。 |
 
 ## 二、玩家作品（29）
 

@@ -47,9 +47,9 @@
 
   <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif" font-size="17" font-weight="600">
     <circle cx="78" cy="246" r="5" fill="#4285F4"/>
-    <text x="94" y="252" fill="#E8EAED">39 款作品</text>
+    <text x="94" y="252" fill="#E8EAED">43 款作品</text>
     <circle cx="300" cy="246" r="5" fill="#EA4335"/>
-    <text x="316" y="252" fill="#E8EAED">10 款官方展示</text>
+    <text x="316" y="252" fill="#E8EAED">14 款官方展示</text>
     <circle cx="510" cy="246" r="5" fill="#FBBC05"/>
     <text x="526" y="252" fill="#E8EAED">32 款玩家作品</text>
     <circle cx="648" cy="246" r="5" fill="#34A853"/>
