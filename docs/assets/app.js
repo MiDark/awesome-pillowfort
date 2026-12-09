@@ -242,9 +242,18 @@
   /* ---------- 筛选 ---------- */
   function renderControls() {
     var opts = [["all", t("gAll")], ["showcase", t("gShow")], ["community", t("gComm")]];
-    $("#groupSel").innerHTML = opts.map(function (o) {
-      return '<option value="' + o[0] + '"' + (state.group === o[0] ? " selected" : "") + ">" + esc(o[1]) + "</option>";
+    $("#groupSeg").innerHTML = opts.map(function (o) {
+      return '<button type="button" data-val="' + o[0] + '" aria-pressed="' + (state.group === o[0]) + '">' + esc(o[1]) + "</button>";
     }).join("");
+    $("#groupSeg").querySelectorAll("button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        state.group = b.dataset.val;
+        $("#groupSeg").querySelectorAll("button").forEach(function (x) {
+          x.setAttribute("aria-pressed", String(x.dataset.val === state.group));
+        });
+        renderGrid();
+      });
+    });
 
     var sorts = [["hot", t("sortHot")], ["new", t("sortNew")], ["name", t("sortName")]];
     $("#sortSeg").innerHTML = sorts.map(function (s) {
@@ -353,7 +362,6 @@
     car.addEventListener("mouseenter", function () { clearInterval(state.timer); });
     car.addEventListener("mouseleave", startTimer);
 
-    $("#groupSel").addEventListener("change", function (e) { state.group = e.target.value; renderGrid(); });
 
     var q = $("#q"), tm;
     q.addEventListener("input", function () {
@@ -372,6 +380,16 @@
     }
     $("#randomBtn").addEventListener("click", randomOpen);
     $("#randomBtn2").addEventListener("click", randomOpen);
+
+    document.querySelectorAll("[data-filter]").forEach(function (a) {
+      a.addEventListener("click", function () {
+        state.group = a.getAttribute("data-filter");
+        $("#groupSeg").querySelectorAll("button").forEach(function (x) {
+          x.setAttribute("aria-pressed", String(x.dataset.val === state.group));
+        });
+        renderGrid();
+      });
+    });
 
     var top = $("#toTop");
     window.addEventListener("scroll", function () {

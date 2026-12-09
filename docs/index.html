@@ -26,7 +26,7 @@
     </a>
     <nav class="nav-links">
       <a href="#games" data-i18n="navGames">作品</a>
-      <a href="#official" data-i18n="navOfficial">官方展示</a>
+      <a href="#games" data-filter="showcase" data-i18n="navOfficial">官方展示</a>
       <a href="#week" data-i18n="navWeek">精选</a>
       <button id="langBtn" class="lang" type="button" aria-label="Switch language">
         <span class="lang-cur">简体中文</span>
@@ -103,7 +103,7 @@
         <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M11.7 10.3a6 6 0 1 0-1.4 1.4l3 3a1 1 0 0 0 1.4-1.4l-3-3ZM7 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8Z"/></svg>
         <input id="q" type="search" autocomplete="off" placeholder="标题或作者" aria-label="搜索">
       </div>
-      <select id="groupSel" class="select" aria-label="按来源筛选"></select>
+      <div class="seg" id="groupSeg" role="group" aria-label="按来源筛选"></div>
       <div class="seg" id="sortSeg" role="group" aria-label="排序"></div>
     </div>
 
