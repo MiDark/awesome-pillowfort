@@ -5,7 +5,7 @@
 <h3>Games made with Google Pillowfort — official showcase and player-made<br>
 用 Google Pillowfort 做出来的游戏：官方展示与玩家作品</h3>
 
-[![Works](https://img.shields.io/badge/works-37-EA4335)](#) [![Official](https://img.shields.io/badge/official%20showcase-5-4285F4)](#) [![Player-made](https://img.shields.io/badge/player--made-32-34A853)](#) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-FBBC05)](LICENSE)
+[![Works](https://img.shields.io/badge/works-39-EA4335)](#) [![Official](https://img.shields.io/badge/official%20showcase-10-4285F4)](#) [![Player-made](https://img.shields.io/badge/player--made-29-34A853)](#) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-FBBC05)](LICENSE)
 
 **[English](#english)** · **[简体中文](#zh-cn)**
 
@@ -17,7 +17,7 @@
 
 # Pillowfort Arcade
 
-37 works: 5 from the official showcase and 32 made by players, plus 12 works from other tools for reference.
+39 works: 10 from the official showcase and 29 made by players, plus 12 works from other tools for reference.
 
 Titles link to the game itself; where the author only shared it in a post, the link goes to that post. Official showcase works are played inside Pillowfort.
 
@@ -27,17 +27,22 @@ Pillowfort is a browser canvas for making games, released by Google Labs in Dece
 
 ⚠️ **Before you start**: Pillowfort is open to users 18+ in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines.
 
-## 1. Official showcase (5)
+## 1. Official showcase (10)
 
 | Work | Author | Type | What it is |
 |---|---|---|---|
 | [Prism Garden](https://labs.google.com/pillowfort/) | [ustwo studios](https://ustwo.com) | 3D World | Dark floating islands with beams of light cutting through the installations. Of the eight official pieces, the only one carried purely by light and space. |
-| [Hoard](https://labs.google.com/pillowfort/) | [ustwo studios](https://ustwo.com) | Sim | A red curtain pulls back on a tabletop with a dragon coiled beneath and knights scattered across the deck. Density as a design choice. |
+| [Hoard](https://labs.google.com/pillowfort/title/8b568b27-1f0e-499f-a17d-02389ec54906) | [ustwo studios](https://ustwo.com) | Sim | A red curtain pulls back on a tabletop with a dragon coiled beneath and knights scattered across the deck. Density as a design choice. |
 | [Bloom](https://labs.google.com/pillowfort/) | [plai](https://pl.ai) | Puzzle | Pixel puzzle across floating islands. The rule is stated outright: sprouts grow in the direction the character faces, so watering and facing become the puzzle. |
 | [Bedtime Bounce](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | Action | A light jumping game from Google Labs: stars float over a bedroom, and you hop from one to the next. |
 | [The Great Mochi Escape](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | Explore | A top-down escape: gather green filling and pink wrappers through a maze to free the mochi. |
+| [Afterall](https://labs.google.com/pillowfort/title/18b0db92-378e-4dc5-b71a-718cd70b890f) | [Google Labs](https://labs.google.com/pillowfort/) | Explore | A silhouetted traveller on a hillside, a city skyline fading into dusk. The menu offers just New Game and Settings. |
+| [The Clockmaker's Workshop](https://labs.google.com/pillowfort/title/b541c81e-fa1c-47c1-adbf-db2babd1c5b3) | [Google Labs](https://labs.google.com/pillowfort/) | Puzzle | A warm gold sign and turning gears, lamplight deep inside the shop. Click to step in. |
+| [Galaxy Squad](https://labs.google.com/pillowfort/title/f230139f-ad90-4a9d-b8f3-23624840f5f6) | [Google Labs](https://labs.google.com/pillowfort/) | Shooter | A fleet premise against deep space, built around starfields and light. |
+| [Dimension Drift](https://labs.google.com/pillowfort/title/527d634f-411a-4279-b63a-475bad7699ec) | [Google Labs](https://labs.google.com/pillowfort/) | Explore | A hand-drawn how-to: scroll with wheel, two fingers or swipe to drift through the scene, in pink and violet. |
+| [Knight of Bounce](https://labs.google.com/pillowfort/title/512295cb-0415-4a87-9c03-d15c1918db7b) | [Google Labs](https://labs.google.com/pillowfort/) | Action | White clouds and flourishes over violet: a level card with a start prompt beneath. |
 
-## 2. Player-made works (32)
+## 2. Player-made works (29)
 
 These games were published publicly by their makers; names are shown as the authors present them.
 
@@ -50,7 +55,6 @@ These games were published publicly by their makers; names are shown as the auth
 | [Siyue's one-prompt build](https://labs.google.com/pillowfort/title/5b2eb878-0d8b-4616-b591-c078dfb22f81) | [四月 siyue @GuangzhouY81070](https://x.com/GuangzhouY81070) | Unclassified | A Chinese creator's verdict: one prompt straight out, and the art and animation already hold up, with fitting background music. The post links the build. |
 | [Remix of a Kemonocept game](https://x.com/blitast_studio/status/2129522032757047450) | [BLITAST STUDIO @blitast_studio](https://x.com/blitast_studio) | Unclassified | First try at Remix: adapted @Kemonocept's original into their own version, and noted they asked the original author first out of respect. |
 | [A casually made game](https://x.com/tenchu0314/status/2130206122938368411) | [ふぐ @tenchu0314](https://x.com/tenchu0314) | Unclassified | The author made a game casually, then singled out what Pillowfort has that other AI agents do not: version control, publishing controls and a place to publish. |
-| [Everything Disassemblable](https://mp.weixin.qq.com/s?__biz=Mzg2NTIxMzcyOQ==&mid=2247494376&idx=1&sn=808f716d8a7e7f63196ceff8e955a05d) | [作者未署名 / Author not credited](https://labs.google.com/pillowfort/) | Sim | First-person teardown. The game hands you a desktop object and you strip it to the last part, with reset view, X-ray hints and audio feedback. |
 | [Sleigh and Sneak](https://labs.google.com/pillowfort/title/453c1df3-0469-436c-9f10-024eeff35a0c) | [Kunal Chaturvedi @chaturvedikun](https://x.com/chaturvedikun/status/2130236778645008639) | Action | Play Santa and carry gifts to the tree while Toby keeps setting traps along the way. |
 | [Harusota Theatre](https://labs.google.com/pillowfort/title/29bca5ff-6930-437f-a372-d4b401554f21) | [すみたちいちろう @DoropFan](https://x.com/DoropFan/status/2128874877478457453) | Sim | A wooden stage behind red curtains, figures hanging above and a row of seats below: a theatre you arrange yourself. |
 | [Frostline Descent](https://labs.google.com/pillowfort/title/5fe811f9-a1ef-4c02-9f72-06dc5f92159d) | [KEE @KEKEEEEE111](https://x.com/KEKEEEEE111/status/2130214139931021572) | Action | A top-down snow slope through pines, a single run cutting down the middle toward a low sun. |
@@ -60,9 +64,7 @@ These games were published publicly by their makers; names are shown as the auth
 | [Neon Wasteland Central](https://labs.google.com/pillowfort/title/1a725037-7375-4145-9854-bc93b7fb7d9a) | [PoTeto @PoTeto_UGCCC](https://x.com/PoTeto_UGCCC/status/2129432556248654298) | Sim | A cyberpunk platform interchange: pick a character, load a row of card slots, keep the item bar at hand. |
 | [Rusty's Roundup](https://labs.google.com/pillowfort/title/3de90d69-c904-42a1-aff0-4ffaf1baa35b) | [NovaGlyphs Studio @NovaGlyphs](https://x.com/NovaGlyphs/status/2129428041633804441) | Puzzle | Santa rides a conveyor sorting gifts, over a pastel snowfield and pines. |
 | [Chic Catwalk Boutique](https://labs.google.com/pillowfort/title/ad396dd6-e5ac-43d4-9d1a-b32d685b53ad) | [Ebonymanley_25 @EBONYMANLEY_22](https://x.com/EBONYMANLEY_22/status/2129388542132641996) | Sim | A pastel fashion boutique: mannequins under arches, with a dress-up and display interface. |
-| [Neon Drift Tap](https://labs.google.com/pillowfort/title/089a10ae-1912-4607-8a7a-f728e01e5a2d) | [作者未署名 / Author not credited](https://labs.google.com/pillowfort/) | Action | A neon-street tap game with a glassy start panel. |
 | [Skyfall Foundry](https://labs.google.com/pillowfort/title/77c36231-fca3-4018-bc29-97aa6938e0ba) | [Matt @mattwatkajtys](https://x.com/mattwatkajtys/status/2128628549800042665) | Sim | A factory builder: resources, output and a build list side by side, in dark industrial styling. |
-| [Santa Run](https://labs.google.com/pillowfort/title/7a2a01e7-9d55-4d19-a346-c32bbe79b203) | [作者未署名 / Author not credited](https://labs.google.com/pillowfort/) | Action | Santa runs down a snow slope, dodging obstacles. |
 | [Christmas Goose Wrong](https://labs.google.com/pillowfort/title/f0c2857d-3be9-4840-a312-8cbbb8c27cfa) | [𝙺𝚒𝚗𝚐 @the_mhikuun](https://x.com/the_mhikuun/status/2128980980778045723) | Puzzle | A Christmas town square with a spot-the-difference setup, orange and green throughout. |
 | [Elf Overtime Rush](https://labs.google.com/pillowfort/title/a45d4ed7-620b-4d44-bd09-55a9fbb8fb2b) | [Ebonymanley_25 @EBONYMANLEY_22](https://x.com/EBONYMANLEY_22/status/2128964952010698937) | Action | A top-down gift workshop where elves race between conveyor belts. |
 | [Astral Steel Vanguard](https://labs.google.com/pillowfort/title/3d21a1f1-5c41-4842-ad44-5b605eb26701) | [boxheadroom @boxheadroom](https://x.com/boxheadroom/status/2128963177304248373) | Shooter | A fleet trading fire in deep space, with a Japanese mission panel and hard sci-fi styling. |
@@ -116,7 +118,7 @@ Updated 2026-12-08. Each work stays with its author.
 
 # Pillowfort Arcade · 中文
 
-37 款作品，其中 5 款来自官方展示，32 款由玩家制作。另有 12 款其他工具的作品作为对照。
+39 款作品，其中 10 款来自官方展示，29 款由玩家制作。另有 12 款其他工具的作品作为对照。
 
 作品名链接指向游戏本身；作者只发在原帖的，链接指向原帖。官方展示的作品在 Pillowfort 站内游玩。
 
@@ -126,17 +128,22 @@ Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布�
 
 ⚠️ **开始之前**：Pillowfort 目前对美国、印度、日本、墨西哥、尼日利亚、巴基斯坦、菲律宾的 18 岁以上用户开放。
 
-## 一、官方展示（5）
+## 一、官方展示（10）
 
 | 作品 | 作者 | 类型 | 一句话 |
 |---|---|---|---|
 | [Prism Garden](https://labs.google.com/pillowfort/) | [ustwo studios](https://ustwo.com) | 3D 世界 | 深色浮岛悬在半空，几束光线穿过岛上的装置。八件官方作品里，唯一纯靠光影与空间关系站住的一件。 |
-| [Hoard](https://labs.google.com/pillowfort/) | [ustwo studios](https://ustwo.com) | 模拟 | 红色帷幕拉开，巨龙盘踞台面下方，骑士与障碍物散落同一张盘。把一群角色塞进一张桌子的密度型设计。 |
+| [Hoard](https://labs.google.com/pillowfort/title/8b568b27-1f0e-499f-a17d-02389ec54906) | [ustwo studios](https://ustwo.com) | 模拟 | 红色帷幕拉开，巨龙盘踞台面下方，骑士与障碍物散落同一张盘。把一群角色塞进一张桌子的密度型设计。 |
 | [Bloom](https://labs.google.com/pillowfort/) | [plai](https://pl.ai) | 解谜 | 像素解谜。角色在浮岛格子间移动、浇水，关卡直接写明规则：嫩芽朝角色面朝方向生长。 |
 | [Bedtime Bounce](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | 动作 | Google Labs 做的轻量跳跃小游戏，卧室里漂浮着星星，靠连续起跳去够。 |
 | [The Great Mochi Escape](https://labs.google.com/pillowfort/) | [Google Labs](https://labs.google) | 探索 | 俯视角逃脱。在迷宫里收集绿色馅料和粉色外皮，把小麻糬救出来。 |
+| [Afterall](https://labs.google.com/pillowfort/title/18b0db92-378e-4dc5-b71a-718cd70b890f) | [Google Labs](https://labs.google.com/pillowfort/) | 探索 | 剪影里的旅人站在山丘上，远处是暮色中的城市天际线。菜单只有 New Game 与 Settings。 |
+| [钟表匠的工坊](https://labs.google.com/pillowfort/title/b541c81e-fa1c-47c1-adbf-db2babd1c5b3) | [Google Labs](https://labs.google.com/pillowfort/) | 解谜 | 暖金色调的招牌与齿轮，钟表店深处透出灯光，点击进入工坊。 |
+| [银河战队](https://labs.google.com/pillowfort/title/f230139f-ad90-4a9d-b8f3-23624840f5f6) | [Google Labs](https://labs.google.com/pillowfort/) | 射击 | 深空背景下的舰队题材，画面以星空与光效为主。 |
+| [次元漂流](https://labs.google.com/pillowfort/title/527d634f-411a-4279-b63a-475bad7699ec) | [Google Labs](https://labs.google.com/pillowfort/) | 探索 | 手绘风格的操作说明页，用滚轮、双指、滑动三种方式在画面里漂移，粉紫色调。 |
+| [弹跳骑士](https://labs.google.com/pillowfort/title/512295cb-0415-4a87-9c03-d15c1918db7b) | [Google Labs](https://labs.google.com/pillowfort/) | 动作 | 紫色底上铺满白色云朵与花纹的关卡封面，下方是开始与操作提示。 |
 
-## 二、玩家作品（32）
+## 二、玩家作品（29）
 
 以下作品由玩家公开发布，作者名按原页面显示。
 
@@ -149,7 +156,6 @@ Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布�
 | [四月的一句话直出作品](https://labs.google.com/pillowfort/title/5b2eb878-0d8b-4616-b591-c078dfb22f81) | [四月 siyue @GuangzhouY81070](https://x.com/GuangzhouY81070) | 未分类 | 中文创作者。「一句话直出，单论美术和动画效果已经很顶了，背景音乐也很搭」，帖子附作品地址。 |
 | [Remix 二创：Kemonocept 原作的改编版](https://x.com/blitast_studio/status/2129522032757047450) | [BLITAST STUDIO @blitast_studio](https://x.com/blitast_studio) | 未分类 | 第一次试 Remix 功能，基于 @Kemonocept 的原作改出自己版本，并说明出于对原作者的尊重先取得同意。 |
 | [適当に作ったゲーム](https://x.com/tenchu0314/status/2130206122938368411) | [ふぐ @tenchu0314](https://x.com/tenchu0314) | 未分类 | 「在 Pillowfort 里随便做了个游戏」。作者点出它相比其他 AI agent 的优势：版本管理、发布管理、发布场所都齐了。 |
-| [万物皆可拆](https://mp.weixin.qq.com/s?__biz=Mzg2NTIxMzcyOQ==&mid=2247494376&idx=1&sn=808f716d8a7e7f63196ceff8e955a05d) | [作者未署名 / Author not credited](https://labs.google.com/pillowfort/) | 模拟 | 第一人称拆解游戏。系统随机给出桌面物件，用双手拆到最后一个零件，附带视角复位、透视线索与音效反馈。 |
 | [Sleigh and Sneak](https://labs.google.com/pillowfort/title/453c1df3-0469-436c-9f10-024eeff35a0c) | [Kunal Chaturvedi @chaturvedikun](https://x.com/chaturvedikun/status/2130236778645008639) | 动作 | 扮演圣诞老人，在摆满陷阱的房间里把礼物送到圣诞树下。Toby 一路设伏。 |
 | [ハルソウタ劇場](https://labs.google.com/pillowfort/title/29bca5ff-6930-437f-a372-d4b401554f21) | [すみたちいちろう @DoropFan](https://x.com/DoropFan/status/2128874877478457453) | 模拟 | 木质舞台、红色幕布，两组人偶悬在上方，下方是一排观众席。像一场可以自己编排的剧场演出。 |
 | [Frostline Descent](https://labs.google.com/pillowfort/title/5fe811f9-a1ef-4c02-9f72-06dc5f92159d) | [KEE @KEKEEEEE111](https://x.com/KEKEEEEE111/status/2130214139931021572) | 动作 | 俯视的雪坡与松林，一条雪道从画面中央穿过，远处是落日。看得出是沿着雪道下行的玩法。 |
@@ -159,9 +165,7 @@ Pillowfort 是 Google Labs 在 2026 年 12 月推出的网页游戏创作画布�
 | [NEON WASTELAND CENTRAL](https://labs.google.com/pillowfort/title/1a725037-7375-4145-9854-bc93b7fb7d9a) | [PoTeto @PoTeto_UGCCC](https://x.com/PoTeto_UGCCC/status/2129432556248654298) | 模拟 | 赛博朋克站台上的人物选择界面，下方一排卡片槽位，右侧是道具栏。 |
 | [RUSTY'S ROUNDUP](https://labs.google.com/pillowfort/title/3de90d69-c904-42a1-aff0-4ffaf1baa35b) | [NovaGlyphs Studio @NovaGlyphs](https://x.com/NovaGlyphs/status/2129428041633804441) | 解谜 | 圣诞老人坐着雪橇在传送带上分拣礼物，紫粉色的雪地与松林。 |
 | [Chic Catwalk Boutique](https://labs.google.com/pillowfort/title/ad396dd6-e5ac-43d4-9d1a-b32d685b53ad) | [Ebonymanley_25 @EBONYMANLEY_22](https://x.com/EBONYMANLEY_22/status/2129388542132641996) | 模拟 | 粉色调的时装精品店，模特在拱门下走台，界面像换装与陈列。 |
-| [ネオンドリフト タップ](https://labs.google.com/pillowfort/title/089a10ae-1912-4607-8a7a-f728e01e5a2d) | [作者未署名 / Author not credited](https://labs.google.com/pillowfort/) | 动作 | 霓虹街道背景下的点击节奏玩法，玻璃质感的开始面板。 |
 | [SKYFALL FOUNDRY](https://labs.google.com/pillowfort/title/77c36231-fca3-4018-bc29-97aa6938e0ba) | [Matt @mattwatkajtys](https://x.com/mattwatkajtys/status/2128628549800042665) | 模拟 | 工厂建造界面：资源、产出与建造清单并列，深色工业风。 |
-| [SANTA RUN](https://labs.google.com/pillowfort/title/7a2a01e7-9d55-4d19-a346-c32bbe79b203) | [作者未署名 / Author not credited](https://labs.google.com/pillowfort/) | 动作 | 圣诞老人沿雪坡一路下行，躲避障碍。 |
 | [CHRISTMAS GOOSE WRONG](https://labs.google.com/pillowfort/title/f0c2857d-3be9-4840-a312-8cbbb8c27cfa) | [𝙺𝚒𝚗𝚐 @the_mhikuun](https://x.com/the_mhikuun/status/2128980980778045723) | 解谜 | 圣诞夜的小镇广场，找错类玩法，橙绿配色的节日界面。 |
 | [ELF OVERTIME RUSH](https://labs.google.com/pillowfort/title/a45d4ed7-620b-4d44-bd09-55a9fbb8fb2b) | [Ebonymanley_25 @EBONYMANLEY_22](https://x.com/EBONYMANLEY_22/status/2128964952010698937) | 动作 | 俯视的礼物工坊，精灵在传送带之间赶工。 |
 | [ASTRAL STEEL VANGUARD](https://labs.google.com/pillowfort/title/3d21a1f1-5c41-4842-ad44-5b605eb26701) | [boxheadroom @boxheadroom](https://x.com/boxheadroom/status/2128963177304248373) | 射击 | 太空舰队在深空对射，日文任务界面，硬科幻风格。 |

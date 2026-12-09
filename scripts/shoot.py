@@ -28,6 +28,7 @@ Pillowfort 游戏画面截图器。
 """
 import argparse
 import hashlib
+import subprocess
 import json
 import os
 import sys
@@ -36,7 +37,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SHOTS = ROOT / "docs" / "assets" / "shots"
-PROFILE = Path.home() / ".pillowfort-profile"
+PROFILE = Path.home() / ".pillowfort-profile-chrome"
 LOG = ROOT / "data" / "shots.log"
 GAME_URL = "https://labs.google.com/pillowfort/title/{uuid}"
 HOME_URL = "https://labs.google.com/pillowfort/"
@@ -54,16 +55,49 @@ def log(msg):
         f.write(line + "\n")
 
 
+CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+
+
+def running_instances():
+    """检测是否已有进程占用本 profile，避免同时拉起多个浏览器实例。"""
+    try:
+        r = subprocess.run(["pgrep", "-f", PROFILE.name], capture_output=True, text=True)
+        return [x for x in r.stdout.split() if x]
+    except Exception:
+        return []
+
+
+def wait_idle(timeout=30):
+    """有实例在跑就等它退出，避免并发创建。"""
+    t0 = time.time()
+    while running_instances():
+        if time.time() - t0 > timeout:
+            return False
+        time.sleep(2)
+    return True
+
+
 def launch(p, headless, proxy=PROXY):
+    """用系统 Chrome 内核，免去下载 playwright 自带浏览器。"""
     PROFILE.mkdir(parents=True, exist_ok=True)
-    return p.chromium.launch_persistent_context(
+    kw = dict(
         user_data_dir=str(PROFILE),
         headless=headless,
         proxy={"server": proxy, "bypass": "localhost,127.0.0.1"},
         viewport=VIEWPORT,
         device_scale_factor=2,
-        args=["--disable-blink-features=AutomationControlled"],
+        args=[
+            "--disable-blink-features=AutomationControlled",
+            "--no-first-run",
+            "--no-default-browser-check",
+            "--disable-features=ChromeWhatsNewUI",
+        ],
     )
+    if os.path.exists(CHROME):
+        kw["executable_path"] = CHROME
+    else:
+        kw["channel"] = "chrome"
+    return p.chromium.launch_persistent_context(**kw)
 
 
 def is_logged_in(page):
@@ -236,19 +270,29 @@ def main():
 
     from playwright.sync_api import sync_playwright
 
+    if not wait_idle():
+        print("已有浏览器实例占用 profile，请先关掉那个窗口再重试。")
+        return 1
+
     with sync_playwright() as p:
         if a.login:
             ctx = launch(p, headless=False, proxy=proxy)
             page = ctx.pages[0] if ctx.pages else ctx.new_page()
             page.goto(HOME_URL, wait_until="domcontentloaded", timeout=60000)
-            print("\n浏览器窗口已打开。请在窗口里登录 Google 账号，脚本会自动检测，最长等 5 分钟。")
-            deadline = time.time() + 300
+            print("\n浏览器窗口已打开。请在窗口里登录 Google 账号。")
+            print("窗口会一直保留，最长 8 分钟；登录成功后 cookie 会自动存到 profile，下次不必再登。")
+            deadline = time.time() + 480
             while time.time() < deadline:
                 if "accounts.google.com" not in page.url:
                     break
                 page.wait_for_timeout(2000)
             st = is_logged_in(page)
             print("登录态：", {True: "可用", False: "未登录", "waitlist": "账号在等待名单里"}.get(st, st))
+            try:
+                n = len(ctx.cookies())
+                print(f"已保存 {n} 条 cookie 到 {PROFILE}")
+            except Exception:
+                pass
             if st is True and targets:
                 print(f"\n开始截图 {len(targets)} 个作品…")
                 for i, u in enumerate(targets, 1):

@@ -1,10 +1,10 @@
 {
   "meta": {
     "updated": "2026-12-08",
-    "total": 49,
+    "total": 51,
     "counts": {
-      "showcase": 5,
-      "community": 32,
+      "showcase": 10,
+      "community": 29,
       "peer": 12
     }
   },
@@ -54,7 +54,7 @@
         "en": "A red curtain pulls back on a tabletop with a dragon coiled beneath and knights scattered across the deck. Density as a design choice."
       },
       "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/",
+      "playUrl": "https://labs.google.com/pillowfort/title/8b568b27-1f0e-499f-a17d-02389ec54906",
       "tags": [
         "台面",
         "物理"
@@ -65,7 +65,7 @@
       },
       "verified": "2026-12-08",
       "image": "shots/hoard.jpg",
-      "kind": "official"
+      "kind": "play"
     },
     {
       "id": "bloom",
@@ -693,35 +693,6 @@
       "kind": "post"
     },
     {
-      "id": "all-disassembled",
-      "title": {
-        "zh": "万物皆可拆",
-        "en": "Everything Disassemblable"
-      },
-      "author": "作者未署名 / Author not credited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
-      "group": "community",
-      "tool": "Google Pillowfort",
-      "category": "sim",
-      "desc": {
-        "zh": "第一人称拆解游戏。系统随机给出桌面物件，用双手拆到最后一个零件，附带视角复位、透视线索与音效反馈。",
-        "en": "First-person teardown. The game hands you a desktop object and you strip it to the last part, with reset view, X-ray hints and audio feedback."
-      },
-      "likes": "",
-      "playUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NTIxMzcyOQ==&mid=2247494376&idx=1&sn=808f716d8a7e7f63196ceff8e955a05d",
-      "tags": [
-        "第一人称",
-        "解压"
-      ],
-      "image": "shots/all-disassembled.jpg",
-      "note": {
-        "zh": "游戏链接已失效，此处指向作者的原文。",
-        "en": "The game link is no longer live; this points to the author's write-up."
-      },
-      "verified": "2026-12-08",
-      "kind": "post"
-    },
-    {
       "id": "santa-toby",
       "title": {
         "zh": "Sleigh and Sneak",
@@ -961,32 +932,6 @@
       "postUrl": "https://x.com/EBONYMANLEY_22/status/2129388542132641996"
     },
     {
-      "id": "neon-drift-tap",
-      "title": {
-        "zh": "ネオンドリフト タップ",
-        "en": "Neon Drift Tap"
-      },
-      "author": "作者未署名 / Author not credited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
-      "group": "community",
-      "tool": "Google Pillowfort",
-      "category": "action",
-      "desc": {
-        "zh": "霓虹街道背景下的点击节奏玩法，玻璃质感的开始面板。",
-        "en": "A neon-street tap game with a glassy start panel."
-      },
-      "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/title/089a10ae-1912-4607-8a7a-f728e01e5a2d",
-      "tags": [
-        "日文",
-        "节奏"
-      ],
-      "image": "shots/neon-drift-tap.jpg",
-      "kind": "play",
-      "note": null,
-      "verified": "2026-12-08"
-    },
-    {
       "id": "skyfall-foundry",
       "title": {
         "zh": "SKYFALL FOUNDRY",
@@ -1011,32 +956,6 @@
       "note": null,
       "verified": "2026-12-08",
       "postUrl": "https://x.com/mattwatkajtys/status/2128628549800042665"
-    },
-    {
-      "id": "santa-run",
-      "title": {
-        "zh": "SANTA RUN",
-        "en": "Santa Run"
-      },
-      "author": "作者未署名 / Author not credited",
-      "authorUrl": "https://labs.google.com/pillowfort/",
-      "group": "community",
-      "tool": "Google Pillowfort",
-      "category": "action",
-      "desc": {
-        "zh": "圣诞老人沿雪坡一路下行，躲避障碍。",
-        "en": "Santa runs down a snow slope, dodging obstacles."
-      },
-      "likes": "",
-      "playUrl": "https://labs.google.com/pillowfort/title/7a2a01e7-9d55-4d19-a346-c32bbe79b203",
-      "tags": [
-        "节日",
-        "跑酷"
-      ],
-      "image": "shots/santa-run.jpg",
-      "kind": "play",
-      "note": null,
-      "verified": "2026-12-08"
     },
     {
       "id": "christmas-goose",
@@ -1357,6 +1276,131 @@
       "kind": "play",
       "note": null,
       "verified": "2026-12-08"
+    },
+    {
+      "id": "afterall",
+      "title": {
+        "zh": "Afterall",
+        "en": "Afterall"
+      },
+      "author": "Google Labs",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "showcase",
+      "tool": "Google Pillowfort",
+      "category": "explore",
+      "desc": {
+        "zh": "剪影里的旅人站在山丘上，远处是暮色中的城市天际线。菜单只有 New Game 与 Settings。",
+        "en": "A silhouetted traveller on a hillside, a city skyline fading into dusk. The menu offers just New Game and Settings."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/18b0db92-378e-4dc5-b71a-718cd70b890f",
+      "tags": [
+        "叙事"
+      ],
+      "image": "shots/afterall.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "clockmaker",
+      "title": {
+        "zh": "钟表匠的工坊",
+        "en": "The Clockmaker's Workshop"
+      },
+      "author": "Google Labs",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "showcase",
+      "tool": "Google Pillowfort",
+      "category": "puzzle",
+      "desc": {
+        "zh": "暖金色调的招牌与齿轮，钟表店深处透出灯光，点击进入工坊。",
+        "en": "A warm gold sign and turning gears, lamplight deep inside the shop. Click to step in."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/b541c81e-fa1c-47c1-adbf-db2babd1c5b3",
+      "tags": [
+        "解谜"
+      ],
+      "image": "shots/clockmaker.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "galaxy-squad",
+      "title": {
+        "zh": "银河战队",
+        "en": "Galaxy Squad"
+      },
+      "author": "Google Labs",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "showcase",
+      "tool": "Google Pillowfort",
+      "category": "shooter",
+      "desc": {
+        "zh": "深空背景下的舰队题材，画面以星空与光效为主。",
+        "en": "A fleet premise against deep space, built around starfields and light."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/f230139f-ad90-4a9d-b8f3-23624840f5f6",
+      "tags": [
+        "太空"
+      ],
+      "image": "shots/galaxy-squad.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "dimension-drift",
+      "title": {
+        "zh": "次元漂流",
+        "en": "Dimension Drift"
+      },
+      "author": "Google Labs",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "showcase",
+      "tool": "Google Pillowfort",
+      "category": "explore",
+      "desc": {
+        "zh": "手绘风格的操作说明页，用滚轮、双指、滑动三种方式在画面里漂移，粉紫色调。",
+        "en": "A hand-drawn how-to: scroll with wheel, two fingers or swipe to drift through the scene, in pink and violet."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/527d634f-411a-4279-b63a-475bad7699ec",
+      "tags": [
+        "漂移"
+      ],
+      "image": "shots/dimension-drift.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "knight-bounce",
+      "title": {
+        "zh": "弹跳骑士",
+        "en": "Knight of Bounce"
+      },
+      "author": "Google Labs",
+      "authorUrl": "https://labs.google.com/pillowfort/",
+      "group": "showcase",
+      "tool": "Google Pillowfort",
+      "category": "action",
+      "desc": {
+        "zh": "紫色底上铺满白色云朵与花纹的关卡封面，下方是开始与操作提示。",
+        "en": "White clouds and flourishes over violet: a level card with a start prompt beneath."
+      },
+      "likes": "",
+      "playUrl": "https://labs.google.com/pillowfort/title/512295cb-0415-4a87-9c03-d15c1918db7b",
+      "tags": [
+        "跳跃"
+      ],
+      "image": "shots/knight-bounce.jpg",
+      "kind": "play",
+      "note": null,
+      "verified": "2026-12-09"
     }
   ]
 }
