@@ -7,7 +7,9 @@
 
 [![Works](https://img.shields.io/badge/works-37-EA4335)](#) [![Official](https://img.shields.io/badge/official%20showcase-5-4285F4)](#) [![Player-made](https://img.shields.io/badge/player--made-32-34A853)](#) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-FBBC05)](LICENSE)
 
-**[English](#english)** · **[简体中文](#zh-cn)** · **[Web version](https://midark.github.io/awesome-pillowfort/)**
+**[English](#english)** · **[简体中文](#zh-cn)**
+
+网页版 / Web version：**https://midark.github.io/awesome-pillowfort/**
 
 </div>
 
